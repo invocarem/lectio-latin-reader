@@ -1,0 +1,7 @@
+# This repository uses Whitaker's Words.
+# The server command stays in the launch foo-ai.toml.
+# One request, including /review, may take this many model rounds.
+max_steps = 400
+
+[mcp.whitaker]
+enabled = true

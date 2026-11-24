@@ -34,3 +34,6 @@ tmp/
 
 # Lectio notes not in this project
 lectio-notes/
+
+# Foo AI session transcript. .foo-ai.toml stays tracked.
+.foo-ai/
