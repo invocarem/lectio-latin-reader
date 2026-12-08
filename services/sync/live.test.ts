@@ -40,6 +40,19 @@ function withTimeout<T>(promise: Promise<T>, ms = 10000): Promise<T> {
   });
 }
 
+/**
+ * The child's environment with the test's values and nothing inherited. A
+ * developer shell that exports `LECTIO_SYNC_DIR` would otherwise outrank the
+ * `LECTIO_SYNC_FILE` below, and the write would land outside the temp folder.
+ */
+function syncEnv(overrides: NodeJS.ProcessEnv): NodeJS.ProcessEnv {
+  const env: NodeJS.ProcessEnv = {};
+  for (const [key, value] of Object.entries(process.env)) {
+    if (!key.startsWith("LECTIO_SYNC_")) env[key] = value;
+  }
+  return { ...env, ...overrides };
+}
+
 /** Spawn the server on an ephemeral port and wait for its startup line. */
 async function startServer(
   file: string,
@@ -47,13 +60,12 @@ async function startServer(
 ): Promise<{ child: ServerChild; port: number }> {
   const child = spawn(process.execPath, ["--experimental-strip-types", "services/sync/server.ts"], {
     cwd: repoRoot(),
-    env: {
-      ...process.env,
+    env: syncEnv({
       LECTIO_SYNC_FILE: file,
       LECTIO_SYNC_TOKEN: token,
       LECTIO_SYNC_HOST: "127.0.0.1",
       LECTIO_SYNC_PORT: "0",
-    },
+    }),
     stdio: ["ignore", "pipe", "pipe"],
   });
   let stderr = "";
