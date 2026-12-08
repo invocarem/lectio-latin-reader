@@ -2,16 +2,19 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { lectioFocus, chapterFocus } from "../lectioNav";
 import { EDGE_GUARD_PX, isSwipePointer, swipeIntent } from "../swipe";
 import type { LectioUnit, ReaderWork } from "../types";
-import { showsEnglish, showsLatin } from "../textLang";
 import { DictPopup } from "./DictPopup";
 import { LatinText } from "./LatinText";
 import { AppTitle } from "./AppTitle";
+import { EnglishToggle, useEnglish } from "./EnglishToggle";
 import { CapitaIcon, SessionIcon } from "./icons";
-import { TextLangToggle, useTextLang } from "./TextLangToggle";
 import { ThemeToggle } from "./ThemeToggle";
 import { LectioSessionView } from "../session/LectioSessionView";
+import { passFor } from "../lectioPass";
+import { SessionView } from "../session/SessionView";
 import { courseFor } from "../session/courses";
 import { annotationForUnit } from "../session/document";
+import type { OpenPlace } from "../session/cursus";
+import { officeNow } from "../content/office/when";
 import { useSession } from "../session/useSession";
 
 type LectioProps = {
@@ -28,9 +31,7 @@ type DictState = {
 };
 
 export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
-  const [textLang, setTextLang] = useTextLang();
-  const latinOn = showsLatin(textLang);
-  const englishOn = showsEnglish(textLang);
+  const [englishOn, setEnglishOn] = useEnglish();
   const [showToc, setShowToc] = useState(false);
   const [dict, setDict] = useState<DictState | null>(null);
   const [editingId, setEditingId] = useState<string | null>(null);
@@ -38,10 +39,12 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
   const stageRef = useRef<HTMLDivElement>(null);
   const noteRef = useRef<HTMLTextAreaElement>(null);
 
-  const sessionEnabled = work.session === true;
+  const pass = passFor(work);
+  const sessionEnabled = pass === "lectio";
   const session = useSession(sessionEnabled ? work.id : "cursus", {
-    persist: sessionEnabled,
+    persist: pass != null,
   });
+  const opened = useMemo(() => officeNow(new Date()), []);
 
   const nextStep = useMemo(() => {
     if (!sessionEnabled) return null;
@@ -57,6 +60,17 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
       onFocus(step);
     },
     [closeDict, onFocus],
+  );
+
+  /** The psalter's panel is the cursus: open the psalm it names by its first verse. */
+  const locatePsalm = useCallback(
+    (place: OpenPlace) => {
+      const chapter = work.chapters.find((c) => c.id.endsWith(`:${place.psalm}`));
+      if (!chapter) return;
+      closeDict();
+      onFocus(chapter.firstUnitId);
+    },
+    [work.chapters, closeDict, onFocus],
   );
 
   const lectioUnits = work.lectio;
@@ -190,7 +204,7 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
     <div className="app-shell lectio-shell">
       <header className="topbar">
         <div className="topbar-left">
-          {sessionEnabled ? (
+          {pass ? (
             <button
               type="button"
               className="tool-icon"
@@ -217,7 +231,7 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
               <CapitaIcon />
             </button>
           ) : null}
-          <TextLangToggle lang={textLang} onChange={setTextLang} />
+          <EnglishToggle on={englishOn} onChange={setEnglishOn} />
           <ThemeToggle />
         </div>
       </header>
@@ -226,7 +240,7 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
         className={[
           "lectio-layout",
           !sessionEnabled && showToc ? "toc-open" : "",
-          sessionEnabled && session.open ? "session-open" : "",
+          pass && session.open ? "session-open" : "",
         ]
           .filter(Boolean)
           .join(" ")}
@@ -256,7 +270,7 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
 
         <div className="lectio-stage" ref={stageRef}>
           <article
-            className={`lectio-card${textLang === "english" ? " lang-english" : ""}${current.kind !== "section" && current.kind !== "retractatio" && current.kind !== "praefatio" ? " heading" : ""}`}
+            className={`lectio-card${current.kind !== "section" && current.kind !== "retractatio" && current.kind !== "praefatio" ? " heading" : ""}`}
           >
             <div className="lectio-kicker-row">
               <p className="lectio-kicker">{kicker(current)}</p>
@@ -292,24 +306,22 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
                 </div>
               )}
             </div>
-            {latinOn ? (
-              <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
-                <LatinText
-                  text={current.latin}
-                  unitId={current.id}
-                  activeToken={dict?.tokenKey}
-                  onWord={(word, el, tokenKey) => {
-                    setDict({
-                      word,
-                      rect: el.getBoundingClientRect(),
-                      tokenKey,
-                    });
-                  }}
-                />
-              </div>
-            ) : null}
+            <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
+              <LatinText
+                text={current.latin}
+                unitId={current.id}
+                activeToken={dict?.tokenKey}
+                onWord={(word, el, tokenKey) => {
+                  setDict({
+                    word,
+                    rect: el.getBoundingClientRect(),
+                    tokenKey,
+                  });
+                }}
+              />
+            </div>
             {englishOn ? (
-              <p className={`lectio-english${highlighted && !latinOn ? " highlighted" : ""}`} lang="en">
+              <p className="lectio-english" lang="en">
                 {current.english}
               </p>
             ) : null}
@@ -347,7 +359,24 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
           </article>
         </div>
 
-        {sessionEnabled && session.open ? (
+        {pass === "cursus" && session.open ? (
+          <SessionView
+            pace={session.doc.pace ?? 7}
+            lectioWeekday={opened.weekday}
+            lectioHour={opened.hour}
+            satKeys={session.satKeys}
+            count={session.count}
+            total={session.total}
+            elapsed={session.elapsed}
+            onPace={session.setPace}
+            onLocate={locatePsalm}
+            onToggleDone={session.toggleDone}
+            onExport={session.exportSession}
+            onImport={session.importSession}
+            onReport={session.reportSession}
+            onReset={session.reset}
+          />
+        ) : sessionEnabled && session.open ? (
           <LectioSessionView
             work={work}
             count={session.count}

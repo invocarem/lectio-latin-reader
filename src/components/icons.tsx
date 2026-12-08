@@ -45,21 +45,40 @@ export function CapitaIcon() {
   );
 }
 
-/** A capital L: the Latin on its own. */
-export function LatinIcon() {
+/**
+ * The app icon itself, at top-bar size: the window with its cracks.
+ * Same paths, same parchment, cinnabar and ink as assets/app-icon.svg; the
+ * field is rounded the way iOS masks the icon. Below about 22px the crack
+ * stops resolving, which is why the mark is 24px.
+ */
+export function AppIconMark() {
   return (
-    <Mark>
-      <path d="M8 5v14h8.5" />
-    </Mark>
-  );
-}
-
-/** A capital L beside a capital A: Latin and English together. */
-export function BothLangIcon() {
-  return (
-    <Mark>
-      <path d="M4 6.2v11.6h5M13.1 17.8 16.5 6.2 19.9 17.8M14.3 13.8h4.2" />
-    </Mark>
+    <svg
+      width={24}
+      height={24}
+      viewBox="0 0 1024 1024"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <rect width="1024" height="1024" rx="230" fill="#f3ead8" />
+      <path
+        fill="#e2d3b4"
+        d="M 512 248 A 184 184 0 0 1 696 432 L 696 756 L 328 756 L 328 432 A 184 184 0 0 1 512 248 Z"
+      />
+      <path
+        fill="#8a2f24"
+        fillRule="evenodd"
+        d="M 512 192 A 240 240 0 0 1 752 432 L 752 812 L 272 812 L 272 432 A 240 240 0 0 1 512 192 Z M 512 248 A 184 184 0 0 1 696 432 L 696 756 L 328 756 L 328 432 A 184 184 0 0 1 512 248 Z"
+      />
+      <rect x="248" y="800" width="528" height="44" rx="8" fill="#8a2f24" />
+      <rect x="492" y="248" width="40" height="508" fill="#8a2f24" />
+      <rect x="328" y="412" width="368" height="40" fill="#8a2f24" />
+      <path
+        fill="#2a2218"
+        d="M 622 292 L 636 298 L 608 362 L 658 430 L 646 438 L 586 516 L 630 604 L 618 612 L 548 698 L 572 748 L 556 748 L 530 694 L 600 608 L 556 520 L 632 436 L 582 366 Z"
+      />
+      <path fill="#2a2218" d="M 586 516 L 598 528 L 542 560 L 534 548 Z" />
+    </svg>
   );
 }
 

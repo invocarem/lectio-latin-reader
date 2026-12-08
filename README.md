@@ -1,6 +1,6 @@
-# Lectio
+# Per cancellos
 
-A reader for a few Latin works, with a close English beside the Latin. The title is **Lectio**, and so is the name under the icon. On the home screen the line under the title is *Lectio per cancellos*.
+A reader for a few Latin works, with a close English beside the Latin. The title is **Per cancellos**, and the name under the icon is **Cancelli**, short enough to fit. On the home screen the line under the title is *Through the gate, a psalm at a time*.
 
 The front of the home screen is the weekly cursus of the Psalms according to the Rule. Under **Other works** are Bernard’s *Steps of Humility and Pride*, his sermons on the Song of Songs, the Rule of St Benedict, Augustine’s *Confessions*, the Psalter, and the Song itself.
 
@@ -8,9 +8,9 @@ Each page is one short passage.
 
 - **Lectio** reads a work section by section.
 - **Cursus** reads the psalms of the hours.
-- **Study**, on a wide screen, is the two-column view with the facsimile.
+- **Study**, on a wide screen, is the two-column view with the facsimile. Its session switch opens the pass in place of the chapter list.
 
-A control on the Lectio and Cursus pages sets the text to Latin, Latin and English, or English only. That choice is kept. Study keeps its own column switch. Tapping a Latin word opens a gloss from that work’s lexicon.
+Lectio, Study and Cursus share one switch: the English is shown beside the Latin or hidden, and the Latin always stays. That choice is kept. Tapping a Latin word opens a gloss from that work’s lexicon.
 
 A **pass** counts the slices read, so a long work can be finished a little at a time. Progress and notes stay on the device. They can sync through a shared folder or the home sync service.
 
@@ -158,6 +158,7 @@ Each new TestFlight build needs a higher **Build** number (`CURRENT_PROJECT_VERS
 | [`src/content/gradibus/`](src/content/gradibus/) | The *De gradibus* work: `de-gradibus.json` (aligned Latin, English, plate references, lectio `chunks`), `latin-units.json` (source), `lexicon/` (Bernard word list) |
 | [`src/content/canticum/`](src/content/canticum/) | The Song of Songs: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/ecclesiastes/`](src/content/ecclesiastes/) | Ecclesiastes: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/proverbs/`](src/content/proverbs/) | Proverbs: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/cantica/`](src/content/cantica/) | Bernard's *Sermones in Cantica Canticorum*: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/close.json`, `columns.json` (PL 183 plate map), `lexicon/` |
 | [`src/content/psalter/`](src/content/psalter/) | The Psalter work: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/` (Coverdale, Douay-Rheims), `lexicon/` |
 | [`src/content/rule/`](src/content/rule/) | The Rule of St Benedict work: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/verheyen.json`, `lexicon/` |
@@ -168,7 +169,7 @@ Each new TestFlight build needs a higher **Build** number (`CURRENT_PROJECT_VERS
 | [`scripts/split_lectio.py`](scripts/split_lectio.py) | Breaks long units into lectio chunks |
 | [`scripts/extract_cantica_plates.py`](scripts/extract_cantica_plates.py) | Maps PL 183 columns onto sermon paragraphs and renders `public/facsimiles/songs/` |
 
-The reader is a TypeScript Vite + React app. Lectio and Cursus show one passage, in Latin, English, or both. Study keeps chapter navigation on the left with Latin and English in parallel. The facsimile can be toggled from the study header.
+The reader is a TypeScript Vite + React app. Lectio and Cursus show one passage at a time, the Latin always with the English beside it or hidden. Study keeps chapter navigation on the left with Latin and English in parallel, and its session switch puts the pass in place of the chapter list. The facsimile can be toggled from the study header.
 
 ## Lexicon
 

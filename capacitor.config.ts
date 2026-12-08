@@ -2,7 +2,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
   appId: "com.invocarem.lectiolatinreader",
-  appName: "Lectio",
+  appName: "Cancelli",
   webDir: "dist",
   ios: {
     contentInset: "never",

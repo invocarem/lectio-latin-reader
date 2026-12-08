@@ -4,6 +4,7 @@ import confessionsLexiconData from "./content/confessions/lexicon/lexicon.json";
 import ecclesiastesLexiconData from "./content/ecclesiastes/lexicon/lexicon.json";
 import gradibusLexiconData from "./content/gradibus/lexicon/lexicon.json";
 import psalterLexiconData from "./content/psalter/lexicon/lexicon.json";
+import proverbsLexiconData from "./content/proverbs/lexicon/lexicon.json";
 import ruleLexiconData from "./content/rule/lexicon/lexicon.json";
 import type { WorkId } from "./types";
 
@@ -102,6 +103,7 @@ const lexiconData: Record<WorkId, unknown> = {
   gradibus: gradibusLexiconData,
   canticum: canticumLexiconData,
   ecclesiastes: ecclesiastesLexiconData,
+  proverbs: proverbsLexiconData,
   cantica: canticaLexiconData,
   psalter: psalterLexiconData,
   rule: ruleLexiconData,

@@ -1,4 +1,6 @@
-export const APP_TITLE = "Lectio";
+import { AppIconMark } from "./icons";
+
+export const APP_TITLE = "Per cancellos";
 
 type AppTitleProps = {
   line: string;
@@ -12,8 +14,11 @@ type AppTitleProps = {
 export function AppTitle({ line, onHome }: AppTitleProps) {
   const copy = (
     <>
-      <strong>{APP_TITLE}</strong>
-      <small>{line}</small>
+      <AppIconMark />
+      <span className="brand-text">
+        <strong>{APP_TITLE}</strong>
+        <small>{line}</small>
+      </span>
     </>
   );
   if (!onHome) {

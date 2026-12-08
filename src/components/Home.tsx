@@ -30,6 +30,7 @@ const OTHER: WorkId[] = [
   "psalter",
   "canticum",
   "ecclesiastes",
+  "proverbs",
 ];
 
 export function Home({ onOpen, studyEnabled = true }: HomeProps) {
@@ -40,7 +41,7 @@ export function Home({ onOpen, studyEnabled = true }: HomeProps) {
     <main className="home">
       <header className="topbar">
         <div className="topbar-left">
-          <AppTitle line="Lectio per cancellos" />
+          <AppTitle line="Through the gate, a psalm at a time" />
         </div>
         <div className="tools">
           <ThemeToggle />

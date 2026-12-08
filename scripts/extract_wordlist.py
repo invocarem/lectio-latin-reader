@@ -28,6 +28,7 @@ WORKS = {
     "cantica": ("md", "src/content/cantica/latin.md", "src/content/cantica/lexicon"),
     "canticum": ("md", "src/content/canticum/latin.md", "src/content/canticum/lexicon"),
     "ecclesiastes": ("md", "src/content/ecclesiastes/latin.md", "src/content/ecclesiastes/lexicon"),
+    "proverbs": ("md", "src/content/proverbs/latin.md", "src/content/proverbs/lexicon"),
 }
 
 DEFAULT_WORK = "gradibus"

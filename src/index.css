@@ -582,30 +582,6 @@ select option {
   line-height: 1.65;
 }
 
-/* English alone is the reading, in the same face as the Latin. */
-.lectio-card.lang-english .lectio-english {
-  margin: 0;
-  padding-top: 0;
-  border-top: 0;
-  color: var(--ink);
-  font-family: "Source Serif 4", "EB Garamond", serif;
-  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
-  line-height: 1.7;
-}
-
-.lectio-card.lang-english .lectio-english.highlighted {
-  padding: 0.45rem 0.55rem;
-}
-
-.lectio-card.heading.lang-english .lectio-english {
-  font-family: "Source Serif 4", "Cormorant Garamond", serif;
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  font-weight: 600;
-  font-style: italic;
-  color: var(--cinnabar);
-  line-height: 1.25;
-}
-
 .lectio-nav {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -690,9 +666,10 @@ select option {
 
 .brand {
   display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.45rem;
   margin: 0;
   border: 0;
   background: none;
@@ -704,6 +681,18 @@ select option {
   font-size: 1rem;
   font-weight: inherit;
   line-height: 1.2;
+}
+
+.brand > svg {
+  flex: none;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
 }
 
 button.brand {
@@ -918,6 +907,14 @@ button.brand:hover strong {
 
 .reader.no-facsimile {
   grid-template-columns: 16.5rem 1fr;
+}
+
+.reader.session-open {
+  grid-template-columns: 23rem 1fr minmax(0, 22rem);
+}
+
+.reader.session-open.no-facsimile {
+  grid-template-columns: 23rem 1fr;
 }
 
 .toc {
@@ -1147,6 +1144,18 @@ button.brand:hover strong {
     grid-template-rows: minmax(0, 1fr);
   }
 
+  .reader.session-open {
+    grid-template-columns: 20rem 1fr;
+  }
+
+  .reader > .session-panel {
+    grid-row: 1 / span 2;
+  }
+
+  .reader.no-facsimile > .session-panel {
+    grid-row: 1;
+  }
+
   .toc {
     grid-row: 1 / span 2;
   }
@@ -1350,14 +1359,6 @@ button.brand:hover strong {
   color: var(--ink-soft);
   font-size: 0.92rem;
   line-height: 1.4;
-}
-
-.office-card.lang-english .office-english {
-  grid-row: 1;
-  color: var(--ink);
-  font-family: "Source Serif 4", "EB Garamond", serif;
-  font-size: 1.15rem;
-  line-height: 1.45;
 }
 
 /* Session panel (psalter / cursus pass), shown on the left */

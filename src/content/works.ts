@@ -5,6 +5,7 @@ import { confessions } from "./confessions";
 import { ecclesiastes } from "./ecclesiastes";
 import { gradibus } from "./gradibus";
 import { psalter } from "./psalter";
+import { proverbs } from "./proverbs";
 import { rule } from "./rule";
 
 /** All registered works, in display order (first is the default). */
@@ -12,6 +13,7 @@ export const works: ReaderWork[] = [
   gradibus,
   canticum,
   ecclesiastes,
+  proverbs,
   cantica,
   psalter,
   rule,

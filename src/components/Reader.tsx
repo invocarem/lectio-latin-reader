@@ -8,11 +8,19 @@ import {
   zoomAroundCursor,
 } from "../plateZoom";
 import { studyUnitsInView } from "../studyView";
+import { passFor } from "../lectioPass";
+import { useSession } from "../session/useSession";
+import { courseFor } from "../session/courses";
+import { LectioSessionView } from "../session/LectioSessionView";
+import { SessionView } from "../session/SessionView";
+import { officeNow } from "../content/office/when";
+import type { OpenPlace } from "../session/cursus";
 import type { ReaderWork, Unit } from "../types";
 import { DictPopup } from "./DictPopup";
+import { EnglishToggle, useEnglish } from "./EnglishToggle";
 import { LatinText } from "./LatinText";
 import { AppTitle } from "./AppTitle";
-import { EnglishIcon, PlateIcon } from "./icons";
+import { PlateIcon, SessionIcon } from "./icons";
 import { ThemeToggle } from "./ThemeToggle";
 
 type ReaderProps = {
@@ -31,8 +39,29 @@ type DictState = {
 export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
   const units = work.study?.units ?? [];
   const chapters = work.study?.chapters ?? [];
-  const [showPlate, setShowPlate] = useState(work.study?.facsimile !== false);
-  const [showEnglish, setShowEnglish] = useState(true);
+  // A work with no plate references gets no facsimile column and no control.
+  const hasPlates = units.some((unit) => unit.facsimile != null);
+  const [showPlate, setShowPlate] = useState(hasPlates && work.study?.facsimile !== false);
+  const [showEnglish, setShowEnglish] = useEnglish();
+  const pass = passFor(work);
+  const session = useSession(pass === "lectio" ? work.id : "cursus", {
+    persist: pass != null,
+  });
+  const opened = useMemo(() => officeNow(new Date()), []);
+  const nextStep = useMemo(() => {
+    if (pass !== "lectio") return null;
+    return courseFor(work.id).next(
+      session.doc.cursor,
+      session.doc.satWith.map((mark) => mark.step),
+    );
+  }, [pass, work.id, session.doc]);
+  const locatePsalm = useCallback(
+    (place: OpenPlace) => {
+      const chapter = work.study?.chapters.find((c) => c.caput === place.psalm);
+      if (chapter) onFocus(chapter.firstUnitId);
+    },
+    [work.study, onFocus],
+  );
   const [zoom, setZoomState] = useState(1);
   const [dragging, setDragging] = useState(false);
   const [dict, setDict] = useState<DictState | null>(null);
@@ -167,28 +196,35 @@ export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <AppTitle line={`${work.brandShort} · ${work.brandLine}`} onHome={onHome} />
+        <div className="topbar-left">
+          {pass ? (
+            <button
+              type="button"
+              className="tool-icon"
+              aria-pressed={session.open}
+              aria-label={session.open ? "Close session" : "Open session"}
+              title={session.open ? "Close session" : "Open session"}
+              onClick={session.toggle}
+            >
+              <SessionIcon />
+            </button>
+          ) : null}
+          <AppTitle line={`${work.brandShort} · ${work.brandLine}`} onHome={onHome} />
+        </div>
         <div className="tools">
-          <button
-            type="button"
-            className="tool-icon"
-            aria-pressed={showEnglish}
-            aria-label={showEnglish ? "Hide English translation" : "Show English translation"}
-            title={showEnglish ? "Hide English translation" : "Show English translation"}
-            onClick={() => setShowEnglish((open) => !open)}
-          >
-            <EnglishIcon />
-          </button>
-          <button
-            type="button"
-            className="tool-icon"
-            aria-pressed={showPlate}
-            aria-label={showPlate ? "Hide facsimile" : "Show facsimile"}
-            title={showPlate ? "Hide facsimile" : "Show facsimile"}
-            onClick={() => setShowPlate((open) => !open)}
-          >
-            <PlateIcon />
-          </button>
+          <EnglishToggle on={showEnglish} onChange={setShowEnglish} />
+          {hasPlates ? (
+            <button
+              type="button"
+              className="tool-icon"
+              aria-pressed={showPlate}
+              aria-label={showPlate ? "Hide facsimile" : "Show facsimile"}
+              title={showPlate ? "Hide facsimile" : "Show facsimile"}
+              onClick={() => setShowPlate((open) => !open)}
+            >
+              <PlateIcon />
+            </button>
+          ) : null}
           <ThemeToggle />
         </div>
       </header>
@@ -198,31 +234,67 @@ export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
           "reader",
           showPlate ? "" : "no-facsimile",
           showEnglish ? "" : "no-english",
+          session.open ? "session-open" : "",
         ]
           .filter(Boolean)
           .join(" ")}
       >
-        <nav className="toc" aria-label="Chapters">
-          <h2>Capita</h2>
-          {chapters.map((chapter) => (
-            <button
-              key={chapter.id}
-              type="button"
-              className={chapter.id === activeChapter ? "active" : undefined}
-              onClick={() => {
-                closeDict();
-                onFocus(chapter.firstUnitId);
-              }}
-            >
-              {chapter.caput != null ? (
-                <span className="cap">
-                  {chapter.capLabel ?? "Caput"} {chapter.caput}
-                </span>
-              ) : null}
-              <span className="ttl">{shortTitle(chapter.title)}</span>
-            </button>
-          ))}
-        </nav>
+        {session.open ? (
+          pass === "lectio" ? (
+            <LectioSessionView
+              work={work}
+              count={session.count}
+              total={session.total}
+              nextStep={nextStep}
+              satSteps={session.satKeys}
+              onLocate={onFocus}
+              onToggleDone={session.toggleDone}
+              onGoNext={onFocus}
+              onExport={session.exportSession}
+              onImport={session.importSession}
+              onReset={session.reset}
+            />
+          ) : (
+            <SessionView
+              pace={session.doc.pace ?? 7}
+              lectioWeekday={opened.weekday}
+              lectioHour={opened.hour}
+              satKeys={session.satKeys}
+              count={session.count}
+              total={session.total}
+              elapsed={session.elapsed}
+              onPace={session.setPace}
+              onLocate={locatePsalm}
+              onToggleDone={session.toggleDone}
+              onExport={session.exportSession}
+              onImport={session.importSession}
+              onReport={session.reportSession}
+              onReset={session.reset}
+            />
+          )
+        ) : (
+          <nav className="toc" aria-label="Chapters">
+            <h2>Capita</h2>
+            {chapters.map((chapter) => (
+              <button
+                key={chapter.id}
+                type="button"
+                className={chapter.id === activeChapter ? "active" : undefined}
+                onClick={() => {
+                  closeDict();
+                  onFocus(chapter.firstUnitId);
+                }}
+              >
+                {chapter.caput != null ? (
+                  <span className="cap">
+                    {chapter.capLabel ?? "Caput"} {chapter.caput}
+                  </span>
+                ) : null}
+                <span className="ttl">{shortTitle(chapter.title)}</span>
+              </button>
+            ))}
+            </nav>
+        )}
 
         <div className="columns">
           <div className="pane latin" ref={latinRef}>

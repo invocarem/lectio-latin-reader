@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Ingest Canticum Canticorum (Vulgate + Douay) and Bernard's Cantica sermons,
-and Ecclesiastes (Vulgate + Douay).
+"""Ingest the Vulgate + Douay books (Canticum Canticorum, Ecclesiastes,
+Proverbs) and Bernard's Cantica sermons.
 
 Usage:
     python scripts/ingest_song.py              # every work
     python scripts/ingest_song.py canticum
     python scripts/ingest_song.py cantica
     python scripts/ingest_song.py ecclesiastes
+    python scripts/ingest_song.py proverbs
 """
 
 from __future__ import annotations
@@ -139,6 +140,42 @@ ECCLESIASTES_VERSES = {
     10: 20,
     11: 10,
     12: 14,
+}
+
+# Clementine Proverbs: 31 chapters, 915 verses. The Challoner Douay follows the
+# same Vulgate index verse for verse, so no join or split is needed.
+PROVERBS_VERSES = {
+    1: 33,
+    2: 22,
+    3: 35,
+    4: 27,
+    5: 23,
+    6: 35,
+    7: 27,
+    8: 36,
+    9: 18,
+    10: 32,
+    11: 31,
+    12: 28,
+    13: 25,
+    14: 35,
+    15: 33,
+    16: 33,
+    17: 28,
+    18: 24,
+    19: 29,
+    20: 30,
+    21: 31,
+    22: 29,
+    23: 35,
+    24: 34,
+    25: 28,
+    26: 28,
+    27: 27,
+    28: 28,
+    29: 27,
+    30: 33,
+    31: 31,
 }
 
 
@@ -500,6 +537,101 @@ def ingest_ecclesiastes() -> None:
 
 
 # ---------------------------------------------------------------------------
+# Proverbs
+# ---------------------------------------------------------------------------
+
+
+def ingest_proverbs() -> None:
+    CACHE.mkdir(parents=True, exist_ok=True)
+    wiki_path = CACHE / "proverbs.json"
+    douay_path = CACHE / "douay-bible.txt"
+    if not wiki_path.exists():
+        wiki_path.write_bytes(
+            fetch(
+                "https://la.wikisource.org/w/api.php?action=query"
+                "&titles=Vulgata_Clementina/Liber_Proverbiorum"
+                "&prop=revisions&rvprop=content&format=json&formatversion=2"
+            )
+        )
+    if not douay_path.exists():
+        douay_path.write_bytes(
+            fetch("https://www.gutenberg.org/cache/epub/8300/pg8300.txt")
+        )
+
+    wiki = json.loads(wiki_path.read_text(encoding="utf-8"))
+    wikitext = wiki["query"]["pages"][0]["revisions"][0]["content"]
+    latin = parse_vulgate(wikitext)
+    english = parse_douay_book(
+        douay_path.read_text(encoding="utf-8"),
+        "\nTHE BOOK OF PROVERBS\n",
+        "Proverbs",
+        end_marker="\nECCLESIASTES\n",
+    )
+
+    print("Proverbs verse counts:")
+    chapters = []
+    douay_out: dict[str, dict[str, str]] = {}
+    for cap in range(1, 32):
+        verses = latin.get(cap, {})
+        eng = english.get(cap, {})
+        expected = PROVERBS_VERSES[cap]
+        latin_n = sorted(verses)
+        eng_n = sorted(eng)
+        print(f"  cap {cap}: latin {len(latin_n)} english {len(eng_n)} expected {expected}")
+        if latin_n != list(range(1, expected + 1)):
+            raise SystemExit(f"Proverbs Latin verses unexpected in cap {cap}: {latin_n}")
+        if eng_n != latin_n:
+            raise SystemExit(f"Proverbs Douay verses unexpected in cap {cap}: {eng_n}")
+        missing = [n for n in latin_n if not eng.get(n)]
+        if missing:
+            raise SystemExit(f"Proverbs Douay verses empty in cap {cap}: {missing}")
+        paragraphs = [{"n": str(n), "latin": verses[n]} for n in latin_n]
+        chapters.append(
+            {
+                "id": f"proverbs:{cap}",
+                "number": cap,
+                "title": f"Caput {cap}",
+                "md_heading": f"Caput {cap}",
+                "heading": "",
+                "paragraphs": paragraphs,
+            }
+        )
+        douay_out[str(cap)] = {str(n): eng[n] for n in latin_n}
+
+    dest = ROOT / "src/content/proverbs"
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "renderings").mkdir(exist_ok=True)
+    write_latin_md(
+        dest / "latin.md",
+        "Liber Proverbiorum (Vulgata Clementina)",
+        "App working text: Vulgata Clementina, Liber Proverbiorum (quem Hebræi Misle "
+        "appellant), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate "
+        "Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file.",
+        chapters,
+    )
+    write_scaffold(dest / "scaffold.ts", "proverbs", chapters)
+    (dest / "renderings/douay.json").write_text(
+        json.dumps(
+            {
+                "source": "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+                "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+                "the Proverbs section; Challoner notes are omitted and hyphenation is "
+                "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+                "latin.md, which the Challoner Douay matches verse for verse.",
+                "chapters": douay_out,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote src/content/proverbs/ ({sum(len(c) for c in douay_out.values())} verses)")
+
+
+# ---------------------------------------------------------------------------
 # Sermones in Cantica Canticorum
 # ---------------------------------------------------------------------------
 
@@ -792,6 +924,8 @@ def main() -> None:
         ingest_cantica()
     if which in {"all", "ecclesiastes"}:
         ingest_ecclesiastes()
+    if which in {"all", "proverbs"}:
+        ingest_proverbs()
 
 
 if __name__ == "__main__":

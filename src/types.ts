@@ -42,6 +42,7 @@ export type WorkId =
   | "gradibus"
   | "canticum"
   | "ecclesiastes"
+  | "proverbs"
   | "cantica"
   | "psalter"
   | "rule"

@@ -18,12 +18,11 @@ import { placeOfSlice } from "../session/notes";
 import { annotationForLine } from "../session/document";
 import { parseStep, type OpenPlace } from "../session/cursus";
 import type { ReaderWork } from "../types";
-import { showsEnglish, showsLatin } from "../textLang";
 import { DictPopup } from "./DictPopup";
+import { EnglishToggle, useEnglish } from "./EnglishToggle";
 import { LatinText } from "./LatinText";
 import { AppTitle } from "./AppTitle";
 import { SessionIcon } from "./icons";
-import { TextLangToggle, useTextLang } from "./TextLangToggle";
 import { ThemeToggle } from "./ThemeToggle";
 
 type DictState = {
@@ -156,9 +155,7 @@ export function Office({ work, reading, onHome }: OfficeProps) {
   const [weekday, setWeekday] = useState<Weekday>(initial.weekday);
   const [hour, setHour] = useState<OfficeHour>(initial.hour);
   const [index, setIndex] = useState(initial.index);
-  const [textLang, setTextLang] = useTextLang();
-  const latinOn = showsLatin(textLang);
-  const englishOn = showsEnglish(textLang);
+  const [englishOn, setEnglishOn] = useEnglish();
   const [dict, setDict] = useState<DictState | null>(null);
   const closeDict = useCallback(() => setDict(null), []);
   const stageRef = useRef<HTMLDivElement>(null);
@@ -315,7 +312,7 @@ export function Office({ work, reading, onHome }: OfficeProps) {
           />
         </div>
         <div className="tools">
-          <TextLangToggle lang={textLang} onChange={setTextLang} />
+          <EnglishToggle on={englishOn} onChange={setEnglishOn} />
           <ThemeToggle />
         </div>
       </header>
@@ -323,7 +320,7 @@ export function Office({ work, reading, onHome }: OfficeProps) {
       <div className={`lectio-layout${session.open ? " session-open" : ""}`}>
         <div className="lectio-stage" ref={stageRef}>
             <article
-              className={`${reading === "line" ? "lectio-card" : "office-card"}${textLang === "english" ? " lang-english" : ""}`}
+              className={reading === "line" ? "lectio-card" : "office-card"}
             >
             <p className="lectio-kicker">
               {WEEKDAY_LABEL[weekday]} · {HOUR_LABEL[hour]} · {SEASON_LABEL[opened.season]} ·{" "}
@@ -344,24 +341,22 @@ export function Office({ work, reading, onHome }: OfficeProps) {
                     onClick={() => session.toggleHighlight(line.psalm, line.noteKey, line.legacyNoteKey)}
                   />
                 </div>
-                {latinOn ? (
-                  <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
-                    <LatinText
-                      text={line.latin}
-                      unitId={line.id}
-                      activeToken={dict?.tokenKey}
-                      onWord={(word, el, tokenKey) => {
-                        setDict({
-                          word,
-                          rect: el.getBoundingClientRect(),
-                          tokenKey,
-                        });
-                      }}
-                    />
-                  </div>
-                ) : null}
+                <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
+                  <LatinText
+                    text={line.latin}
+                    unitId={line.id}
+                    activeToken={dict?.tokenKey}
+                    onWord={(word, el, tokenKey) => {
+                      setDict({
+                        word,
+                        rect: el.getBoundingClientRect(),
+                        tokenKey,
+                      });
+                    }}
+                  />
+                </div>
                 {englishOn ? (
-                  <p className={`lectio-english${highlighted && !latinOn ? " highlighted" : ""}`} lang="en">
+                  <p className="lectio-english" lang="en">
                     {line.english}
                   </p>
                 ) : null}
@@ -414,22 +409,20 @@ export function Office({ work, reading, onHome }: OfficeProps) {
                     {verses.map((verse) => (
                       <div key={verse.n} className="office-verse">
                         <span className="office-verse-n">{verse.n}</span>
-                        {latinOn ? (
-                          <div className="office-latin" lang="la">
-                            <LatinText
-                              text={normLatin(verse.latin)}
-                              unitId={`${slice.psalm}:${verse.n}`}
-                              activeToken={dict?.tokenKey}
-                              onWord={(word, el, tokenKey) => {
-                                setDict({
-                                  word,
-                                  rect: el.getBoundingClientRect(),
-                                  tokenKey,
-                                });
-                              }}
-                            />
-                          </div>
-                        ) : null}
+                        <div className="office-latin" lang="la">
+                          <LatinText
+                            text={normLatin(verse.latin)}
+                            unitId={`${slice.psalm}:${verse.n}`}
+                            activeToken={dict?.tokenKey}
+                            onWord={(word, el, tokenKey) => {
+                              setDict({
+                                word,
+                                rect: el.getBoundingClientRect(),
+                                tokenKey,
+                              });
+                            }}
+                          />
+                        </div>
                         {englishOn ? (
                           <p className="office-english" lang="en">
                             {verse.english}

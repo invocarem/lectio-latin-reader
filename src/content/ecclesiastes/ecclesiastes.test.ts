@@ -82,8 +82,54 @@ describe("ecclesiastes content", () => {
   });
 
   test("the work is registered for the reader and the session pass", () => {
-    expect(ecclesiastes.studyEnabled).toBe(false);
     expect(ecclesiastes.session).toBe(true);
     expect(ecclesiastes.chapters.every((chapter) => chapter.firstUnitId !== "")).toBe(true);
+  });
+});
+
+describe("ecclesiastes study", () => {
+  const units = ecclesiastes.study?.units ?? [];
+  const studyChapters = ecclesiastes.study?.chapters ?? [];
+
+  test("study is on, one chapter at a time, with no facsimile column", () => {
+    expect(ecclesiastes.studyEnabled).toBe(true);
+    expect(ecclesiastes.study?.mount).toBe("caput");
+    expect(ecclesiastes.study?.facsimile).toBe(false);
+  });
+
+  test("every verse is a study unit under its chapter number", () => {
+    expect(units).toHaveLength(222);
+    for (const unit of units) {
+      expect(unit.caput).toBeGreaterThanOrEqual(1);
+      expect(unit.caput).toBeLessThanOrEqual(12);
+      expect(unit.latin.trim()).not.toBe("");
+      expect(unit.english.trim()).not.toBe("");
+      expect(unit.section).toBeGreaterThanOrEqual(1);
+    }
+  });
+
+  test("the twelve chapters are the study table of contents", () => {
+    expect(studyChapters.map((chapter) => chapter.caput)).toEqual(
+      Array.from({ length: 12 }, (_, index) => index + 1),
+    );
+    for (const chapter of studyChapters) {
+      expect(chapter.capLabel).toBe("Caput");
+      expect(chapter.title).toBe("");
+    }
+    for (const [index, chapter] of studyChapters.entries()) {
+      const verses = units.filter((unit) => unit.caput === chapter.caput);
+      expect(verses).toHaveLength(VERSES_PER_CHAPTER[index]);
+      expect(chapter.firstUnitId).toBe(verses[0].id);
+    }
+  });
+
+  test("study reuses the lectio verse ids, so a focus survives both modes", () => {
+    expect(units.map((unit) => unit.id)).toEqual(
+      ecclesiastes.lectio.map((unit) => unit.id),
+    );
+  });
+
+  test("no verse claims a plate", () => {
+    expect(units.every((unit) => unit.facsimile === null)).toBe(true);
   });
 });

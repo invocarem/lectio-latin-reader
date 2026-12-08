@@ -3,8 +3,10 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Reader } from "./components/Reader";
 import { cantica } from "./content/cantica";
+import { ecclesiastes } from "./content/ecclesiastes";
 import { gradibus } from "./content/gradibus";
 import { psalter } from "./content/psalter";
+import { works } from "./content/works";
 
 function markup(
   work: typeof cantica,
@@ -63,11 +65,40 @@ describe("study reader mount", () => {
     expect(html).toContain("facsimile-viewport");
   });
 
+  test("ecclesiastes mounts one chapter of verses with no plate and no plate control", () => {
+    const units = ecclesiastes.study?.units ?? [];
+    const chapter1 = units.filter((unit) => unit.caput === 1);
+    expect(chapter1).toHaveLength(18);
+    const html = markup(ecclesiastes, chapter1[0].id);
+    expect(articleCount(html)).toBe(chapter1.length * 2);
+    expect(html).toContain('data-unit="ecclesiastes:1:');
+    expect(html).not.toContain('data-unit="ecclesiastes:2:');
+    expect(html).toContain(">Caput 1<");
+    expect(html).toContain(">Caput 12<");
+    expect(html).toContain('class="reader no-facsimile"');
+    expect(html).not.toContain("facsimile-viewport");
+    expect(html).not.toContain("Show facsimile");
+  });
+
   test("de gradibus still mounts the whole treatise with the plate open", () => {
     const units = gradibus.study?.units ?? [];
     const html = markup(gradibus, units[0].id);
     expect(articleCount(html)).toBe(units.length * 2);
     expect(html).toContain("facsimile-viewport");
     expect(html).toContain('aria-pressed="true" aria-label="Hide facsimile"');
+  });
+});
+
+describe("study session switch", () => {
+  test("every work with Study offers its pass in the top bar", () => {
+    for (const work of works.filter((w) => w.studyEnabled)) {
+      const html = markup(work, work.study?.units[0]?.id ?? "");
+      expect(html, work.id).toContain('aria-label="Open session"');
+    }
+  });
+
+  test("the chapter list is still the left column while the panel is closed", () => {
+    const units = ecclesiastes.study?.units ?? [];
+    expect(markup(ecclesiastes, units[0].id)).toContain('aria-label="Chapters"');
   });
 });

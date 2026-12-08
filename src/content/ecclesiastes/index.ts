@@ -1,4 +1,4 @@
-import type { Chapter, LectioUnit, ReaderWork } from "../../types";
+import type { Chapter, LectioUnit, ReaderWork, Unit } from "../../types";
 import { ecclesiastes as source } from "./work";
 
 /**
@@ -6,7 +6,9 @@ import { ecclesiastes as source } from "./work";
  * shape for Lectio. Each verse becomes one short reading.
  *
  * Lectio English is the aligned Challoner Douay-Rheims column.
- * Study mode is not enabled: there are no facsimile plates.
+ * Study mounts one chapter at a time, all of its verses at once in the two
+ * columns. The book has no plates, so Study carries no facsimile column and no
+ * plate control.
  *
  * The session pass is the twelve chapters. Verses stay separate lectio pages,
  * but they share the chapter id as sourceId so the pass counts one slice
@@ -15,10 +17,13 @@ import { ecclesiastes as source } from "./work";
 function adapt(): ReaderWork {
   const lectio: LectioUnit[] = [];
   const chapters: Chapter[] = [];
+  const studyUnits: Unit[] = [];
+  const studyChapters: Chapter[] = [];
 
   for (const part of source.parts) {
     for (const chapter of part.chapters) {
       const chapterId = chapter.id;
+      const n = chapter.number;
       let firstUnitId: string | undefined;
       for (const paragraph of chapter.paragraphs) {
         for (const segment of paragraph.segments) {
@@ -26,6 +31,10 @@ function adapt(): ReaderWork {
           const isFirst = firstUnitId == null;
           if (!firstUnitId) firstUnitId = unitId;
           const verseNo = paragraph.n;
+          const label =
+            chapter.number != null
+              ? `Caput ${chapter.number}${verseNo ? ` · ${verseNo}` : ""}`
+              : chapter.title;
           lectio.push({
             id: unitId,
             sourceId: chapterId,
@@ -39,13 +48,24 @@ function adapt(): ReaderWork {
             english: segment.translations.douay ?? "",
             column: 0,
             facsimile: null,
-            label:
-              chapter.number != null
-                ? `Caput ${chapter.number}${verseNo ? ` · ${verseNo}` : ""}`
-                : chapter.title,
+            label,
             part: 1,
             parts: 1,
           });
+          if (n != null) {
+            studyUnits.push({
+              id: unitId,
+              kind: "section",
+              caput: n,
+              section: verseNo ? Number(verseNo) : null,
+              heading: null,
+              latin: segment.latin,
+              english: segment.translations.douay ?? "",
+              column: 0,
+              facsimile: null,
+              label,
+            });
+          }
         }
       }
       chapters.push({
@@ -54,6 +74,17 @@ function adapt(): ReaderWork {
         title: chapter.title,
         firstUnitId: firstUnitId ?? "",
       });
+      if (n != null && firstUnitId) {
+        // The book gives its chapters no names: the number is the title, so
+        // the Study TOC reads "Caput 1" and nothing twice.
+        studyChapters.push({
+          id: chapterId,
+          caput: n,
+          capLabel: "Caput",
+          title: "",
+          firstUnitId,
+        });
+      }
     }
   }
 
@@ -65,11 +96,17 @@ function adapt(): ReaderWork {
     brandShort: "Ecclesiastes",
     brandLine: "Vulgata Clementina · Liber Ecclesiastes",
     intro:
-      "The Preacher, one verse at a time — Clementine Latin with the Challoner Douay-Rheims at hand.",
-    studyEnabled: false,
+      "The Preacher, one verse at a time — Clementine Latin with the Challoner Douay-Rheims at hand. Study sets a whole chapter of verses in two columns.",
+    studyEnabled: true,
     session: true,
     lectio,
     chapters,
+    study: {
+      units: studyUnits,
+      chapters: studyChapters,
+      mount: "caput",
+      facsimile: false,
+    },
   };
 }
 

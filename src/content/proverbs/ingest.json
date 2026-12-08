@@ -1,0 +1,13 @@
+{
+  "parser": {
+    "chapter_match": "^Caput\\s+(\\d+)\\s*$",
+    "numeral": "decimal",
+    "id_prefix": "proverbs",
+    "id_sep": ":"
+  },
+  "verify": {
+    "chapter": "proverbs:\\d+",
+    "paragraph": "p\\d+"
+  },
+  "note": "latin.md marks each chapter `## Caput N` (decimal, Clementine/Vulgate numbering). Chapter ids follow the namespacing rule for new works: proverbs:1..proverbs:31. Verses become p1..pN within each chapter. Source: la.wikisource.org Vulgata Clementina/Liber Proverbiorum; the Douay-Rheims Challoner column is in renderings/douay.json."
+}
