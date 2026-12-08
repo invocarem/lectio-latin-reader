@@ -1,6 +1,6 @@
 # Per cancellos
 
-A reader for a few Latin works, with a close English beside the Latin. The title is **Per cancellos**, and the name under the icon is **Cancelli**, short enough to fit. On the home screen the line under the title is *Through the gate, a psalm at a time*.
+A reader for a few Latin works, with a close English beside the Latin. The title is **Per cancellos**, and the name under the icon is **Cancelli**, short enough to fit. On the home screen the line under the title is *Through the gate, a psalm at a time*. The choice, the alternatives and where the strings live are recorded in [NAMING.md](NAMING.md).
 
 The front of the home screen is the weekly cursus of the Psalms according to the Rule. Under **Other works** are Bernard’s *Steps of Humility and Pride*, his sermons on the Song of Songs, the Rule of St Benedict, Augustine’s *Confessions*, the Psalter, and the Song itself.
 
