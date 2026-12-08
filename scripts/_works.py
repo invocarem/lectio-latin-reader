@@ -20,6 +20,7 @@ WORKS = {
     "confessions": ("md", "src/content/confessions/latin.md", "src/content/confessions/lexicon"),
     "cantica": ("md", "src/content/cantica/latin.md", "src/content/cantica/lexicon"),
     "canticum": ("md", "src/content/canticum/latin.md", "src/content/canticum/lexicon"),
+    "ecclesiastes": ("md", "src/content/ecclesiastes/latin.md", "src/content/ecclesiastes/lexicon"),
 }
 
 DEFAULT_WORK = "gradibus"

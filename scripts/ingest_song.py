@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Ingest Canticum Canticorum (Vulgate + Douay) and Bernard's Cantica sermons.
+"""Ingest Canticum Canticorum (Vulgate + Douay) and Bernard's Cantica sermons,
+and Ecclesiastes (Vulgate + Douay).
 
 Usage:
-    python scripts/ingest_song.py              # both works
+    python scripts/ingest_song.py              # every work
     python scripts/ingest_song.py canticum
     python scripts/ingest_song.py cantica
+    python scripts/ingest_song.py ecclesiastes
 """
 
 from __future__ import annotations
@@ -121,6 +123,23 @@ ROMAN = {
 ARABIC = {v: k for k, v in ROMAN.items() if k}
 
 EXPECTED_VERSES = {1: 16, 2: 17, 3: 11, 4: 16, 5: 17, 6: 12, 7: 13, 8: 14}
+
+# Clementine Ecclesiastes: 12 chapters, 222 verses. The Challoner Douay follows
+# the same Vulgate index verse for verse, so no join or split is needed.
+ECCLESIASTES_VERSES = {
+    1: 18,
+    2: 26,
+    3: 22,
+    4: 17,
+    5: 19,
+    6: 11,
+    7: 30,
+    8: 17,
+    9: 18,
+    10: 20,
+    11: 10,
+    12: 14,
+}
 
 
 def fetch(url: str) -> bytes:
@@ -239,17 +258,32 @@ def parse_vulgate(wikitext: str) -> dict[int, dict[int, str]]:
     return chapters
 
 
-def parse_douay(raw: str) -> dict[int, dict[int, str]]:
-    start = raw.find("SOLOMON'S CANTICLE OF CANTICLES")
+def parse_douay_book(
+    raw: str,
+    heading: str,
+    chapter_name: str,
+    end_marker: str | None = None,
+) -> dict[int, dict[int, str]]:
+    """One Douay-Rheims book out of a Project Gutenberg plain-text edition.
+
+    `heading` anchors the book, and `end_marker` cuts the section at the next
+    book so that its verse numbers cannot leak into this one — the whole Bible
+    (#8300) runs every book together. Challoner notes are dropped: they are the
+    lines that open with the words they gloss and carry an ellipsis.
+    """
+    start = raw.find(heading)
     if start < 0:
         start = 0
-    end = raw.find("*** END OF THE PROJECT GUTENBERG")
+    end = raw.find(end_marker, start + 1) if end_marker else -1
+    if end < 0:
+        end = raw.find("*** END OF THE PROJECT GUTENBERG")
     body = raw[start : end if end > 0 else None]
     chapters: dict[int, dict[int, str]] = {}
     current_ch = 0
     current_vs = 0
     buf: list[str] = []
     skip_notes = False
+    chapter_match = re.compile(rf"{re.escape(chapter_name)} Chapter\s+(\d+)\s*$")
 
     def flush() -> None:
         if current_ch and current_vs and buf:
@@ -259,7 +293,7 @@ def parse_douay(raw: str) -> dict[int, dict[int, str]]:
 
     for line in body.splitlines():
         line = line.strip()
-        ch_m = re.match(r"Canticle of Canticles Chapter\s+(\d+)\s*$", line)
+        ch_m = chapter_match.match(line)
         if ch_m:
             flush()
             current_ch = int(ch_m.group(1))
@@ -284,6 +318,10 @@ def parse_douay(raw: str) -> dict[int, dict[int, str]]:
             buf.append(line)
     flush()
     return chapters
+
+
+def parse_douay(raw: str) -> dict[int, dict[int, str]]:
+    return parse_douay_book(raw, "SOLOMON'S CANTICLE OF CANTICLES", "Canticle of Canticles")
 
 
 def ingest_canticum() -> None:
@@ -364,6 +402,101 @@ def ingest_canticum() -> None:
         encoding="utf-8",
     )
     print("Wrote src/content/canticum/")
+
+
+# ---------------------------------------------------------------------------
+# Ecclesiastes
+# ---------------------------------------------------------------------------
+
+
+def ingest_ecclesiastes() -> None:
+    CACHE.mkdir(parents=True, exist_ok=True)
+    wiki_path = CACHE / "ecclesiastes.json"
+    douay_path = CACHE / "douay-bible.txt"
+    if not wiki_path.exists():
+        wiki_path.write_bytes(
+            fetch(
+                "https://la.wikisource.org/w/api.php?action=query"
+                "&titles=Vulgata_Clementina/Liber_Ecclesiastes"
+                "&prop=revisions&rvprop=content&format=json&formatversion=2"
+            )
+        )
+    if not douay_path.exists():
+        douay_path.write_bytes(
+            fetch("https://www.gutenberg.org/cache/epub/8300/pg8300.txt")
+        )
+
+    wiki = json.loads(wiki_path.read_text(encoding="utf-8"))
+    wikitext = wiki["query"]["pages"][0]["revisions"][0]["content"]
+    latin = parse_vulgate(wikitext)
+    english = parse_douay_book(
+        douay_path.read_text(encoding="utf-8"),
+        "\nECCLESIASTES\n",
+        "Ecclesiastes",
+        end_marker="SOLOMON'S CANTICLE OF CANTICLES",
+    )
+
+    print("Ecclesiastes verse counts:")
+    chapters = []
+    douay_out: dict[str, dict[str, str]] = {}
+    for cap in range(1, 13):
+        verses = latin.get(cap, {})
+        eng = english.get(cap, {})
+        expected = ECCLESIASTES_VERSES[cap]
+        latin_n = sorted(verses)
+        eng_n = sorted(eng)
+        print(f"  cap {cap}: latin {len(latin_n)} english {len(eng_n)} expected {expected}")
+        if latin_n != list(range(1, expected + 1)):
+            raise SystemExit(f"Ecclesiastes Latin verses unexpected in cap {cap}: {latin_n}")
+        if eng_n != latin_n:
+            raise SystemExit(f"Ecclesiastes Douay verses unexpected in cap {cap}: {eng_n}")
+        missing = [n for n in latin_n if not eng.get(n)]
+        if missing:
+            raise SystemExit(f"Ecclesiastes Douay verses empty in cap {cap}: {missing}")
+        paragraphs = [{"n": str(n), "latin": verses[n]} for n in latin_n]
+        chapters.append(
+            {
+                "id": f"ecclesiastes:{cap}",
+                "number": cap,
+                "title": f"Caput {cap}",
+                "md_heading": f"Caput {cap}",
+                "heading": "",
+                "paragraphs": paragraphs,
+            }
+        )
+        douay_out[str(cap)] = {str(n): eng[n] for n in latin_n}
+
+    dest = ROOT / "src/content/ecclesiastes"
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "renderings").mkdir(exist_ok=True)
+    write_latin_md(
+        dest / "latin.md",
+        "Liber Ecclesiastes (Vulgata Clementina)",
+        "App working text: Vulgata Clementina, Liber Ecclesiastes (qui ab Hebræis Coheleth "
+        "appellatur), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate "
+        "Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file.",
+        chapters,
+    )
+    write_scaffold(dest / "scaffold.ts", "ecclesiastes", chapters)
+    (dest / "renderings/douay.json").write_text(
+        json.dumps(
+            {
+                "source": "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+                "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+                "the Ecclesiastes section; Challoner notes are omitted and hyphenation is "
+                "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+                "latin.md, which the Challoner Douay matches verse for verse.",
+                "chapters": douay_out,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote src/content/ecclesiastes/ ({sum(len(c) for c in douay_out.values())} verses)")
 
 
 # ---------------------------------------------------------------------------
@@ -657,6 +790,8 @@ def main() -> None:
         ingest_canticum()
     if which in {"all", "cantica"}:
         ingest_cantica()
+    if which in {"all", "ecclesiastes"}:
+        ingest_ecclesiastes()
 
 
 if __name__ == "__main__":

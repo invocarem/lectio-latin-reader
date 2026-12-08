@@ -1,0 +1,10493 @@
+{
+  "source": "src/content/ecclesiastes/latin.md",
+  "form_count": 1498,
+  "token_count": 3823,
+  "forms": [
+    {
+      "form": "et",
+      "key": "et",
+      "query": "et",
+      "count": 315,
+      "first": "1"
+    },
+    {
+      "form": "in",
+      "key": "in",
+      "query": "in",
+      "count": 125,
+      "first": "1"
+    },
+    {
+      "form": "est",
+      "key": "est",
+      "query": "est",
+      "count": 89,
+      "first": "1"
+    },
+    {
+      "form": "non",
+      "key": "non",
+      "query": "non",
+      "count": 48,
+      "first": "1"
+    },
+    {
+      "form": "qui",
+      "key": "qui",
+      "query": "qui",
+      "count": 46,
+      "first": "1"
+    },
+    {
+      "form": "quod",
+      "key": "quod",
+      "query": "quod",
+      "count": 42,
+      "first": "1"
+    },
+    {
+      "form": "tempus",
+      "key": "tempus",
+      "query": "tempus",
+      "count": 35,
+      "first": "3"
+    },
+    {
+      "form": "sub",
+      "key": "sub",
+      "query": "sub",
+      "count": 32,
+      "first": "1"
+    },
+    {
+      "form": "ut",
+      "key": "ut",
+      "query": "ut",
+      "count": 31,
+      "first": "1"
+    },
+    {
+      "form": "sole",
+      "key": "sole",
+      "query": "sole",
+      "count": 30,
+      "first": "1"
+    },
+    {
+      "form": "hoc",
+      "key": "hoc",
+      "query": "hoc",
+      "count": 30,
+      "first": "1"
+    },
+    {
+      "form": "ad",
+      "key": "ad",
+      "query": "ad",
+      "count": 28,
+      "first": "1"
+    },
+    {
+      "form": "nec",
+      "key": "nec",
+      "query": "nec",
+      "count": 26,
+      "first": "1"
+    },
+    {
+      "form": "Quid",
+      "key": "quid",
+      "query": "quid",
+      "count": 24,
+      "first": "1"
+    },
+    {
+      "form": "quae",
+      "key": "quae",
+      "query": "quae",
+      "count": 23,
+      "first": "1"
+    },
+    {
+      "form": "enim",
+      "key": "enim",
+      "query": "enim",
+      "count": 22,
+      "first": "1"
+    },
+    {
+      "form": "homo",
+      "key": "homo",
+      "query": "homo",
+      "count": 21,
+      "first": "1"
+    },
+    {
+      "form": "sunt",
+      "key": "sunt",
+      "query": "sunt",
+      "count": 21,
+      "first": "1"
+    },
+    {
+      "form": "Deus",
+      "key": "deus",
+      "query": "deus",
+      "count": 21,
+      "first": "1"
+    },
+    {
+      "form": "Vanitas",
+      "key": "vanitas",
+      "query": "uanitas",
+      "count": 20,
+      "first": "1"
+    },
+    {
+      "form": "quam",
+      "key": "quam",
+      "query": "quam",
+      "count": 20,
+      "first": "3"
+    },
+    {
+      "form": "si",
+      "key": "si",
+      "query": "si",
+      "count": 19,
+      "first": "2"
+    },
+    {
+      "form": "quia",
+      "key": "quia",
+      "query": "quia",
+      "count": 19,
+      "first": "4"
+    },
+    {
+      "form": "de",
+      "key": "de",
+      "query": "de",
+      "count": 18,
+      "first": "1"
+    },
+    {
+      "form": "sed",
+      "key": "sed",
+      "query": "sed",
+      "count": 18,
+      "first": "1"
+    },
+    {
+      "form": "Ne",
+      "key": "ne",
+      "query": "ne",
+      "count": 18,
+      "first": "5"
+    },
+    {
+      "form": "eius",
+      "key": "eius",
+      "query": "eius",
+      "count": 17,
+      "first": "2"
+    },
+    {
+      "form": "Vidi",
+      "key": "vidi",
+      "query": "uidi",
+      "count": 16,
+      "first": "1"
+    },
+    {
+      "form": "sapientia",
+      "key": "sapientia",
+      "query": "sapientia",
+      "count": 16,
+      "first": "1"
+    },
+    {
+      "form": "cor",
+      "key": "cor",
+      "query": "cor",
+      "count": 15,
+      "first": "1"
+    },
+    {
+      "form": "sit",
+      "key": "sit",
+      "query": "sit",
+      "count": 15,
+      "first": "1"
+    },
+    {
+      "form": "omnia",
+      "key": "omnia",
+      "query": "omnia",
+      "count": 14,
+      "first": "1"
+    },
+    {
+      "form": "cum",
+      "key": "cum",
+      "query": "cum",
+      "count": 14,
+      "first": "2"
+    },
+    {
+      "form": "suo",
+      "key": "suo",
+      "query": "suo",
+      "count": 13,
+      "first": "1"
+    },
+    {
+      "form": "labore",
+      "key": "labore",
+      "query": "labore",
+      "count": 12,
+      "first": "1"
+    },
+    {
+      "form": "spiritus",
+      "key": "spiritus",
+      "query": "spiritus",
+      "count": 12,
+      "first": "1"
+    },
+    {
+      "form": "suae",
+      "key": "suae",
+      "query": "suae",
+      "count": 12,
+      "first": "2"
+    },
+    {
+      "form": "super",
+      "key": "super",
+      "query": "super",
+      "count": 12,
+      "first": "5"
+    },
+    {
+      "form": "quoque",
+      "key": "quoque",
+      "query": "quoque",
+      "count": 11,
+      "first": "1"
+    },
+    {
+      "form": "ei",
+      "key": "ei",
+      "query": "ei",
+      "count": 11,
+      "first": "2"
+    },
+    {
+      "form": "tuum",
+      "key": "tuum",
+      "query": "tuum",
+      "count": 11,
+      "first": "4"
+    },
+    {
+      "form": "habet",
+      "key": "habet",
+      "query": "habet",
+      "count": 10,
+      "first": "1"
+    },
+    {
+      "form": "meo",
+      "key": "meo",
+      "query": "meo",
+      "count": 10,
+      "first": "1"
+    },
+    {
+      "form": "a",
+      "key": "a",
+      "query": "a",
+      "count": 10,
+      "first": "2"
+    },
+    {
+      "form": "se",
+      "key": "se",
+      "query": "se",
+      "count": 10,
+      "first": "2"
+    },
+    {
+      "form": "esse",
+      "key": "esse",
+      "query": "esse",
+      "count": 10,
+      "first": "2"
+    },
+    {
+      "form": "melius",
+      "key": "melius",
+      "query": "melius",
+      "count": 10,
+      "first": "2"
+    },
+    {
+      "form": "Quis",
+      "key": "quis",
+      "query": "quis",
+      "count": 10,
+      "first": "2"
+    },
+    {
+      "form": "illius",
+      "key": "illius",
+      "query": "illius",
+      "count": 10,
+      "first": "3"
+    },
+    {
+      "form": "per",
+      "key": "per",
+      "query": "per",
+      "count": 9,
+      "first": "1"
+    },
+    {
+      "form": "Nihil",
+      "key": "nihil",
+      "query": "nihil",
+      "count": 9,
+      "first": "1"
+    },
+    {
+      "form": "dedit",
+      "key": "dedit",
+      "query": "dedit",
+      "count": 9,
+      "first": "1"
+    },
+    {
+      "form": "hominum",
+      "key": "hominum",
+      "query": "hominum",
+      "count": 9,
+      "first": "1"
+    },
+    {
+      "form": "me",
+      "key": "me",
+      "query": "me",
+      "count": 9,
+      "first": "1"
+    },
+    {
+      "form": "opera",
+      "key": "opera",
+      "query": "opera",
+      "count": 9,
+      "first": "2"
+    },
+    {
+      "form": "post",
+      "key": "post",
+      "query": "post",
+      "count": 9,
+      "first": "2"
+    },
+    {
+      "form": "Dei",
+      "key": "dei",
+      "query": "dei",
+      "count": 9,
+      "first": "2"
+    },
+    {
+      "form": "bonum",
+      "key": "bonum",
+      "query": "bonum",
+      "count": 9,
+      "first": "3"
+    },
+    {
+      "form": "Sicut",
+      "key": "sicut",
+      "query": "sicut",
+      "count": 9,
+      "first": "3"
+    },
+    {
+      "form": "sic",
+      "key": "sic",
+      "query": "sic",
+      "count": 9,
+      "first": "3"
+    },
+    {
+      "form": "Melior",
+      "key": "melior",
+      "query": "melior",
+      "count": 9,
+      "first": "4"
+    },
+    {
+      "form": "Verba",
+      "key": "verba",
+      "query": "uerba",
+      "count": 8,
+      "first": "1"
+    },
+    {
+      "form": "erit",
+      "key": "erit",
+      "query": "erit",
+      "count": 8,
+      "first": "1"
+    },
+    {
+      "form": "cuncta",
+      "key": "cuncta",
+      "query": "cuncta",
+      "count": 8,
+      "first": "1"
+    },
+    {
+      "form": "corde",
+      "key": "corde",
+      "query": "corde",
+      "count": 8,
+      "first": "1"
+    },
+    {
+      "form": "esset",
+      "key": "esset",
+      "query": "esset",
+      "count": 8,
+      "first": "1"
+    },
+    {
+      "form": "eo",
+      "key": "eo",
+      "query": "eo",
+      "count": 8,
+      "first": "1"
+    },
+    {
+      "form": "sapientiam",
+      "key": "sapientiam",
+      "query": "sapientiam",
+      "count": 8,
+      "first": "2"
+    },
+    {
+      "form": "ergo",
+      "key": "ergo",
+      "query": "ergo",
+      "count": 8,
+      "first": "2"
+    },
+    {
+      "form": "tempore",
+      "key": "tempore",
+      "query": "tempore",
+      "count": 8,
+      "first": "3"
+    },
+    {
+      "form": "tua",
+      "key": "tua",
+      "query": "tua",
+      "count": 8,
+      "first": "7"
+    },
+    {
+      "form": "universa",
+      "key": "universa",
+      "query": "uniuersa",
+      "count": 7,
+      "first": "1"
+    },
+    {
+      "form": "Ego",
+      "key": "ego",
+      "query": "ego",
+      "count": 7,
+      "first": "1"
+    },
+    {
+      "form": "omnibus",
+      "key": "omnibus",
+      "query": "omnibus",
+      "count": 7,
+      "first": "1"
+    },
+    {
+      "form": "fiunt",
+      "key": "fiunt",
+      "query": "fiunt",
+      "count": 7,
+      "first": "1"
+    },
+    {
+      "form": "omnes",
+      "key": "omnes",
+      "query": "omnes",
+      "count": 7,
+      "first": "1"
+    },
+    {
+      "form": "multa",
+      "key": "multa",
+      "query": "multa",
+      "count": 7,
+      "first": "1"
+    },
+    {
+      "form": "vitae",
+      "key": "vitae",
+      "query": "uitae",
+      "count": 7,
+      "first": "2"
+    },
+    {
+      "form": "mihi",
+      "key": "mihi",
+      "query": "mihi",
+      "count": 7,
+      "first": "2"
+    },
+    {
+      "form": "eis",
+      "key": "eis",
+      "query": "eis",
+      "count": 7,
+      "first": "2"
+    },
+    {
+      "form": "sapiens",
+      "key": "sapiens",
+      "query": "sapiens",
+      "count": 7,
+      "first": "2"
+    },
+    {
+      "form": "homini",
+      "key": "homini",
+      "query": "homini",
+      "count": 7,
+      "first": "2"
+    },
+    {
+      "form": "malum",
+      "key": "malum",
+      "query": "malum",
+      "count": 7,
+      "first": "2"
+    },
+    {
+      "form": "terram",
+      "key": "terram",
+      "query": "terram",
+      "count": 7,
+      "first": "3"
+    },
+    {
+      "form": "eum",
+      "key": "eum",
+      "query": "eum",
+      "count": 7,
+      "first": "3"
+    },
+    {
+      "form": "ex",
+      "key": "ex",
+      "query": "ex",
+      "count": 7,
+      "first": "5"
+    },
+    {
+      "form": "diebus",
+      "key": "diebus",
+      "query": "diebus",
+      "count": 7,
+      "first": "5"
+    },
+    {
+      "form": "quasi",
+      "key": "quasi",
+      "query": "quasi",
+      "count": 7,
+      "first": "8"
+    },
+    {
+      "form": "amplius",
+      "key": "amplius",
+      "query": "amplius",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "terra",
+      "key": "terra",
+      "query": "terra",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "futurum",
+      "key": "futurum",
+      "query": "futurum",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "fuerunt",
+      "key": "fuerunt",
+      "query": "fuerunt",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "ante",
+      "key": "ante",
+      "query": "ante",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "eorum",
+      "key": "eorum",
+      "query": "eorum",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "afflictio",
+      "key": "afflictio",
+      "query": "afflictio",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "sum",
+      "key": "sum",
+      "query": "sum",
+      "count": 6,
+      "first": "1"
+    },
+    {
+      "form": "Dixi",
+      "key": "dixi",
+      "query": "dixi",
+      "count": 6,
+      "first": "2"
+    },
+    {
+      "form": "omni",
+      "key": "omni",
+      "query": "omni",
+      "count": 6,
+      "first": "2"
+    },
+    {
+      "form": "manus",
+      "key": "manus",
+      "query": "manus",
+      "count": 6,
+      "first": "2"
+    },
+    {
+      "form": "stultus",
+      "key": "stultus",
+      "query": "stultus",
+      "count": 6,
+      "first": "2"
+    },
+    {
+      "form": "unus",
+      "key": "unus",
+      "query": "unus",
+      "count": 6,
+      "first": "2"
+    },
+    {
+      "form": "stulti",
+      "key": "stulti",
+      "query": "stulti",
+      "count": 6,
+      "first": "2"
+    },
+    {
+      "form": "ab",
+      "key": "ab",
+      "query": "ab",
+      "count": 6,
+      "first": "3"
+    },
+    {
+      "form": "vita",
+      "key": "vita",
+      "query": "uita",
+      "count": 6,
+      "first": "3"
+    },
+    {
+      "form": "sua",
+      "key": "sua",
+      "query": "sua",
+      "count": 6,
+      "first": "3"
+    },
+    {
+      "form": "hominis",
+      "key": "hominis",
+      "query": "hominis",
+      "count": 6,
+      "first": "3"
+    },
+    {
+      "form": "unum",
+      "key": "unum",
+      "query": "unum",
+      "count": 6,
+      "first": "3"
+    },
+    {
+      "form": "contra",
+      "key": "contra",
+      "query": "contra",
+      "count": 6,
+      "first": "4"
+    },
+    {
+      "form": "neque",
+      "key": "neque",
+      "query": "neque",
+      "count": 6,
+      "first": "5"
+    },
+    {
+      "form": "haec",
+      "key": "haec",
+      "query": "haec",
+      "count": 6,
+      "first": "5"
+    },
+    {
+      "form": "Ierusalem",
+      "key": "ierusalem",
+      "query": "ierusalem",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "Ecclesiastes",
+      "key": "ecclesiastes",
+      "query": "ecclesiastes",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "quo",
+      "key": "quo",
+      "query": "quo",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "autem",
+      "key": "autem",
+      "query": "autem",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "locum",
+      "key": "locum",
+      "query": "locum",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "futura",
+      "key": "futura",
+      "query": "futura",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "rex",
+      "key": "rex",
+      "query": "rex",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "Hanc",
+      "key": "hanc",
+      "query": "hanc",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "ea",
+      "key": "ea",
+      "query": "ea",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "stultorum",
+      "key": "stultorum",
+      "query": "stultorum",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "meum",
+      "key": "meum",
+      "query": "meum",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "atque",
+      "key": "atque",
+      "query": "atque",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "his",
+      "key": "his",
+      "query": "his",
+      "count": 5,
+      "first": "1"
+    },
+    {
+      "form": "bonis",
+      "key": "bonis",
+      "query": "bonis",
+      "count": 5,
+      "first": "2"
+    },
+    {
+      "form": "meam",
+      "key": "meam",
+      "query": "meam",
+      "count": 5,
+      "first": "2"
+    },
+    {
+      "form": "dierum",
+      "key": "dierum",
+      "query": "dierum",
+      "count": 5,
+      "first": "2"
+    },
+    {
+      "form": "Sapientis",
+      "key": "sapientis",
+      "query": "sapientis",
+      "count": 5,
+      "first": "2"
+    },
+    {
+      "form": "Deo",
+      "key": "deo",
+      "query": "deo",
+      "count": 5,
+      "first": "2"
+    },
+    {
+      "form": "Ubi",
+      "key": "ubi",
+      "query": "ubi",
+      "count": 5,
+      "first": "5"
+    },
+    {
+      "form": "Deum",
+      "key": "deum",
+      "query": "deum",
+      "count": 5,
+      "first": "5"
+    },
+    {
+      "form": "divitias",
+      "key": "divitias",
+      "query": "diuitias",
+      "count": 5,
+      "first": "5"
+    },
+    {
+      "form": "cunctis",
+      "key": "cunctis",
+      "query": "cunctis",
+      "count": 5,
+      "first": "5"
+    },
+    {
+      "form": "fuerit",
+      "key": "fuerit",
+      "query": "fuerit",
+      "count": 5,
+      "first": "6"
+    },
+    {
+      "form": "inveni",
+      "key": "inveni",
+      "query": "inueni",
+      "count": 5,
+      "first": "7"
+    },
+    {
+      "form": "suum",
+      "key": "suum",
+      "query": "suum",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "unde",
+      "key": "unde",
+      "query": "unde",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "potest",
+      "key": "potest",
+      "query": "potest",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "Ecce",
+      "key": "ecce",
+      "query": "ecce",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "filiis",
+      "key": "filiis",
+      "query": "filiis",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "mea",
+      "key": "mea",
+      "query": "mea",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "stultitiam",
+      "key": "stultitiam",
+      "query": "stultitiam",
+      "count": 4,
+      "first": "1"
+    },
+    {
+      "form": "numero",
+      "key": "numero",
+      "query": "numero",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "partem",
+      "key": "partem",
+      "query": "partem",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "quibus",
+      "key": "quibus",
+      "query": "quibus",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "vanitatem",
+      "key": "vanitatem",
+      "query": "uanitatem",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "afflictionem",
+      "key": "afflictionem",
+      "query": "afflictionem",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "possit",
+      "key": "possit",
+      "query": "possit",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "prodest",
+      "key": "prodest",
+      "query": "prodest",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "mala",
+      "key": "mala",
+      "query": "mala",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "dies",
+      "key": "dies",
+      "query": "dies",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "bona",
+      "key": "bona",
+      "query": "bona",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "ita",
+      "key": "ita",
+      "query": "ita",
+      "count": 4,
+      "first": "2"
+    },
+    {
+      "form": "habent",
+      "key": "habent",
+      "query": "habent",
+      "count": 4,
+      "first": "3"
+    },
+    {
+      "form": "fecit",
+      "key": "fecit",
+      "query": "fecit",
+      "count": 4,
+      "first": "3"
+    },
+    {
+      "form": "nisi",
+      "key": "nisi",
+      "query": "nisi",
+      "count": 4,
+      "first": "3"
+    },
+    {
+      "form": "omnis",
+      "key": "omnis",
+      "query": "omnis",
+      "count": 4,
+      "first": "3"
+    },
+    {
+      "form": "loco",
+      "key": "loco",
+      "query": "loco",
+      "count": 4,
+      "first": "3"
+    },
+    {
+      "form": "magis",
+      "key": "magis",
+      "query": "magis",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "viventes",
+      "key": "viventes",
+      "query": "uiuentes",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "ceciderit",
+      "key": "ceciderit",
+      "query": "ceciderit",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "quomodo",
+      "key": "quomodo",
+      "query": "quomodo",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "domum",
+      "key": "domum",
+      "query": "domum",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "Multo",
+      "key": "multo",
+      "query": "multo",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "mali",
+      "key": "mali",
+      "query": "mali",
+      "count": 4,
+      "first": "4"
+    },
+    {
+      "form": "tu",
+      "key": "tu",
+      "query": "tu",
+      "count": 4,
+      "first": "5"
+    },
+    {
+      "form": "sermones",
+      "key": "sermones",
+      "query": "sermones",
+      "count": 4,
+      "first": "5"
+    },
+    {
+      "form": "tui",
+      "key": "tui",
+      "query": "tui",
+      "count": 4,
+      "first": "5"
+    },
+    {
+      "form": "sive",
+      "key": "sive",
+      "query": "siue",
+      "count": 4,
+      "first": "5"
+    },
+    {
+      "form": "comedat",
+      "key": "comedat",
+      "query": "comedat",
+      "count": 4,
+      "first": "5"
+    },
+    {
+      "form": "sapientium",
+      "key": "sapientium",
+      "query": "sapientium",
+      "count": 4,
+      "first": "7"
+    },
+    {
+      "form": "plus",
+      "key": "plus",
+      "query": "plus",
+      "count": 4,
+      "first": "7"
+    },
+    {
+      "form": "tuo",
+      "key": "tuo",
+      "query": "tuo",
+      "count": 4,
+      "first": "7"
+    },
+    {
+      "form": "principes",
+      "key": "principes",
+      "query": "principes",
+      "count": 4,
+      "first": "7"
+    },
+    {
+      "form": "eam",
+      "key": "eam",
+      "query": "eam",
+      "count": 4,
+      "first": "7"
+    },
+    {
+      "form": "panem",
+      "key": "panem",
+      "query": "panem",
+      "count": 4,
+      "first": "9"
+    },
+    {
+      "form": "tuae",
+      "key": "tuae",
+      "query": "tuae",
+      "count": 4,
+      "first": "9"
+    },
+    {
+      "form": "cuius",
+      "key": "cuius",
+      "query": "cuius",
+      "count": 4,
+      "first": "10"
+    },
+    {
+      "form": "vanitatum",
+      "key": "vanitatum",
+      "query": "uanitatum",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "dixit",
+      "key": "dixit",
+      "query": "dixit",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "Ipsum",
+      "key": "ipsum",
+      "query": "ipsum",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "iam",
+      "key": "iam",
+      "query": "iam",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "memoria",
+      "key": "memoria",
+      "query": "memoria",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "apud",
+      "key": "apud",
+      "query": "apud",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "eos",
+      "key": "eos",
+      "query": "eos",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "dicens",
+      "key": "dicens",
+      "query": "dicens",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "didici",
+      "key": "didici",
+      "query": "didici",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "scirem",
+      "key": "scirem",
+      "query": "scirem",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "labor",
+      "key": "labor",
+      "query": "labor",
+      "count": 3,
+      "first": "1"
+    },
+    {
+      "form": "deliciis",
+      "key": "deliciis",
+      "query": "deliciis",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "errorem",
+      "key": "errorem",
+      "query": "errorem",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "frustra",
+      "key": "frustra",
+      "query": "frustra",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "opus",
+      "key": "opus",
+      "query": "opus",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "servos",
+      "key": "servos",
+      "query": "seruos",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "ultra",
+      "key": "ultra",
+      "query": "ultra",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "filiorum",
+      "key": "filiorum",
+      "query": "filiorum",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "oculi",
+      "key": "oculi",
+      "query": "oculi",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "meae",
+      "key": "meae",
+      "query": "meae",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "tenebris",
+      "key": "tenebris",
+      "query": "tenebris",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "similiter",
+      "key": "similiter",
+      "query": "similiter",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "tempora",
+      "key": "tempora",
+      "query": "tempora",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "pariter",
+      "key": "pariter",
+      "query": "pariter",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "idcirco",
+      "key": "idcirco",
+      "query": "idcirco",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "qua",
+      "key": "qua",
+      "query": "qua",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "quidquam",
+      "key": "quidquam",
+      "query": "quidquam",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "alius",
+      "key": "alius",
+      "query": "alius",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "afflictione",
+      "key": "afflictione",
+      "query": "afflictione",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "nonne",
+      "key": "nonne",
+      "query": "nonne",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "suis",
+      "key": "suis",
+      "query": "suis",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "bono",
+      "key": "bono",
+      "query": "bono",
+      "count": 3,
+      "first": "2"
+    },
+    {
+      "form": "inveniat",
+      "key": "inveniat",
+      "query": "inueniat",
+      "count": 3,
+      "first": "3"
+    },
+    {
+      "form": "finem",
+      "key": "finem",
+      "query": "finem",
+      "count": 3,
+      "first": "3"
+    },
+    {
+      "form": "comedit",
+      "key": "comedit",
+      "query": "comedit",
+      "count": 3,
+      "first": "3"
+    },
+    {
+      "form": "illa",
+      "key": "illa",
+      "query": "illa",
+      "count": 3,
+      "first": "3"
+    },
+    {
+      "form": "opere",
+      "key": "opere",
+      "query": "opere",
+      "count": 3,
+      "first": "3"
+    },
+    {
+      "form": "adducet",
+      "key": "adducet",
+      "query": "adducet",
+      "count": 3,
+      "first": "3"
+    },
+    {
+      "form": "alia",
+      "key": "alia",
+      "query": "alia",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "Cui",
+      "key": "cui",
+      "query": "cui",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "pessima",
+      "key": "pessima",
+      "query": "pessima",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "simul",
+      "key": "simul",
+      "query": "simul",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "pauper",
+      "key": "pauper",
+      "query": "pauper",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "nescit",
+      "key": "nescit",
+      "query": "nescit",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "pro",
+      "key": "pro",
+      "query": "pro",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "omnium",
+      "key": "omnium",
+      "query": "omnium",
+      "count": 3,
+      "first": "4"
+    },
+    {
+      "form": "multis",
+      "key": "multis",
+      "query": "multis",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "stultitia",
+      "key": "stultitia",
+      "query": "stultitia",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "tuam",
+      "key": "tuam",
+      "query": "tuam",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "dicas",
+      "key": "dicas",
+      "query": "dicas",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "oculis",
+      "key": "oculis",
+      "query": "oculis",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "multum",
+      "key": "multum",
+      "query": "multum",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "venit",
+      "key": "venit",
+      "query": "uenit",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "laetitia",
+      "key": "laetitia",
+      "query": "laetitia",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "ipse",
+      "key": "ipse",
+      "query": "ipse",
+      "count": 3,
+      "first": "5"
+    },
+    {
+      "form": "potestatem",
+      "key": "potestatem",
+      "query": "potestatem",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "illud",
+      "key": "illud",
+      "query": "illud",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "vixerit",
+      "key": "vixerit",
+      "query": "uixerit",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "anima",
+      "key": "anima",
+      "query": "anima",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "nomen",
+      "key": "nomen",
+      "query": "nomen",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "solem",
+      "key": "solem",
+      "query": "solem",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "Etiam",
+      "key": "etiam",
+      "query": "etiam",
+      "count": 3,
+      "first": "6"
+    },
+    {
+      "form": "aut",
+      "key": "aut",
+      "query": "aut",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "poterit",
+      "key": "poterit",
+      "query": "poterit",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "die",
+      "key": "die",
+      "query": "die",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "finis",
+      "key": "finis",
+      "query": "finis",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "vanitatis",
+      "key": "vanitatis",
+      "query": "uanitatis",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "iustus",
+      "key": "iustus",
+      "query": "iustus",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "te",
+      "key": "te",
+      "query": "te",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "tibi",
+      "key": "tibi",
+      "query": "tibi",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "rationem",
+      "key": "rationem",
+      "query": "rationem",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "peccator",
+      "key": "peccator",
+      "query": "peccator",
+      "count": 3,
+      "first": "7"
+    },
+    {
+      "form": "faciem",
+      "key": "faciem",
+      "query": "faciem",
+      "count": 3,
+      "first": "8"
+    },
+    {
+      "form": "malo",
+      "key": "malo",
+      "query": "malo",
+      "count": 3,
+      "first": "8"
+    },
+    {
+      "form": "via",
+      "key": "via",
+      "query": "uia",
+      "count": 3,
+      "first": "10"
+    },
+    {
+      "form": "nubes",
+      "key": "nubes",
+      "query": "nubes",
+      "count": 3,
+      "first": "11"
+    },
+    {
+      "form": "antequam",
+      "key": "antequam",
+      "query": "antequam",
+      "count": 3,
+      "first": "12"
+    },
+    {
+      "form": "filii",
+      "key": "filii",
+      "query": "filii",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "regis",
+      "key": "regis",
+      "query": "regis",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "universo",
+      "key": "universo",
+      "query": "uniuerso",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "Generatio",
+      "key": "generatio",
+      "query": "generatio",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "praeterit",
+      "key": "praeterit",
+      "query": "praeterit",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "sol",
+      "key": "sol",
+      "query": "sol",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "revertitur",
+      "key": "revertitur",
+      "query": "reuertitur",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "aquilonem",
+      "key": "aquilonem",
+      "query": "aquilonem",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "pergit",
+      "key": "pergit",
+      "query": "pergit",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "flumina",
+      "key": "flumina",
+      "query": "flumina",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "mare",
+      "key": "mare",
+      "query": "mare",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "revertuntur",
+      "key": "revertuntur",
+      "query": "reuertuntur",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "eas",
+      "key": "eas",
+      "query": "eas",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "factum",
+      "key": "factum",
+      "query": "factum",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "quisquam",
+      "key": "quisquam",
+      "query": "quisquam",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "dicere",
+      "key": "dicere",
+      "query": "dicere",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "quidem",
+      "key": "quidem",
+      "query": "quidem",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "postea",
+      "key": "postea",
+      "query": "postea",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "futuri",
+      "key": "futuri",
+      "query": "futuri",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "fui",
+      "key": "fui",
+      "query": "fui",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "animo",
+      "key": "animo",
+      "query": "animo",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "quaerere",
+      "key": "quaerere",
+      "query": "quaerere",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "sapienter",
+      "key": "sapienter",
+      "query": "sapienter",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "difficile",
+      "key": "difficile",
+      "query": "difficile",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "infinitus",
+      "key": "infinitus",
+      "query": "infinitus",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "numerus",
+      "key": "numerus",
+      "query": "numerus",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "magnus",
+      "key": "magnus",
+      "query": "magnus",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "erroresque",
+      "key": "erroresque",
+      "query": "erroresque",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "addit",
+      "key": "addit",
+      "query": "addit",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "scientiam",
+      "key": "scientiam",
+      "query": "scientiam",
+      "count": 2,
+      "first": "1"
+    },
+    {
+      "form": "Risum",
+      "key": "risum",
+      "query": "risum",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "gaudio",
+      "key": "gaudio",
+      "query": "gaudio",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "carnem",
+      "key": "carnem",
+      "query": "carnem",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "animam",
+      "key": "animam",
+      "query": "animam",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "feci",
+      "key": "feci",
+      "query": "feci",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "cuncti",
+      "key": "cuncti",
+      "query": "cuncti",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "multamque",
+      "key": "multamque",
+      "query": "multamque",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "ac",
+      "key": "ac",
+      "query": "ac",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "Cumque",
+      "key": "cumque",
+      "query": "cumque",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "labores",
+      "key": "labores",
+      "query": "labores",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "animi",
+      "key": "animi",
+      "query": "animi",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "capite",
+      "key": "capite",
+      "query": "capite",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "utriusque",
+      "key": "utriusque",
+      "query": "utriusque",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "interitus",
+      "key": "interitus",
+      "query": "interitus",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "dedi",
+      "key": "dedi",
+      "query": "dedi",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "mente",
+      "key": "mente",
+      "query": "mente",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "animadverti",
+      "key": "animadverti",
+      "query": "animaduerti",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "perpetuum",
+      "key": "perpetuum",
+      "query": "perpetuum",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "oblivione",
+      "key": "oblivione",
+      "query": "obliuione",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "moritur",
+      "key": "moritur",
+      "query": "moritur",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "industriam",
+      "key": "industriam",
+      "query": "industriam",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "quem",
+      "key": "quem",
+      "query": "quem",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "utrum",
+      "key": "utrum",
+      "query": "utrum",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "an",
+      "key": "an",
+      "query": "an",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "futurus",
+      "key": "futurus",
+      "query": "futurus",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "laboribus",
+      "key": "laboribus",
+      "query": "laboribus",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "laborare",
+      "key": "laborare",
+      "query": "laborare",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "requiescit",
+      "key": "requiescit",
+      "query": "requiescit",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "animae",
+      "key": "animae",
+      "query": "animae",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "manu",
+      "key": "manu",
+      "query": "manu",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "laetitiam",
+      "key": "laetitiam",
+      "query": "laetitiam",
+      "count": 2,
+      "first": "2"
+    },
+    {
+      "form": "caelo",
+      "key": "caelo",
+      "query": "caelo",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "lapides",
+      "key": "lapides",
+      "query": "lapides",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "loquendi",
+      "key": "loquendi",
+      "query": "loquendi",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "cognovi",
+      "key": "cognovi",
+      "query": "cognoui",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "laetari",
+      "key": "laetari",
+      "query": "laetari",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "facere",
+      "key": "facere",
+      "query": "facere",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "donum",
+      "key": "donum",
+      "query": "donum",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "impietatem",
+      "key": "impietatem",
+      "query": "impietatem",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "Iustum",
+      "key": "iustum",
+      "query": "iustum",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "impium",
+      "key": "impium",
+      "query": "impium",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "rei",
+      "key": "rei",
+      "query": "rei",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "iumentorum",
+      "key": "iumentorum",
+      "query": "iumentorum",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "facta",
+      "key": "facta",
+      "query": "facta",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "deorsum",
+      "key": "deorsum",
+      "query": "deorsum",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "hominem",
+      "key": "hominem",
+      "query": "hominem",
+      "count": 2,
+      "first": "3"
+    },
+    {
+      "form": "Verti",
+      "key": "verti",
+      "query": "uerti",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "calumnias",
+      "key": "calumnias",
+      "query": "calumnias",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "cunctorum",
+      "key": "cunctorum",
+      "query": "cunctorum",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "laudavi",
+      "key": "laudavi",
+      "query": "laudaui",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "natus",
+      "key": "natus",
+      "query": "natus",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "vidit",
+      "key": "vidit",
+      "query": "uidit",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "invidiae",
+      "key": "invidiae",
+      "query": "inuidiae",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "suas",
+      "key": "suas",
+      "query": "suas",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "reperi",
+      "key": "reperi",
+      "query": "reperi",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "filium",
+      "key": "filium",
+      "query": "filium",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "tamen",
+      "key": "tamen",
+      "query": "tamen",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "divitiis",
+      "key": "divitiis",
+      "query": "diuitiis",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "Vae",
+      "key": "vae",
+      "query": "uae",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "duo",
+      "key": "duo",
+      "query": "duo",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "quispiam",
+      "key": "quispiam",
+      "query": "quispiam",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "funiculus",
+      "key": "funiculus",
+      "query": "funiculus",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "puer",
+      "key": "puer",
+      "query": "puer",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "stulto",
+      "key": "stulto",
+      "query": "stulto",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "interdum",
+      "key": "interdum",
+      "query": "interdum",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "audias",
+      "key": "audias",
+      "query": "audias",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "nesciunt",
+      "key": "nesciunt",
+      "query": "nesciunt",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "faciunt",
+      "key": "faciunt",
+      "query": "faciunt",
+      "count": 2,
+      "first": "4"
+    },
+    {
+      "form": "velox",
+      "key": "velox",
+      "query": "uelox",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "coram",
+      "key": "coram",
+      "query": "coram",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "sint",
+      "key": "sint",
+      "query": "sint",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "pauci",
+      "key": "pauci",
+      "query": "pauci",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "Multas",
+      "key": "multas",
+      "query": "multas",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "somnia",
+      "key": "somnia",
+      "query": "somnia",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "sermonibus",
+      "key": "sermonibus",
+      "query": "sermonibus",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "reddere",
+      "key": "reddere",
+      "query": "reddere",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "stulta",
+      "key": "stulta",
+      "query": "stulta",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "quodcumque",
+      "key": "quodcumque",
+      "query": "quodcumque",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "os",
+      "key": "os",
+      "query": "os",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "forte",
+      "key": "forte",
+      "query": "forte",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "manuum",
+      "key": "manuum",
+      "query": "manuum",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "vero",
+      "key": "vero",
+      "query": "uero",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "time",
+      "key": "time",
+      "query": "time",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "negotio",
+      "key": "negotio",
+      "query": "negotio",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "implebitur",
+      "key": "implebitur",
+      "query": "implebitur",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "pecunia",
+      "key": "pecunia",
+      "query": "pecunia",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "comedunt",
+      "key": "comedunt",
+      "query": "comedunt",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "possessori",
+      "key": "possessori",
+      "query": "possessori",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "infirmitas",
+      "key": "infirmitas",
+      "query": "infirmitas",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "domini",
+      "key": "domini",
+      "query": "domini",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "revertetur",
+      "key": "revertetur",
+      "query": "reuertetur",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "secum",
+      "key": "secum",
+      "query": "secum",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "laboravit",
+      "key": "laboravit",
+      "query": "laborauit",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "ventum",
+      "key": "ventum",
+      "query": "uentum",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "tristitia",
+      "key": "tristitia",
+      "query": "tristitia",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "fruatur",
+      "key": "fruatur",
+      "query": "fruatur",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "quos",
+      "key": "quos",
+      "query": "quos",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "pars",
+      "key": "pars",
+      "query": "pars",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "substantiam",
+      "key": "substantiam",
+      "query": "substantiam",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "tribuit",
+      "key": "tribuit",
+      "query": "tribuit",
+      "count": 2,
+      "first": "5"
+    },
+    {
+      "form": "aliud",
+      "key": "aliud",
+      "query": "aliud",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "homines",
+      "key": "homines",
+      "query": "homines",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "vir",
+      "key": "vir",
+      "query": "uir",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "plures",
+      "key": "plures",
+      "query": "plures",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "illo",
+      "key": "illo",
+      "query": "illo",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "cognovit",
+      "key": "cognovit",
+      "query": "cognouit",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "annis",
+      "key": "annis",
+      "query": "annis",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "videre",
+      "key": "videre",
+      "query": "uidere",
+      "count": 2,
+      "first": "6"
+    },
+    {
+      "form": "necesse",
+      "key": "necesse",
+      "query": "necesse",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "umbra",
+      "key": "umbra",
+      "query": "umbra",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "indicare",
+      "key": "indicare",
+      "query": "indicare",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "mortis",
+      "key": "mortis",
+      "query": "mortis",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "ira",
+      "key": "ira",
+      "query": "ira",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "sapientem",
+      "key": "sapientem",
+      "query": "sapientem",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "perdet",
+      "key": "perdet",
+      "query": "perdet",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "cordis",
+      "key": "cordis",
+      "query": "cordis",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "protegit",
+      "key": "protegit",
+      "query": "protegit",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "nemo",
+      "key": "nemo",
+      "query": "nemo",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "ille",
+      "key": "ille",
+      "query": "ille",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "illam",
+      "key": "illam",
+      "query": "illam",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "malitia",
+      "key": "malitia",
+      "query": "malitia",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "Noli",
+      "key": "noli",
+      "query": "noli",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "erat",
+      "key": "erat",
+      "query": "erat",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "mulierem",
+      "key": "mulierem",
+      "query": "mulierem",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "adhuc",
+      "key": "adhuc",
+      "query": "adhuc",
+      "count": 2,
+      "first": "7"
+    },
+    {
+      "form": "facie",
+      "key": "facie",
+      "query": "facie",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "faciet",
+      "key": "faciet",
+      "query": "faciet",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "potestate",
+      "key": "potestate",
+      "query": "potestate",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "ignorat",
+      "key": "ignorat",
+      "query": "ignorat",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "praeterita",
+      "key": "praeterita",
+      "query": "praeterita",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "iustorum",
+      "key": "iustorum",
+      "query": "iustorum",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "operum",
+      "key": "operum",
+      "query": "operum",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "impio",
+      "key": "impio",
+      "query": "impio",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "iusti",
+      "key": "iusti",
+      "query": "iusti",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "intelligerem",
+      "key": "intelligerem",
+      "query": "intelligerem",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "minus",
+      "key": "minus",
+      "query": "minus",
+      "count": 2,
+      "first": "8"
+    },
+    {
+      "form": "inter",
+      "key": "inter",
+      "query": "inter",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "inferos",
+      "key": "inferos",
+      "query": "inferos",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "vinum",
+      "key": "vinum",
+      "query": "uinum",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "placent",
+      "key": "placent",
+      "query": "placent",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "erunt",
+      "key": "erunt",
+      "query": "erunt",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "capiuntur",
+      "key": "capiuntur",
+      "query": "capiuntur",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "aves",
+      "key": "aves",
+      "query": "aues",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "parva",
+      "key": "parva",
+      "query": "parua",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "viri",
+      "key": "viri",
+      "query": "uiri",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "urbem",
+      "key": "urbem",
+      "query": "urbem",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "suam",
+      "key": "suam",
+      "query": "suam",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "nullus",
+      "key": "nullus",
+      "query": "nullus",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "pauperis",
+      "key": "pauperis",
+      "query": "pauperis",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "silentio",
+      "key": "silentio",
+      "query": "silentio",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "principis",
+      "key": "principis",
+      "query": "principis",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "stultos",
+      "key": "stultos",
+      "query": "stultos",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "uno",
+      "key": "uno",
+      "query": "uno",
+      "count": 2,
+      "first": "9"
+    },
+    {
+      "form": "oris",
+      "key": "oris",
+      "query": "oris",
+      "count": 2,
+      "first": "10"
+    },
+    {
+      "form": "mane",
+      "key": "mane",
+      "query": "mane",
+      "count": 2,
+      "first": "10"
+    },
+    {
+      "form": "domus",
+      "key": "domus",
+      "query": "domus",
+      "count": 2,
+      "first": "10"
+    },
+    {
+      "form": "vocem",
+      "key": "vocem",
+      "query": "uocem",
+      "count": 2,
+      "first": "10"
+    },
+    {
+      "form": "illum",
+      "key": "illum",
+      "query": "illum",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "ignoras",
+      "key": "ignoras",
+      "query": "ignoras",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "nescis",
+      "key": "nescis",
+      "query": "nescis",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "lumen",
+      "key": "lumen",
+      "query": "lumen",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "adolescentia",
+      "key": "adolescentia",
+      "query": "adolescentia",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "iuventutis",
+      "key": "iuventutis",
+      "query": "iuuentutis",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "iudicium",
+      "key": "iudicium",
+      "query": "iudicium",
+      "count": 2,
+      "first": "11"
+    },
+    {
+      "form": "platea",
+      "key": "platea",
+      "query": "platea",
+      "count": 2,
+      "first": "12"
+    },
+    {
+      "form": "Ecclesiastae",
+      "key": "ecclesiastae",
+      "query": "ecclesiastae",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "David",
+      "key": "david",
+      "query": "dauid",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "laborat",
+      "key": "laborat",
+      "query": "laborat",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "advenit",
+      "key": "advenit",
+      "query": "aduenit",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "aeternum",
+      "key": "aeternum",
+      "query": "aeternum",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "stat",
+      "key": "stat",
+      "query": "stat",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Oritur",
+      "key": "oritur",
+      "query": "oritur",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "occidit",
+      "key": "occidit",
+      "query": "occidit",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "ibique",
+      "key": "ibique",
+      "query": "ibique",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "renascens",
+      "key": "renascens",
+      "query": "renascens",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "gyrat",
+      "key": "gyrat",
+      "query": "gyrat",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "meridiem",
+      "key": "meridiem",
+      "query": "meridiem",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "flectitur",
+      "key": "flectitur",
+      "query": "flectitur",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Lustrans",
+      "key": "lustrans",
+      "query": "lustrans",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "circuitu",
+      "key": "circuitu",
+      "query": "circuitu",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "circulos",
+      "key": "circulos",
+      "query": "circulos",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "suos",
+      "key": "suos",
+      "query": "suos",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "intrant",
+      "key": "intrant",
+      "query": "intrant",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "redundat",
+      "key": "redundat",
+      "query": "redundat",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "exeunt",
+      "key": "exeunt",
+      "query": "exeunt",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "iterum",
+      "key": "iterum",
+      "query": "iterum",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "fluant",
+      "key": "fluant",
+      "query": "fluant",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Cunctae",
+      "key": "cunctae",
+      "query": "cunctae",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "res",
+      "key": "res",
+      "query": "res",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "difficiles",
+      "key": "difficiles",
+      "query": "difficiles",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "explicare",
+      "key": "explicare",
+      "query": "explicare",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "sermone",
+      "key": "sermone",
+      "query": "sermone",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "saturatur",
+      "key": "saturatur",
+      "query": "saturatur",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "oculus",
+      "key": "oculus",
+      "query": "oculus",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "visu",
+      "key": "visu",
+      "query": "uisu",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "auris",
+      "key": "auris",
+      "query": "auris",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "auditu",
+      "key": "auditu",
+      "query": "auditu",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "impletur",
+      "key": "impletur",
+      "query": "impletur",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "fuit",
+      "key": "fuit",
+      "query": "fuit",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "faciendum",
+      "key": "faciendum",
+      "query": "faciendum",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "novum",
+      "key": "novum",
+      "query": "nouum",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "valet",
+      "key": "valet",
+      "query": "ualet",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "recens",
+      "key": "recens",
+      "query": "recens",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "praecessit",
+      "key": "praecessit",
+      "query": "praecessit",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "saeculis",
+      "key": "saeculis",
+      "query": "saeculis",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "nos",
+      "key": "nos",
+      "query": "nos",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "priorum",
+      "key": "priorum",
+      "query": "priorum",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "recordatio",
+      "key": "recordatio",
+      "query": "recordatio",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "novissimo",
+      "key": "novissimo",
+      "query": "nouissimo",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Isra",
+      "key": "isra",
+      "query": "isra",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "proposui",
+      "key": "proposui",
+      "query": "proposui",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "investigare",
+      "key": "investigare",
+      "query": "inuestigare",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "occupationem",
+      "key": "occupationem",
+      "query": "occupationem",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "pessimam",
+      "key": "pessimam",
+      "query": "pessimam",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "occuparentur",
+      "key": "occuparentur",
+      "query": "occuparentur",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Perversi",
+      "key": "perversi",
+      "query": "peruersi",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "corriguntur",
+      "key": "corriguntur",
+      "query": "corriguntur",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Locutus",
+      "key": "locutus",
+      "query": "locutus",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "effectus",
+      "key": "effectus",
+      "query": "effectus",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "praecessi",
+      "key": "praecessi",
+      "query": "praecessi",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "mens",
+      "key": "mens",
+      "query": "mens",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "contemplata",
+      "key": "contemplata",
+      "query": "contemplata",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Dedique",
+      "key": "dedique",
+      "query": "dedique",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "prudentiam",
+      "key": "prudentiam",
+      "query": "prudentiam",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "doctrinam",
+      "key": "doctrinam",
+      "query": "doctrinam",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "agnovi",
+      "key": "agnovi",
+      "query": "agnoui",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "indignatio",
+      "key": "indignatio",
+      "query": "indignatio",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "laborem",
+      "key": "laborem",
+      "query": "laborem",
+      "count": 1,
+      "first": "1"
+    },
+    {
+      "form": "Vadam",
+      "key": "vadam",
+      "query": "uadam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "affluam",
+      "key": "affluam",
+      "query": "affluam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "fruar",
+      "key": "fruar",
+      "query": "fruar",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "reputavi",
+      "key": "reputavi",
+      "query": "reputaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "deciperis",
+      "key": "deciperis",
+      "query": "deciperis",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Cogitavi",
+      "key": "cogitavi",
+      "query": "cogitaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "abstrahere",
+      "key": "abstrahere",
+      "query": "abstrahere",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "vino",
+      "key": "vino",
+      "query": "uino",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "transferrem",
+      "key": "transferrem",
+      "query": "transferrem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "devitaremque",
+      "key": "devitaremque",
+      "query": "deuitaremque",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "donec",
+      "key": "donec",
+      "query": "donec",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "viderem",
+      "key": "viderem",
+      "query": "uiderem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "utile",
+      "key": "utile",
+      "query": "utile",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "facto",
+      "key": "facto",
+      "query": "facto",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Magnificavi",
+      "key": "magnificavi",
+      "query": "magnificaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "aedificavi",
+      "key": "aedificavi",
+      "query": "aedificaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "domos",
+      "key": "domos",
+      "query": "domos",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "plantavi",
+      "key": "plantavi",
+      "query": "plantaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "vineas",
+      "key": "vineas",
+      "query": "uineas",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "hortos",
+      "key": "hortos",
+      "query": "hortos",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "pomaria",
+      "key": "pomaria",
+      "query": "pomaria",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "consevi",
+      "key": "consevi",
+      "query": "conseui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "generis",
+      "key": "generis",
+      "query": "generis",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "arboribus",
+      "key": "arboribus",
+      "query": "arboribus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "exstruxi",
+      "key": "exstruxi",
+      "query": "exstruxi",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "piscinas",
+      "key": "piscinas",
+      "query": "piscinas",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "aquarum",
+      "key": "aquarum",
+      "query": "aquarum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "irrigarem",
+      "key": "irrigarem",
+      "query": "irrigarem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "silvam",
+      "key": "silvam",
+      "query": "siluam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "lignorum",
+      "key": "lignorum",
+      "query": "lignorum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "germinantium",
+      "key": "germinantium",
+      "query": "germinantium",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Possedi",
+      "key": "possedi",
+      "query": "possedi",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ancillas",
+      "key": "ancillas",
+      "query": "ancillas",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "familiam",
+      "key": "familiam",
+      "query": "familiam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "habui",
+      "key": "habui",
+      "query": "habui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "armenta",
+      "key": "armenta",
+      "query": "armenta",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "magnos",
+      "key": "magnos",
+      "query": "magnos",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ovium",
+      "key": "ovium",
+      "query": "ouium",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "greges",
+      "key": "greges",
+      "query": "greges",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "coacervavi",
+      "key": "coacervavi",
+      "query": "coaceruaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "argentum",
+      "key": "argentum",
+      "query": "argentum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "aurum",
+      "key": "aurum",
+      "query": "aurum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "substantias",
+      "key": "substantias",
+      "query": "substantias",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "regum",
+      "key": "regum",
+      "query": "regum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "provinciarum",
+      "key": "provinciarum",
+      "query": "prouinciarum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "cantores",
+      "key": "cantores",
+      "query": "cantores",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "cantatrices",
+      "key": "cantatrices",
+      "query": "cantatrices",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "delicias",
+      "key": "delicias",
+      "query": "delicias",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "scyphos",
+      "key": "scyphos",
+      "query": "scyphos",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "urceos",
+      "key": "urceos",
+      "query": "urceos",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ministerio",
+      "key": "ministerio",
+      "query": "ministerio",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "vina",
+      "key": "vina",
+      "query": "uina",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "fundenda",
+      "key": "fundenda",
+      "query": "fundenda",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "supergressus",
+      "key": "supergressus",
+      "query": "supergressus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "opibus",
+      "key": "opibus",
+      "query": "opibus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "perseveravit",
+      "key": "perseveravit",
+      "query": "perseuerauit",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "mecum",
+      "key": "mecum",
+      "query": "mecum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "desideraverunt",
+      "key": "desideraverunt",
+      "query": "desiderauerunt",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "mei",
+      "key": "mei",
+      "query": "mei",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "negavi",
+      "key": "negavi",
+      "query": "negaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "prohibui",
+      "key": "prohibui",
+      "query": "prohibui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "quin",
+      "key": "quin",
+      "query": "quin",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "voluptate",
+      "key": "voluptate",
+      "query": "uoluptate",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "frueretur",
+      "key": "frueretur",
+      "query": "frueretur",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "oblectaret",
+      "key": "oblectaret",
+      "query": "oblectaret",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "praeparaveram",
+      "key": "praeparaveram",
+      "query": "praeparaueram",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ratus",
+      "key": "ratus",
+      "query": "ratus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "uterer",
+      "key": "uterer",
+      "query": "uterer",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "convertissem",
+      "key": "convertissem",
+      "query": "conuertissem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "fecerant",
+      "key": "fecerant",
+      "query": "fecerant",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "sudaveram",
+      "key": "sudaveram",
+      "query": "sudaueram",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "permanere",
+      "key": "permanere",
+      "query": "permanere",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Transivi",
+      "key": "transivi",
+      "query": "transiui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "contemplandam",
+      "key": "contemplandam",
+      "query": "contemplandam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "inquam",
+      "key": "inquam",
+      "query": "inquam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "sequi",
+      "key": "sequi",
+      "query": "sequi",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "regem",
+      "key": "regem",
+      "query": "regem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "factorem",
+      "key": "factorem",
+      "query": "factorem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "tantum",
+      "key": "tantum",
+      "query": "tantum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "praecederet",
+      "key": "praecederet",
+      "query": "praecederet",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "quantum",
+      "key": "quantum",
+      "query": "quantum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "differt",
+      "key": "differt",
+      "query": "differt",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "lux",
+      "key": "lux",
+      "query": "lux",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ambulat",
+      "key": "ambulat",
+      "query": "ambulat",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "meus",
+      "key": "meus",
+      "query": "meus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "occasus",
+      "key": "occasus",
+      "query": "occasus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "maiorem",
+      "key": "maiorem",
+      "query": "maiorem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "sapientiae",
+      "key": "sapientiae",
+      "query": "sapientiae",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "operam",
+      "key": "operam",
+      "query": "operam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Locutusque",
+      "key": "locutusque",
+      "query": "locutusque",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "operient",
+      "key": "operient",
+      "query": "operient",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "doctus",
+      "key": "doctus",
+      "query": "doctus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "indoctus",
+      "key": "indoctus",
+      "query": "indoctus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "taeduit",
+      "key": "taeduit",
+      "query": "taeduit",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "videntem",
+      "key": "videntem",
+      "query": "uidentem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Rursus",
+      "key": "rursus",
+      "query": "rursus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "detestatus",
+      "key": "detestatus",
+      "query": "detestatus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "omnem",
+      "key": "omnem",
+      "query": "omnem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "studiosissime",
+      "key": "studiosissime",
+      "query": "studiosissime",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "laboravi",
+      "key": "laboravi",
+      "query": "laboraui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "habiturus",
+      "key": "habiturus",
+      "query": "habiturus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "haeredem",
+      "key": "haeredem",
+      "query": "haeredem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ignoro",
+      "key": "ignoro",
+      "query": "ignoro",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "dominabitur",
+      "key": "dominabitur",
+      "query": "dominabitur",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "meis",
+      "key": "meis",
+      "query": "meis",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "desudavi",
+      "key": "desudavi",
+      "query": "desudaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "sollicitus",
+      "key": "sollicitus",
+      "query": "sollicitus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "tam",
+      "key": "tam",
+      "query": "tam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "vanum",
+      "key": "vanum",
+      "query": "uanum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "cessavi",
+      "key": "cessavi",
+      "query": "cessaui",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "renuntiavitque",
+      "key": "renuntiavitque",
+      "query": "renuntiauitque",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "Nam",
+      "key": "nam",
+      "query": "nam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "laboret",
+      "key": "laboret",
+      "query": "laboret",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "doctrina",
+      "key": "doctrina",
+      "query": "doctrina",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "sollicitudine",
+      "key": "sollicitudine",
+      "query": "sollicitudine",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "otioso",
+      "key": "otioso",
+      "query": "otioso",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "quaesita",
+      "key": "quaesita",
+      "query": "quaesita",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "dimittit",
+      "key": "dimittit",
+      "query": "dimittit",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "magnum",
+      "key": "magnum",
+      "query": "magnum",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "proderit",
+      "key": "proderit",
+      "query": "proderit",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "cruciatus",
+      "key": "cruciatus",
+      "query": "cruciatus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "doloribus",
+      "key": "doloribus",
+      "query": "doloribus",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "aerumnis",
+      "key": "aerumnis",
+      "query": "aerumnis",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "pleni",
+      "key": "pleni",
+      "query": "pleni",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "noctem",
+      "key": "noctem",
+      "query": "noctem",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "comedere",
+      "key": "comedere",
+      "query": "comedere",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "bibere",
+      "key": "bibere",
+      "query": "bibere",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "ostendere",
+      "key": "ostendere",
+      "query": "ostendere",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "devorabit",
+      "key": "devorabit",
+      "query": "deuorabit",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "affluet",
+      "key": "affluet",
+      "query": "affluet",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "conspectu",
+      "key": "conspectu",
+      "query": "conspectu",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "peccatori",
+      "key": "peccatori",
+      "query": "peccatori",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "curam",
+      "key": "curam",
+      "query": "curam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "superfluam",
+      "key": "superfluam",
+      "query": "superfluam",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "addat",
+      "key": "addat",
+      "query": "addat",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "congreget",
+      "key": "congreget",
+      "query": "congreget",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "tradat",
+      "key": "tradat",
+      "query": "tradat",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "placuit",
+      "key": "placuit",
+      "query": "placuit",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "cassa",
+      "key": "cassa",
+      "query": "cassa",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "sollicitudo",
+      "key": "sollicitudo",
+      "query": "sollicitudo",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "mentis",
+      "key": "mentis",
+      "query": "mentis",
+      "count": 1,
+      "first": "2"
+    },
+    {
+      "form": "spatiis",
+      "key": "spatiis",
+      "query": "spatiis",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "transeunt",
+      "key": "transeunt",
+      "query": "transeunt",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "nascendi",
+      "key": "nascendi",
+      "query": "nascendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "moriendi",
+      "key": "moriendi",
+      "query": "moriendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "plantandi",
+      "key": "plantandi",
+      "query": "plantandi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "evellendi",
+      "key": "evellendi",
+      "query": "euellendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "plantatum",
+      "key": "plantatum",
+      "query": "plantatum",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "occidendi",
+      "key": "occidendi",
+      "query": "occidendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "sanandi",
+      "key": "sanandi",
+      "query": "sanandi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "destruendi",
+      "key": "destruendi",
+      "query": "destruendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "aedificandi",
+      "key": "aedificandi",
+      "query": "aedificandi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "flendi",
+      "key": "flendi",
+      "query": "flendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "ridendi",
+      "key": "ridendi",
+      "query": "ridendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "plangendi",
+      "key": "plangendi",
+      "query": "plangendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "saltandi",
+      "key": "saltandi",
+      "query": "saltandi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "spargendi",
+      "key": "spargendi",
+      "query": "spargendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "colligendi",
+      "key": "colligendi",
+      "query": "colligendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "amplexandi",
+      "key": "amplexandi",
+      "query": "amplexandi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "longe",
+      "key": "longe",
+      "query": "longe",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "fieri",
+      "key": "fieri",
+      "query": "fieri",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "amplexibus",
+      "key": "amplexibus",
+      "query": "amplexibus",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "acquirendi",
+      "key": "acquirendi",
+      "query": "acquirendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "perdendi",
+      "key": "perdendi",
+      "query": "perdendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "custodiendi",
+      "key": "custodiendi",
+      "query": "custodiendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "abiiciendi",
+      "key": "abiiciendi",
+      "query": "abiiciendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "scindendi",
+      "key": "scindendi",
+      "query": "scindendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "consuendi",
+      "key": "consuendi",
+      "query": "consuendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "tacendi",
+      "key": "tacendi",
+      "query": "tacendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "dilectionis",
+      "key": "dilectionis",
+      "query": "dilectionis",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "odii",
+      "key": "odii",
+      "query": "odii",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "belli",
+      "key": "belli",
+      "query": "belli",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "pacis",
+      "key": "pacis",
+      "query": "pacis",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "distendantur",
+      "key": "distendantur",
+      "query": "distendantur",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "mundum",
+      "key": "mundum",
+      "query": "mundum",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "tradidit",
+      "key": "tradidit",
+      "query": "tradidit",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "disputationi",
+      "key": "disputationi",
+      "query": "disputationi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "operatus",
+      "key": "operatus",
+      "query": "operatus",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "initio",
+      "key": "initio",
+      "query": "initio",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "usque",
+      "key": "usque",
+      "query": "usque",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "bene",
+      "key": "bene",
+      "query": "bene",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "bibit",
+      "key": "bibit",
+      "query": "bibit",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "videt",
+      "key": "videt",
+      "query": "uidet",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "perseverent",
+      "key": "perseverent",
+      "query": "perseuerent",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "possumus",
+      "key": "possumus",
+      "query": "possumus",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "addere",
+      "key": "addere",
+      "query": "addere",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "auferre",
+      "key": "auferre",
+      "query": "auferre",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "timeatur",
+      "key": "timeatur",
+      "query": "timeatur",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "permanet",
+      "key": "permanet",
+      "query": "permanet",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "instaurat",
+      "key": "instaurat",
+      "query": "instaurat",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "abiit",
+      "key": "abiit",
+      "query": "abiit",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "iudicii",
+      "key": "iudicii",
+      "query": "iudicii",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "iustitiae",
+      "key": "iustitiae",
+      "query": "iustitiae",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "iniquitatem",
+      "key": "iniquitatem",
+      "query": "iniquitatem",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "iudicabit",
+      "key": "iudicabit",
+      "query": "iudicabit",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "tunc",
+      "key": "tunc",
+      "query": "tunc",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "probaret",
+      "key": "probaret",
+      "query": "probaret",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "ostenderet",
+      "key": "ostenderet",
+      "query": "ostenderet",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "similes",
+      "key": "similes",
+      "query": "similes",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "bestiis",
+      "key": "bestiis",
+      "query": "bestiis",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "aequa",
+      "key": "aequa",
+      "query": "aequa",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "conditio",
+      "key": "conditio",
+      "query": "conditio",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "moriuntur",
+      "key": "moriuntur",
+      "query": "moriuntur",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "spirant",
+      "key": "spirant",
+      "query": "spirant",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "iumento",
+      "key": "iumento",
+      "query": "iumento",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "subiacent",
+      "key": "subiacent",
+      "query": "subiacent",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "vanitati",
+      "key": "vanitati",
+      "query": "uanitati",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "pergunt",
+      "key": "pergunt",
+      "query": "pergunt",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "novit",
+      "key": "novit",
+      "query": "nouit",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "Adam",
+      "key": "adam",
+      "query": "adam",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "ascendat",
+      "key": "ascendat",
+      "query": "ascendat",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "sursum",
+      "key": "sursum",
+      "query": "sursum",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "descendat",
+      "key": "descendat",
+      "query": "descendat",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "deprehendi",
+      "key": "deprehendi",
+      "query": "deprehendi",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "cognoscat",
+      "key": "cognoscat",
+      "query": "cognoscat",
+      "count": 1,
+      "first": "3"
+    },
+    {
+      "form": "geruntur",
+      "key": "geruntur",
+      "query": "geruntur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "lacrimas",
+      "key": "lacrimas",
+      "query": "lacrimas",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "innocentium",
+      "key": "innocentium",
+      "query": "innocentium",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "neminem",
+      "key": "neminem",
+      "query": "neminem",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "consolatorem",
+      "key": "consolatorem",
+      "query": "consolatorem",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "posse",
+      "key": "posse",
+      "query": "posse",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "resistere",
+      "key": "resistere",
+      "query": "resistere",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "violentiae",
+      "key": "violentiae",
+      "query": "uiolentiae",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "auxilio",
+      "key": "auxilio",
+      "query": "auxilio",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "destitutos",
+      "key": "destitutos",
+      "query": "destitutos",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "mortuos",
+      "key": "mortuos",
+      "query": "mortuos",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "feliciorem",
+      "key": "feliciorem",
+      "query": "feliciorem",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "utroque",
+      "key": "utroque",
+      "query": "utroque",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "iudicavi",
+      "key": "iudicavi",
+      "query": "iudicaui",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "necdum",
+      "key": "necdum",
+      "query": "necdum",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "Rursum",
+      "key": "rursum",
+      "query": "rursum",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "contemplatus",
+      "key": "contemplatus",
+      "query": "contemplatus",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "industrias",
+      "key": "industrias",
+      "query": "industrias",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "patere",
+      "key": "patere",
+      "query": "patere",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "proximi",
+      "key": "proximi",
+      "query": "proximi",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "cura",
+      "key": "cura",
+      "query": "cura",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "superflua",
+      "key": "superflua",
+      "query": "superflua",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "complicat",
+      "key": "complicat",
+      "query": "complicat",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "carnes",
+      "key": "carnes",
+      "query": "carnes",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "pugillus",
+      "key": "pugillus",
+      "query": "pugillus",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "requie",
+      "key": "requie",
+      "query": "requie",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "plena",
+      "key": "plena",
+      "query": "plena",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "utraque",
+      "key": "utraque",
+      "query": "utraque",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "Considerans",
+      "key": "considerans",
+      "query": "considerans",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "aliam",
+      "key": "aliam",
+      "query": "aliam",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "secundum",
+      "key": "secundum",
+      "query": "secundum",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "fratrem",
+      "key": "fratrem",
+      "query": "fratrem",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "cessat",
+      "key": "cessat",
+      "query": "cessat",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "satiantur",
+      "key": "satiantur",
+      "query": "satiantur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "recogitat",
+      "key": "recogitat",
+      "query": "recogitat",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "laboro",
+      "key": "laboro",
+      "query": "laboro",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "fraudo",
+      "key": "fraudo",
+      "query": "fraudo",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "duos",
+      "key": "duos",
+      "query": "duos",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "emolumentum",
+      "key": "emolumentum",
+      "query": "emolumentum",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "societatis",
+      "key": "societatis",
+      "query": "societatis",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "altero",
+      "key": "altero",
+      "query": "altero",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "fulcietur",
+      "key": "fulcietur",
+      "query": "fulcietur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "soli",
+      "key": "soli",
+      "query": "soli",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "sublevantem",
+      "key": "sublevantem",
+      "query": "subleuantem",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "dormierint",
+      "key": "dormierint",
+      "query": "dormierint",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "fovebuntur",
+      "key": "fovebuntur",
+      "query": "fouebuntur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "mutuo",
+      "key": "mutuo",
+      "query": "mutuo",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "calefiet",
+      "key": "calefiet",
+      "query": "calefiet",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "praevaluerit",
+      "key": "praevaluerit",
+      "query": "praeualuerit",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "resistunt",
+      "key": "resistunt",
+      "query": "resistunt",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "triplex",
+      "key": "triplex",
+      "query": "triplex",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "rumpitur",
+      "key": "rumpitur",
+      "query": "rumpitur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "rege",
+      "key": "rege",
+      "query": "rege",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "sene",
+      "key": "sene",
+      "query": "sene",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "praevidere",
+      "key": "praevidere",
+      "query": "praeuidere",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "posterum",
+      "key": "posterum",
+      "query": "posterum",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "carcere",
+      "key": "carcere",
+      "query": "carcere",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "catenisque",
+      "key": "catenisque",
+      "query": "catenisque",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "egrediatur",
+      "key": "egrediatur",
+      "query": "egrediatur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "regnum",
+      "key": "regnum",
+      "query": "regnum",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "regno",
+      "key": "regno",
+      "query": "regno",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "inopia",
+      "key": "inopia",
+      "query": "inopia",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "consumatur",
+      "key": "consumatur",
+      "query": "consumatur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "cunctos",
+      "key": "cunctos",
+      "query": "cunctos",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "ambulant",
+      "key": "ambulant",
+      "query": "ambulant",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "adolescente",
+      "key": "adolescente",
+      "query": "adolescente",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "secundo",
+      "key": "secundo",
+      "query": "secundo",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "consurget",
+      "key": "consurget",
+      "query": "consurget",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "populi",
+      "key": "populi",
+      "query": "populi",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "laetabuntur",
+      "key": "laetabuntur",
+      "query": "laetabuntur",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "Custodi",
+      "key": "custodi",
+      "query": "custodi",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "pedem",
+      "key": "pedem",
+      "query": "pedem",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "ingrediens",
+      "key": "ingrediens",
+      "query": "ingrediens",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "appropinqua",
+      "key": "appropinqua",
+      "query": "appropinqua",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "obedientia",
+      "key": "obedientia",
+      "query": "obedientia",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "victimae",
+      "key": "victimae",
+      "query": "uictimae",
+      "count": 1,
+      "first": "4"
+    },
+    {
+      "form": "temere",
+      "key": "temere",
+      "query": "temere",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "loquaris",
+      "key": "loquaris",
+      "query": "loquaris",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "proferendum",
+      "key": "proferendum",
+      "query": "proferendum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "sermonem",
+      "key": "sermonem",
+      "query": "sermonem",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "curas",
+      "key": "curas",
+      "query": "curas",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "sequuntur",
+      "key": "sequuntur",
+      "query": "sequuntur",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "invenietur",
+      "key": "invenietur",
+      "query": "inuenietur",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "vovisti",
+      "key": "vovisti",
+      "query": "uouisti",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "moreris",
+      "key": "moreris",
+      "query": "moreris",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "displicet",
+      "key": "displicet",
+      "query": "displicet",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "infidelis",
+      "key": "infidelis",
+      "query": "infidelis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "promissio",
+      "key": "promissio",
+      "query": "promissio",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "voveris",
+      "key": "voveris",
+      "query": "uoueris",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "redde",
+      "key": "redde",
+      "query": "redde",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "multoque",
+      "key": "multoque",
+      "query": "multoque",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "vovere",
+      "key": "vovere",
+      "query": "uouere",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "votum",
+      "key": "votum",
+      "query": "uotum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "promissa",
+      "key": "promissa",
+      "query": "promissa",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "dederis",
+      "key": "dederis",
+      "query": "dederis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "peccare",
+      "key": "peccare",
+      "query": "peccare",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "facias",
+      "key": "facias",
+      "query": "facias",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "angelo",
+      "key": "angelo",
+      "query": "angelo",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "providentia",
+      "key": "providentia",
+      "query": "prouidentia",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "iratus",
+      "key": "iratus",
+      "query": "iratus",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "tuos",
+      "key": "tuos",
+      "query": "tuos",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "dissipet",
+      "key": "dissipet",
+      "query": "dissipet",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "tuarum",
+      "key": "tuarum",
+      "query": "tuarum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "plurimae",
+      "key": "plurimae",
+      "query": "plurimae",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "vanitates",
+      "key": "vanitates",
+      "query": "uanitates",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "innumeri",
+      "key": "innumeri",
+      "query": "innumeri",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "videris",
+      "key": "videris",
+      "query": "uideris",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "egenorum",
+      "key": "egenorum",
+      "query": "egenorum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "violenta",
+      "key": "violenta",
+      "query": "uiolenta",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "iudicia",
+      "key": "iudicia",
+      "query": "iudicia",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "subverti",
+      "key": "subverti",
+      "query": "subuerti",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "iustitiam",
+      "key": "iustitiam",
+      "query": "iustitiam",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "provincia",
+      "key": "provincia",
+      "query": "prouincia",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "mireris",
+      "key": "mireris",
+      "query": "mireris",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "excelso",
+      "key": "excelso",
+      "query": "excelso",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "excelsior",
+      "key": "excelsior",
+      "query": "excelsior",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "hos",
+      "key": "hos",
+      "query": "hos",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "eminentiores",
+      "key": "eminentiores",
+      "query": "eminentiores",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "alii",
+      "key": "alii",
+      "query": "alii",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "insuper",
+      "key": "insuper",
+      "query": "insuper",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "universae",
+      "key": "universae",
+      "query": "uniuersae",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "terrae",
+      "key": "terrae",
+      "query": "terrae",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "imperat",
+      "key": "imperat",
+      "query": "imperat",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "servienti",
+      "key": "servienti",
+      "query": "seruienti",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "Avarus",
+      "key": "avarus",
+      "query": "auarus",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "amat",
+      "key": "amat",
+      "query": "amat",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "fructum",
+      "key": "fructum",
+      "query": "fructum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "capiet",
+      "key": "capiet",
+      "query": "capiet",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "multae",
+      "key": "multae",
+      "query": "multae",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "opes",
+      "key": "opes",
+      "query": "opes",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "multi",
+      "key": "multi",
+      "query": "multi",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "cernit",
+      "key": "cernit",
+      "query": "cernit",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "Dulcis",
+      "key": "dulcis",
+      "query": "dulcis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "somnus",
+      "key": "somnus",
+      "query": "somnus",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "operanti",
+      "key": "operanti",
+      "query": "operanti",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "parum",
+      "key": "parum",
+      "query": "parum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "saturitas",
+      "key": "saturitas",
+      "query": "saturitas",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "divitis",
+      "key": "divitis",
+      "query": "diuitis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "sinit",
+      "key": "sinit",
+      "query": "sinit",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "dormire",
+      "key": "dormire",
+      "query": "dormire",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "divitiae",
+      "key": "divitiae",
+      "query": "diuitiae",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "conservatae",
+      "key": "conservatae",
+      "query": "conseruatae",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "sui",
+      "key": "sui",
+      "query": "sui",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "Pereunt",
+      "key": "pereunt",
+      "query": "pereunt",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "generavit",
+      "key": "generavit",
+      "query": "generauit",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "summa",
+      "key": "summa",
+      "query": "summa",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "egestate",
+      "key": "egestate",
+      "query": "egestate",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "egressus",
+      "key": "egressus",
+      "query": "egressus",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "nudus",
+      "key": "nudus",
+      "query": "nudus",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "utero",
+      "key": "utero",
+      "query": "utero",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "matris",
+      "key": "matris",
+      "query": "matris",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "auferet",
+      "key": "auferet",
+      "query": "auferet",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "Miserabilis",
+      "key": "miserabilis",
+      "query": "miserabilis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "prorsus",
+      "key": "prorsus",
+      "query": "prorsus",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "curis",
+      "key": "curis",
+      "query": "curis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "aerumna",
+      "key": "aerumna",
+      "query": "aerumna",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "itaque",
+      "key": "itaque",
+      "query": "itaque",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "visum",
+      "key": "visum",
+      "query": "uisum",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "bibat",
+      "key": "bibat",
+      "query": "bibat",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "potestatemque",
+      "key": "potestatemque",
+      "query": "potestatemque",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "parte",
+      "key": "parte",
+      "query": "parte",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "laetetur",
+      "key": "laetetur",
+      "query": "laetetur",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "satis",
+      "key": "satis",
+      "query": "satis",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "recordabitur",
+      "key": "recordabitur",
+      "query": "recordabitur",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "occupet",
+      "key": "occupet",
+      "query": "occupet",
+      "count": 1,
+      "first": "5"
+    },
+    {
+      "form": "frequens",
+      "key": "frequens",
+      "query": "frequens",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "honorem",
+      "key": "honorem",
+      "query": "honorem",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "deest",
+      "key": "deest",
+      "query": "deest",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "desiderat",
+      "key": "desiderat",
+      "query": "desiderat",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "extraneus",
+      "key": "extraneus",
+      "query": "extraneus",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "vorabit",
+      "key": "vorabit",
+      "query": "uorabit",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "miseria",
+      "key": "miseria",
+      "query": "miseria",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "magna",
+      "key": "magna",
+      "query": "magna",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "genuerit",
+      "key": "genuerit",
+      "query": "genuerit",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "centum",
+      "key": "centum",
+      "query": "centum",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "liberos",
+      "key": "liberos",
+      "query": "liberos",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "multos",
+      "key": "multos",
+      "query": "multos",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "annos",
+      "key": "annos",
+      "query": "annos",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "aetatis",
+      "key": "aetatis",
+      "query": "aetatis",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "habuerit",
+      "key": "habuerit",
+      "query": "habuerit",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "utatur",
+      "key": "utatur",
+      "query": "utatur",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "substantiae",
+      "key": "substantiae",
+      "query": "substantiae",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "sepulturaque",
+      "key": "sepulturaque",
+      "query": "sepulturaque",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "careat",
+      "key": "careat",
+      "query": "careat",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "pronuntio",
+      "key": "pronuntio",
+      "query": "pronuntio",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "abortivus",
+      "key": "abortivus",
+      "query": "abortiuus",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "tenebras",
+      "key": "tenebras",
+      "query": "tenebras",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "delebitur",
+      "key": "delebitur",
+      "query": "delebitur",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "distantiam",
+      "key": "distantiam",
+      "query": "distantiam",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "boni",
+      "key": "boni",
+      "query": "boni",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "duobus",
+      "key": "duobus",
+      "query": "duobus",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "millibus",
+      "key": "millibus",
+      "query": "millibus",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "perfruitus",
+      "key": "perfruitus",
+      "query": "perfruitus",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "properant",
+      "key": "properant",
+      "query": "properant",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "ore",
+      "key": "ore",
+      "query": "ore",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "pergat",
+      "key": "pergat",
+      "query": "pergat",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "illuc",
+      "key": "illuc",
+      "query": "illuc",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "cupias",
+      "key": "cupias",
+      "query": "cupias",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "desiderare",
+      "key": "desiderare",
+      "query": "desiderare",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "nescias",
+      "key": "nescias",
+      "query": "nescias",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "praesumptio",
+      "key": "praesumptio",
+      "query": "praesumptio",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "vocatum",
+      "key": "vocatum",
+      "query": "uocatum",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "scitur",
+      "key": "scitur",
+      "query": "scitur",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "fortiorem",
+      "key": "fortiorem",
+      "query": "fortiorem",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "iudicio",
+      "key": "iudicio",
+      "query": "iudicio",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "contendere",
+      "key": "contendere",
+      "query": "contendere",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "plurima",
+      "key": "plurima",
+      "query": "plurima",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "disputando",
+      "key": "disputando",
+      "query": "disputando",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "habentia",
+      "key": "habentia",
+      "query": "habentia",
+      "count": 1,
+      "first": "6"
+    },
+    {
+      "form": "maiora",
+      "key": "maiora",
+      "query": "maiora",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "ignoret",
+      "key": "ignoret",
+      "query": "ignoret",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "conducat",
+      "key": "conducat",
+      "query": "conducat",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sibi",
+      "key": "sibi",
+      "query": "sibi",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "peregrinationis",
+      "key": "peregrinationis",
+      "query": "peregrinationis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "velut",
+      "key": "velut",
+      "query": "uelut",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "unguenta",
+      "key": "unguenta",
+      "query": "unguenta",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "pretiosa",
+      "key": "pretiosa",
+      "query": "pretiosa",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "nativitatis",
+      "key": "nativitatis",
+      "query": "natiuitatis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "ire",
+      "key": "ire",
+      "query": "ire",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "luctus",
+      "key": "luctus",
+      "query": "luctus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "convivii",
+      "key": "convivii",
+      "query": "conuiuii",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "admonetur",
+      "key": "admonetur",
+      "query": "admonetur",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "vivens",
+      "key": "vivens",
+      "query": "uiuens",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "cogitat",
+      "key": "cogitat",
+      "query": "cogitat",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "risu",
+      "key": "risu",
+      "query": "risu",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "tristitiam",
+      "key": "tristitiam",
+      "query": "tristitiam",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "vultus",
+      "key": "vultus",
+      "query": "uultus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "corrigitur",
+      "key": "corrigitur",
+      "query": "corrigitur",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "animus",
+      "key": "animus",
+      "query": "animus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "delinquentis",
+      "key": "delinquentis",
+      "query": "delinquentis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sapiente",
+      "key": "sapiente",
+      "query": "sapiente",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "corripi",
+      "key": "corripi",
+      "query": "corripi",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "adulatione",
+      "key": "adulatione",
+      "query": "adulatione",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "decipi",
+      "key": "decipi",
+      "query": "decipi",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sonitus",
+      "key": "sonitus",
+      "query": "sonitus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "spinarum",
+      "key": "spinarum",
+      "query": "spinarum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "ardentium",
+      "key": "ardentium",
+      "query": "ardentium",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "olla",
+      "key": "olla",
+      "query": "olla",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "risus",
+      "key": "risus",
+      "query": "risus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "Calumnia",
+      "key": "calumnia",
+      "query": "calumnia",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "conturbat",
+      "key": "conturbat",
+      "query": "conturbat",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "robur",
+      "key": "robur",
+      "query": "robur",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "orationis",
+      "key": "orationis",
+      "query": "orationis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "principium",
+      "key": "principium",
+      "query": "principium",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "patiens",
+      "key": "patiens",
+      "query": "patiens",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "arrogante",
+      "key": "arrogante",
+      "query": "arrogante",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sis",
+      "key": "sis",
+      "query": "sis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "irascendum",
+      "key": "irascendum",
+      "query": "irascendum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sinu",
+      "key": "sinu",
+      "query": "sinu",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "putas",
+      "key": "putas",
+      "query": "putas",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "causae",
+      "key": "causae",
+      "query": "causae",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "priora",
+      "key": "priora",
+      "query": "priora",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "meliora",
+      "key": "meliora",
+      "query": "meliora",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "fuere",
+      "key": "fuere",
+      "query": "fuere",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "nunc",
+      "key": "nunc",
+      "query": "nunc",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "huiuscemodi",
+      "key": "huiuscemodi",
+      "query": "huiuscemodi",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "interrogatio",
+      "key": "interrogatio",
+      "query": "interrogatio",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "Utilior",
+      "key": "utilior",
+      "query": "utilior",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "videntibus",
+      "key": "videntibus",
+      "query": "uidentibus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "eruditio",
+      "key": "eruditio",
+      "query": "eruditio",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "vitam",
+      "key": "vitam",
+      "query": "uitam",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "tribuunt",
+      "key": "tribuunt",
+      "query": "tribuunt",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "Considera",
+      "key": "considera",
+      "query": "considera",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "corrigere",
+      "key": "corrigere",
+      "query": "corrigere",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "despexerit",
+      "key": "despexerit",
+      "query": "despexerit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "fruere",
+      "key": "fruere",
+      "query": "fruere",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "malam",
+      "key": "malam",
+      "query": "malam",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "diem",
+      "key": "diem",
+      "query": "diem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "praecave",
+      "key": "praecave",
+      "query": "praecaue",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "iustas",
+      "key": "iustas",
+      "query": "iustas",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "querimonias",
+      "key": "querimonias",
+      "query": "querimonias",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "perit",
+      "key": "perit",
+      "query": "perit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "iustitia",
+      "key": "iustitia",
+      "query": "iustitia",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "impius",
+      "key": "impius",
+      "query": "impius",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "vivit",
+      "key": "vivit",
+      "query": "uiuit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sapias",
+      "key": "sapias",
+      "query": "sapias",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "obstupescas",
+      "key": "obstupescas",
+      "query": "obstupescas",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "impie",
+      "key": "impie",
+      "query": "impie",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "agas",
+      "key": "agas",
+      "query": "agas",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "moriaris",
+      "key": "moriaris",
+      "query": "moriaris",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sustentare",
+      "key": "sustentare",
+      "query": "sustentare",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "subtrahas",
+      "key": "subtrahas",
+      "query": "subtrahas",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "manum",
+      "key": "manum",
+      "query": "manum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "timet",
+      "key": "timet",
+      "query": "timet",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "negligit",
+      "key": "negligit",
+      "query": "negligit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "confortavit",
+      "key": "confortavit",
+      "query": "confortauit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "decem",
+      "key": "decem",
+      "query": "decem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "civitatis",
+      "key": "civitatis",
+      "query": "ciuitatis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "faciat",
+      "key": "faciat",
+      "query": "faciat",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "peccet",
+      "key": "peccet",
+      "query": "peccet",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "dicuntur",
+      "key": "dicuntur",
+      "query": "dicuntur",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "accomodes",
+      "key": "accomodes",
+      "query": "accomodes",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "servum",
+      "key": "servum",
+      "query": "seruum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "maledicentem",
+      "key": "maledicentem",
+      "query": "maledicentem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "scit",
+      "key": "scit",
+      "query": "scit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "conscientia",
+      "key": "conscientia",
+      "query": "conscientia",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "crebro",
+      "key": "crebro",
+      "query": "crebro",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "maledixisti",
+      "key": "maledixisti",
+      "query": "maledixisti",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "aliis",
+      "key": "aliis",
+      "query": "aliis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "tentavi",
+      "key": "tentavi",
+      "query": "tentaui",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "efficiar",
+      "key": "efficiar",
+      "query": "efficiar",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "ipsa",
+      "key": "ipsa",
+      "query": "ipsa",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "longius",
+      "key": "longius",
+      "query": "longius",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "recessit",
+      "key": "recessit",
+      "query": "recessit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "alta",
+      "key": "alta",
+      "query": "alta",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "profunditas",
+      "key": "profunditas",
+      "query": "profunditas",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "inveniet",
+      "key": "inveniet",
+      "query": "inueniet",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "Lustravi",
+      "key": "lustravi",
+      "query": "lustraui",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "considerarem",
+      "key": "considerarem",
+      "query": "considerarem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "quaererem",
+      "key": "quaererem",
+      "query": "quaererem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "cognoscerem",
+      "key": "cognoscerem",
+      "query": "cognoscerem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "imprudentium",
+      "key": "imprudentium",
+      "query": "imprudentium",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "amariorem",
+      "key": "amariorem",
+      "query": "amariorem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "morte",
+      "key": "morte",
+      "query": "morte",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "laqueus",
+      "key": "laqueus",
+      "query": "laqueus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "venatorum",
+      "key": "venatorum",
+      "query": "uenatorum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "sagena",
+      "key": "sagena",
+      "query": "sagena",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "vincula",
+      "key": "vincula",
+      "query": "uincula",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "placet",
+      "key": "placet",
+      "query": "placet",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "effugiet",
+      "key": "effugiet",
+      "query": "effugiet",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "capietur",
+      "key": "capietur",
+      "query": "capietur",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "alterum",
+      "key": "alterum",
+      "query": "alterum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "invenirem",
+      "key": "invenirem",
+      "query": "inuenirem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "quaerit",
+      "key": "quaerit",
+      "query": "quaerit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "Virum",
+      "key": "virum",
+      "query": "uirum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "mille",
+      "key": "mille",
+      "query": "mille",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "Solummodo",
+      "key": "solummodo",
+      "query": "solummodo",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "fecerit",
+      "key": "fecerit",
+      "query": "fecerit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "rectum",
+      "key": "rectum",
+      "query": "rectum",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "infinitis",
+      "key": "infinitis",
+      "query": "infinitis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "miscuerit",
+      "key": "miscuerit",
+      "query": "miscuerit",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "quaestionibus",
+      "key": "quaestionibus",
+      "query": "quaestionibus",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "talis",
+      "key": "talis",
+      "query": "talis",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "solutionem",
+      "key": "solutionem",
+      "query": "solutionem",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "verbi",
+      "key": "verbi",
+      "query": "uerbi",
+      "count": 1,
+      "first": "7"
+    },
+    {
+      "form": "lucet",
+      "key": "lucet",
+      "query": "lucet",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "vultu",
+      "key": "vultu",
+      "query": "uultu",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "potentissimus",
+      "key": "potentissimus",
+      "query": "potentissimus",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "commutabit",
+      "key": "commutabit",
+      "query": "commutabit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "observo",
+      "key": "observo",
+      "query": "obseruo",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "praecepta",
+      "key": "praecepta",
+      "query": "praecepta",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "iuramenti",
+      "key": "iuramenti",
+      "query": "iuramenti",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "festines",
+      "key": "festines",
+      "query": "festines",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "recedere",
+      "key": "recedere",
+      "query": "recedere",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "permaneas",
+      "key": "permaneas",
+      "query": "permaneas",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "omne",
+      "key": "omne",
+      "query": "omne",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "voluerit",
+      "key": "voluerit",
+      "query": "uoluerit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "sermo",
+      "key": "sermo",
+      "query": "sermo",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "plenus",
+      "key": "plenus",
+      "query": "plenus",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "Quare",
+      "key": "quare",
+      "query": "quare",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "facis",
+      "key": "facis",
+      "query": "facis",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "custodit",
+      "key": "custodit",
+      "query": "custodit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "praeceptum",
+      "key": "praeceptum",
+      "query": "praeceptum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "experietur",
+      "key": "experietur",
+      "query": "experietur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "responsionem",
+      "key": "responsionem",
+      "query": "responsionem",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "intelligit",
+      "key": "intelligit",
+      "query": "intelligit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "opportunitas",
+      "key": "opportunitas",
+      "query": "opportunitas",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "nullo",
+      "key": "nullo",
+      "query": "nullo",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "scire",
+      "key": "scire",
+      "query": "scire",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "nuntio",
+      "key": "nuntio",
+      "query": "nuntio",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "prohibere",
+      "key": "prohibere",
+      "query": "prohibere",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "spiritum",
+      "key": "spiritum",
+      "query": "spiritum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "sinitur",
+      "key": "sinitur",
+      "query": "sinitur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "quiescere",
+      "key": "quiescere",
+      "query": "quiescere",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "ingruente",
+      "key": "ingruente",
+      "query": "ingruente",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "bello",
+      "key": "bello",
+      "query": "bello",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "salvabit",
+      "key": "salvabit",
+      "query": "saluabit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "impietas",
+      "key": "impietas",
+      "query": "impietas",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "consideravi",
+      "key": "consideravi",
+      "query": "consideraui",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "operibus",
+      "key": "operibus",
+      "query": "operibus",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "dominatur",
+      "key": "dominatur",
+      "query": "dominatur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "impios",
+      "key": "impios",
+      "query": "impios",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "sepultos",
+      "key": "sepultos",
+      "query": "sepultos",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "viverent",
+      "key": "viverent",
+      "query": "uiuerent",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "sancto",
+      "key": "sancto",
+      "query": "sancto",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "erant",
+      "key": "erant",
+      "query": "erant",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "laudabantur",
+      "key": "laudabantur",
+      "query": "laudabantur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "civitate",
+      "key": "civitate",
+      "query": "ciuitate",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "Etenim",
+      "key": "etenim",
+      "query": "etenim",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "profertur",
+      "key": "profertur",
+      "query": "profertur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "cito",
+      "key": "cito",
+      "query": "cito",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "malos",
+      "key": "malos",
+      "query": "malos",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "sententia",
+      "key": "sententia",
+      "query": "sententia",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "absque",
+      "key": "absque",
+      "query": "absque",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "timore",
+      "key": "timore",
+      "query": "timore",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "ullo",
+      "key": "ullo",
+      "query": "ullo",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "perpetrant",
+      "key": "perpetrant",
+      "query": "perpetrant",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "Attamen",
+      "key": "attamen",
+      "query": "attamen",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "centies",
+      "key": "centies",
+      "query": "centies",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "facit",
+      "key": "facit",
+      "query": "facit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "patientiam",
+      "key": "patientiam",
+      "query": "patientiam",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "sustentatur",
+      "key": "sustentatur",
+      "query": "sustentatur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "timentibus",
+      "key": "timentibus",
+      "query": "timentibus",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "verentur",
+      "key": "verentur",
+      "query": "uerentur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "prolongentur",
+      "key": "prolongentur",
+      "query": "prolongentur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "transeant",
+      "key": "transeant",
+      "query": "transeant",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "timent",
+      "key": "timent",
+      "query": "timent",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "fit",
+      "key": "fit",
+      "query": "fit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "proveniunt",
+      "key": "proveniunt",
+      "query": "proueniunt",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "egerint",
+      "key": "egerint",
+      "query": "egerint",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "impiorum",
+      "key": "impiorum",
+      "query": "impiorum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "impii",
+      "key": "impii",
+      "query": "impii",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "securi",
+      "key": "securi",
+      "query": "securi",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "habeant",
+      "key": "habeant",
+      "query": "habeant",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "vanissimum",
+      "key": "vanissimum",
+      "query": "uanissimum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "iudico",
+      "key": "iudico",
+      "query": "iudico",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "igitur",
+      "key": "igitur",
+      "query": "igitur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "comederet",
+      "key": "comederet",
+      "query": "comederet",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "biberet",
+      "key": "biberet",
+      "query": "biberet",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "gauderet",
+      "key": "gauderet",
+      "query": "gauderet",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "solum",
+      "key": "solum",
+      "query": "solum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "auferret",
+      "key": "auferret",
+      "query": "auferret",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "apposui",
+      "key": "apposui",
+      "query": "apposui",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "distentionem",
+      "key": "distentionem",
+      "query": "distentionem",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "versatur",
+      "key": "versatur",
+      "query": "uersatur",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "noctibus",
+      "key": "noctibus",
+      "query": "noctibus",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "somnum",
+      "key": "somnum",
+      "query": "somnum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "capit",
+      "key": "capit",
+      "query": "capit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "intellexi",
+      "key": "intellexi",
+      "query": "intellexi",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "nullam",
+      "key": "nullam",
+      "query": "nullam",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "invenire",
+      "key": "invenire",
+      "query": "inuenire",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "quanto",
+      "key": "quanto",
+      "query": "quanto",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "laboraverit",
+      "key": "laboraverit",
+      "query": "laborauerit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "quaerendum",
+      "key": "quaerendum",
+      "query": "quaerendum",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "tanto",
+      "key": "tanto",
+      "query": "tanto",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "dixerit",
+      "key": "dixerit",
+      "query": "dixerit",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "nosse",
+      "key": "nosse",
+      "query": "nosse",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "reperire",
+      "key": "reperire",
+      "query": "reperire",
+      "count": 1,
+      "first": "8"
+    },
+    {
+      "form": "tractavi",
+      "key": "tractavi",
+      "query": "tractaui",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "curiose",
+      "key": "curiose",
+      "query": "curiose",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "sapientes",
+      "key": "sapientes",
+      "query": "sapientes",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "amore",
+      "key": "amore",
+      "query": "amore",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "odio",
+      "key": "odio",
+      "query": "odio",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "dignus",
+      "key": "dignus",
+      "query": "dignus",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "servantur",
+      "key": "servantur",
+      "query": "seruantur",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "incerta",
+      "key": "incerta",
+      "query": "incerta",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "aeque",
+      "key": "aeque",
+      "query": "aeque",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "eveniant",
+      "key": "eveniant",
+      "query": "eueniant",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "iusto",
+      "key": "iusto",
+      "query": "iusto",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "mundo",
+      "key": "mundo",
+      "query": "mundo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "immundo",
+      "key": "immundo",
+      "query": "immundo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "immolanti",
+      "key": "immolanti",
+      "query": "immolanti",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "victimas",
+      "key": "victimas",
+      "query": "uictimas",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "sacrificia",
+      "key": "sacrificia",
+      "query": "sacrificia",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "contemnenti",
+      "key": "contemnenti",
+      "query": "contemnenti",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "bonus",
+      "key": "bonus",
+      "query": "bonus",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "periurus",
+      "key": "periurus",
+      "query": "periurus",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "verum",
+      "key": "verum",
+      "query": "uerum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "deierat",
+      "key": "deierat",
+      "query": "deierat",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "pessimum",
+      "key": "pessimum",
+      "query": "pessimum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "eadem",
+      "key": "eadem",
+      "query": "eadem",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "eveniunt",
+      "key": "eveniunt",
+      "query": "eueniunt",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "corda",
+      "key": "corda",
+      "query": "corda",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "implentur",
+      "key": "implentur",
+      "query": "implentur",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "contemptu",
+      "key": "contemptu",
+      "query": "contemptu",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "deducentur",
+      "key": "deducentur",
+      "query": "deducentur",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "semper",
+      "key": "semper",
+      "query": "semper",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "vivat",
+      "key": "vivat",
+      "query": "uiuat",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "huius",
+      "key": "huius",
+      "query": "huius",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "habeat",
+      "key": "habeat",
+      "query": "habeat",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "fiduciam",
+      "key": "fiduciam",
+      "query": "fiduciam",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "canis",
+      "key": "canis",
+      "query": "canis",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "vivus",
+      "key": "vivus",
+      "query": "uiuus",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "leone",
+      "key": "leone",
+      "query": "leone",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "mortuo",
+      "key": "mortuo",
+      "query": "mortuo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "sciunt",
+      "key": "sciunt",
+      "query": "sciunt",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "morituros",
+      "key": "morituros",
+      "query": "morituros",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "mortui",
+      "key": "mortui",
+      "query": "mortui",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "noverunt",
+      "key": "noverunt",
+      "query": "nouerunt",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "mercedem",
+      "key": "mercedem",
+      "query": "mercedem",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "oblivioni",
+      "key": "oblivioni",
+      "query": "obliuioni",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "tradita",
+      "key": "tradita",
+      "query": "tradita",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "Amor",
+      "key": "amor",
+      "query": "amor",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "odium",
+      "key": "odium",
+      "query": "odium",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "perierunt",
+      "key": "perierunt",
+      "query": "perierunt",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "saeculo",
+      "key": "saeculo",
+      "query": "saeculo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "geritur",
+      "key": "geritur",
+      "query": "geritur",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "Vade",
+      "key": "vade",
+      "query": "uade",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "comede",
+      "key": "comede",
+      "query": "comede",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "bibe",
+      "key": "bibe",
+      "query": "bibe",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "vestimenta",
+      "key": "vestimenta",
+      "query": "uestimenta",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "candida",
+      "key": "candida",
+      "query": "candida",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "oleum",
+      "key": "oleum",
+      "query": "oleum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "deficiat",
+      "key": "deficiat",
+      "query": "deficiat",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "Perfruere",
+      "key": "perfruere",
+      "query": "perfruere",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "uxore",
+      "key": "uxore",
+      "query": "uxore",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "diligis",
+      "key": "diligis",
+      "query": "diligis",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "instabilitatis",
+      "key": "instabilitatis",
+      "query": "instabilitatis",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "dati",
+      "key": "dati",
+      "query": "dati",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "laboras",
+      "key": "laboras",
+      "query": "laboras",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "instanter",
+      "key": "instanter",
+      "query": "instanter",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "operare",
+      "key": "operare",
+      "query": "operare",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "ratio",
+      "key": "ratio",
+      "query": "ratio",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "scientia",
+      "key": "scientia",
+      "query": "scientia",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "properas",
+      "key": "properas",
+      "query": "properas",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "velocium",
+      "key": "velocium",
+      "query": "uelocium",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "cursum",
+      "key": "cursum",
+      "query": "cursum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "fortium",
+      "key": "fortium",
+      "query": "fortium",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "bellum",
+      "key": "bellum",
+      "query": "bellum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "doctorum",
+      "key": "doctorum",
+      "query": "doctorum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "artificum",
+      "key": "artificum",
+      "query": "artificum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "gratiam",
+      "key": "gratiam",
+      "query": "gratiam",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "casumque",
+      "key": "casumque",
+      "query": "casumque",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "pisces",
+      "key": "pisces",
+      "query": "pisces",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "hamo",
+      "key": "hamo",
+      "query": "hamo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "laqueo",
+      "key": "laqueo",
+      "query": "laqueo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "comprehenduntur",
+      "key": "comprehenduntur",
+      "query": "comprehenduntur",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "extemplo",
+      "key": "extemplo",
+      "query": "extemplo",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "supervenerit",
+      "key": "supervenerit",
+      "query": "superuenerit",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "probavi",
+      "key": "probavi",
+      "query": "probaui",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "maximam",
+      "key": "maximam",
+      "query": "maximam",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "civitas",
+      "key": "civitas",
+      "query": "ciuitas",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "vallavit",
+      "key": "vallavit",
+      "query": "uallauit",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "exstruxitque",
+      "key": "exstruxitque",
+      "query": "exstruxitque",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "munitiones",
+      "key": "munitiones",
+      "query": "munitiones",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "gyrum",
+      "key": "gyrum",
+      "query": "gyrum",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "perfecta",
+      "key": "perfecta",
+      "query": "perfecta",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "obsidio",
+      "key": "obsidio",
+      "query": "obsidio",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "Inventusque",
+      "key": "inventusque",
+      "query": "inuentusque",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "liberavit",
+      "key": "liberavit",
+      "query": "liberauit",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "deinceps",
+      "key": "deinceps",
+      "query": "deinceps",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "recordatus",
+      "key": "recordatus",
+      "query": "recordatus",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "dicebam",
+      "key": "dicebam",
+      "query": "dicebam",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "meliorem",
+      "key": "meliorem",
+      "query": "meliorem",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "fortitudine",
+      "key": "fortitudine",
+      "query": "fortitudine",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "contempta",
+      "key": "contempta",
+      "query": "contempta",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "audita",
+      "key": "audita",
+      "query": "audita",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "audiuntur",
+      "key": "audiuntur",
+      "query": "audiuntur",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "clamor",
+      "key": "clamor",
+      "query": "clamor",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "arma",
+      "key": "arma",
+      "query": "arma",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "bellica",
+      "key": "bellica",
+      "query": "bellica",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "peccaverit",
+      "key": "peccaverit",
+      "query": "peccauerit",
+      "count": 1,
+      "first": "9"
+    },
+    {
+      "form": "Muscae",
+      "key": "muscae",
+      "query": "muscae",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "morientes",
+      "key": "morientes",
+      "query": "morientes",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "perdunt",
+      "key": "perdunt",
+      "query": "perdunt",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "suavitatem",
+      "key": "suavitatem",
+      "query": "suauitatem",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "unguenti",
+      "key": "unguenti",
+      "query": "unguenti",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "Pretiosior",
+      "key": "pretiosior",
+      "query": "pretiosior",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "gloria",
+      "key": "gloria",
+      "query": "gloria",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "dextera",
+      "key": "dextera",
+      "query": "dextera",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "sinistra",
+      "key": "sinistra",
+      "query": "sinistra",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "ambulans",
+      "key": "ambulans",
+      "query": "ambulans",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "insipiens",
+      "key": "insipiens",
+      "query": "insipiens",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "aestimat",
+      "key": "aestimat",
+      "query": "aestimat",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "habentis",
+      "key": "habentis",
+      "query": "habentis",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "ascenderit",
+      "key": "ascenderit",
+      "query": "ascenderit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "dimiseris",
+      "key": "dimiseris",
+      "query": "dimiseris",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "curatio",
+      "key": "curatio",
+      "query": "curatio",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "cessare",
+      "key": "cessare",
+      "query": "cessare",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "peccata",
+      "key": "peccata",
+      "query": "peccata",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "maxima",
+      "key": "maxima",
+      "query": "maxima",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "egrediens",
+      "key": "egrediens",
+      "query": "egrediens",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "positum",
+      "key": "positum",
+      "query": "positum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "stultum",
+      "key": "stultum",
+      "query": "stultum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "dignitate",
+      "key": "dignitate",
+      "query": "dignitate",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "sublimi",
+      "key": "sublimi",
+      "query": "sublimi",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "divites",
+      "key": "divites",
+      "query": "diuites",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "sedere",
+      "key": "sedere",
+      "query": "sedere",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "equis",
+      "key": "equis",
+      "query": "equis",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "ambulantes",
+      "key": "ambulantes",
+      "query": "ambulantes",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "fodit",
+      "key": "fodit",
+      "query": "fodit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "foveam",
+      "key": "foveam",
+      "query": "foueam",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "incidet",
+      "key": "incidet",
+      "query": "incidet",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "dissipat",
+      "key": "dissipat",
+      "query": "dissipat",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "sepem",
+      "key": "sepem",
+      "query": "sepem",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "mordebit",
+      "key": "mordebit",
+      "query": "mordebit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "coluber",
+      "key": "coluber",
+      "query": "coluber",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "transfert",
+      "key": "transfert",
+      "query": "transfert",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "affligetur",
+      "key": "affligetur",
+      "query": "affligetur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "scindit",
+      "key": "scindit",
+      "query": "scindit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "ligna",
+      "key": "ligna",
+      "query": "ligna",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "vulnerabitur",
+      "key": "vulnerabitur",
+      "query": "uulnerabitur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "retusum",
+      "key": "retusum",
+      "query": "retusum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "ferrum",
+      "key": "ferrum",
+      "query": "ferrum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "prius",
+      "key": "prius",
+      "query": "prius",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "hebetatum",
+      "key": "hebetatum",
+      "query": "hebetatum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "exacuetur",
+      "key": "exacuetur",
+      "query": "exacuetur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "sequetur",
+      "key": "sequetur",
+      "query": "sequetur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "mordeat",
+      "key": "mordeat",
+      "query": "mordeat",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "serpens",
+      "key": "serpens",
+      "query": "serpens",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "occulte",
+      "key": "occulte",
+      "query": "occulte",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "detrahit",
+      "key": "detrahit",
+      "query": "detrahit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "gratia",
+      "key": "gratia",
+      "query": "gratia",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "labia",
+      "key": "labia",
+      "query": "labia",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "insipientis",
+      "key": "insipientis",
+      "query": "insipientis",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "praecipitabunt",
+      "key": "praecipitabunt",
+      "query": "praecipitabunt",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "initium",
+      "key": "initium",
+      "query": "initium",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "verborum",
+      "key": "verborum",
+      "query": "uerborum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "novissimum",
+      "key": "novissimum",
+      "query": "nouissimum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "error",
+      "key": "error",
+      "query": "error",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "pessimus",
+      "key": "pessimus",
+      "query": "pessimus",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "multiplicat",
+      "key": "multiplicat",
+      "query": "multiplicat",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "affliget",
+      "key": "affliget",
+      "query": "affliget",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "pergere",
+      "key": "pergere",
+      "query": "pergere",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "Beata",
+      "key": "beata",
+      "query": "beata",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "nobilis",
+      "key": "nobilis",
+      "query": "nobilis",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "vescuntur",
+      "key": "vescuntur",
+      "query": "uescuntur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "reficiendum",
+      "key": "reficiendum",
+      "query": "reficiendum",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "luxuriam",
+      "key": "luxuriam",
+      "query": "luxuriam",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "pigritiis",
+      "key": "pigritiis",
+      "query": "pigritiis",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "humiliabitur",
+      "key": "humiliabitur",
+      "query": "humiliabitur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "contignatio",
+      "key": "contignatio",
+      "query": "contignatio",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "infirmitate",
+      "key": "infirmitate",
+      "query": "infirmitate",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "perstillabit",
+      "key": "perstillabit",
+      "query": "perstillabit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "epulentur",
+      "key": "epulentur",
+      "query": "epulentur",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "pecuniae",
+      "key": "pecuniae",
+      "query": "pecuniae",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "obediunt",
+      "key": "obediunt",
+      "query": "obediunt",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "cogitatione",
+      "key": "cogitatione",
+      "query": "cogitatione",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "regi",
+      "key": "regi",
+      "query": "regi",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "detrahas",
+      "key": "detrahas",
+      "query": "detrahas",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "secreto",
+      "key": "secreto",
+      "query": "secreto",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "cubiculi",
+      "key": "cubiculi",
+      "query": "cubiculi",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "maledixeris",
+      "key": "maledixeris",
+      "query": "maledixeris",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "diviti",
+      "key": "diviti",
+      "query": "diuiti",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "caeli",
+      "key": "caeli",
+      "query": "caeli",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "portabunt",
+      "key": "portabunt",
+      "query": "portabunt",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "pennas",
+      "key": "pennas",
+      "query": "pennas",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "annuntiabit",
+      "key": "annuntiabit",
+      "query": "annuntiabit",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "sententiam",
+      "key": "sententiam",
+      "query": "sententiam",
+      "count": 1,
+      "first": "10"
+    },
+    {
+      "form": "Mitte",
+      "key": "mitte",
+      "query": "mitte",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "transeuntes",
+      "key": "transeuntes",
+      "query": "transeuntes",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "aquas",
+      "key": "aquas",
+      "query": "aquas",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "invenies",
+      "key": "invenies",
+      "query": "inuenies",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "Da",
+      "key": "da",
+      "query": "da",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "septem",
+      "key": "septem",
+      "query": "septem",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "necnon",
+      "key": "necnon",
+      "query": "necnon",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "octo",
+      "key": "octo",
+      "query": "octo",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "repletae",
+      "key": "repletae",
+      "query": "repletae",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "fuerint",
+      "key": "fuerint",
+      "query": "fuerint",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "imbrem",
+      "key": "imbrem",
+      "query": "imbrem",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "effundent",
+      "key": "effundent",
+      "query": "effundent",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "lignum",
+      "key": "lignum",
+      "query": "lignum",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "austrum",
+      "key": "austrum",
+      "query": "austrum",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "quocumque",
+      "key": "quocumque",
+      "query": "quocumque",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "ibi",
+      "key": "ibi",
+      "query": "ibi",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "observat",
+      "key": "observat",
+      "query": "obseruat",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "seminat",
+      "key": "seminat",
+      "query": "seminat",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "considerat",
+      "key": "considerat",
+      "query": "considerat",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "numquam",
+      "key": "numquam",
+      "query": "numquam",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "metet",
+      "key": "metet",
+      "query": "metet",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "ratione",
+      "key": "ratione",
+      "query": "ratione",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "compingantur",
+      "key": "compingantur",
+      "query": "compingantur",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "ossa",
+      "key": "ossa",
+      "query": "ossa",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "ventre",
+      "key": "ventre",
+      "query": "uentre",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "praegnantis",
+      "key": "praegnantis",
+      "query": "praegnantis",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "fabricator",
+      "key": "fabricator",
+      "query": "fabricator",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "semina",
+      "key": "semina",
+      "query": "semina",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "semen",
+      "key": "semen",
+      "query": "semen",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "vespere",
+      "key": "vespere",
+      "query": "uespere",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "cesset",
+      "key": "cesset",
+      "query": "cesset",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "oriatur",
+      "key": "oriatur",
+      "query": "oriatur",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "utrumque",
+      "key": "utrumque",
+      "query": "utrumque",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "Dulce",
+      "key": "dulce",
+      "query": "dulce",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "delectabile",
+      "key": "delectabile",
+      "query": "delectabile",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "laetatus",
+      "key": "laetatus",
+      "query": "laetatus",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "meminisse",
+      "key": "meminisse",
+      "query": "meminisse",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "debet",
+      "key": "debet",
+      "query": "debet",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "tenebrosi",
+      "key": "tenebrosi",
+      "query": "tenebrosi",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "temporis",
+      "key": "temporis",
+      "query": "temporis",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "multorum",
+      "key": "multorum",
+      "query": "multorum",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "venerint",
+      "key": "venerint",
+      "query": "uenerint",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "arguentur",
+      "key": "arguentur",
+      "query": "arguentur",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "Laetare",
+      "key": "laetare",
+      "query": "laetare",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "iuvenis",
+      "key": "iuvenis",
+      "query": "iuuenis",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "ambula",
+      "key": "ambula",
+      "query": "ambula",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "viis",
+      "key": "viis",
+      "query": "uiis",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "intuitu",
+      "key": "intuitu",
+      "query": "intuitu",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "oculorum",
+      "key": "oculorum",
+      "query": "oculorum",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "tuorum",
+      "key": "tuorum",
+      "query": "tuorum",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "scito",
+      "key": "scito",
+      "query": "scito",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "Aufer",
+      "key": "aufer",
+      "query": "aufer",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "iram",
+      "key": "iram",
+      "query": "iram",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "amove",
+      "key": "amove",
+      "query": "amoue",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "malitiam",
+      "key": "malitiam",
+      "query": "malitiam",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "carne",
+      "key": "carne",
+      "query": "carne",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "voluptas",
+      "key": "voluptas",
+      "query": "uoluptas",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "vana",
+      "key": "vana",
+      "query": "uana",
+      "count": 1,
+      "first": "11"
+    },
+    {
+      "form": "Memento",
+      "key": "memento",
+      "query": "memento",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "Creatoris",
+      "key": "creatoris",
+      "query": "creatoris",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "veniat",
+      "key": "veniat",
+      "query": "ueniat",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "afflictionis",
+      "key": "afflictionis",
+      "query": "afflictionis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "appropinquent",
+      "key": "appropinquent",
+      "query": "appropinquent",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "anni",
+      "key": "anni",
+      "query": "anni",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "tenebrescat",
+      "key": "tenebrescat",
+      "query": "tenebrescat",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "luna",
+      "key": "luna",
+      "query": "luna",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "stellae",
+      "key": "stellae",
+      "query": "stellae",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "revertantur",
+      "key": "revertantur",
+      "query": "reuertantur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "pluviam",
+      "key": "pluviam",
+      "query": "pluuiam",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "quando",
+      "key": "quando",
+      "query": "quando",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "commovebuntur",
+      "key": "commovebuntur",
+      "query": "commouebuntur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "custodes",
+      "key": "custodes",
+      "query": "custodes",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "nutabunt",
+      "key": "nutabunt",
+      "query": "nutabunt",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "fortissimi",
+      "key": "fortissimi",
+      "query": "fortissimi",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "otiosae",
+      "key": "otiosae",
+      "query": "otiosae",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "molentes",
+      "key": "molentes",
+      "query": "molentes",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "minuto",
+      "key": "minuto",
+      "query": "minuto",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "tenebrescent",
+      "key": "tenebrescent",
+      "query": "tenebrescent",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "videntes",
+      "key": "videntes",
+      "query": "uidentes",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "foramina",
+      "key": "foramina",
+      "query": "foramina",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "claudent",
+      "key": "claudent",
+      "query": "claudent",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "ostia",
+      "key": "ostia",
+      "query": "ostia",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "humilitate",
+      "key": "humilitate",
+      "query": "humilitate",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "vocis",
+      "key": "vocis",
+      "query": "uocis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "molentis",
+      "key": "molentis",
+      "query": "molentis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "consurgent",
+      "key": "consurgent",
+      "query": "consurgent",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "volucris",
+      "key": "volucris",
+      "query": "uolucris",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "obsurdescent",
+      "key": "obsurdescent",
+      "query": "obsurdescent",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "filiae",
+      "key": "filiae",
+      "query": "filiae",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "carminis",
+      "key": "carminis",
+      "query": "carminis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "excelsa",
+      "key": "excelsa",
+      "query": "excelsa",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "timebunt",
+      "key": "timebunt",
+      "query": "timebunt",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "formidabunt",
+      "key": "formidabunt",
+      "query": "formidabunt",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "Florebit",
+      "key": "florebit",
+      "query": "florebit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "amygdalus",
+      "key": "amygdalus",
+      "query": "amygdalus",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "impinguabitur",
+      "key": "impinguabitur",
+      "query": "impinguabitur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "locusta",
+      "key": "locusta",
+      "query": "locusta",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "dissipabitur",
+      "key": "dissipabitur",
+      "query": "dissipabitur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "capparis",
+      "key": "capparis",
+      "query": "capparis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "quoniam",
+      "key": "quoniam",
+      "query": "quoniam",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "ibit",
+      "key": "ibit",
+      "query": "ibit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "aeternitatis",
+      "key": "aeternitatis",
+      "query": "aeternitatis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "circuibunt",
+      "key": "circuibunt",
+      "query": "circuibunt",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "plangentes",
+      "key": "plangentes",
+      "query": "plangentes",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "rumpatur",
+      "key": "rumpatur",
+      "query": "rumpatur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "argenteus",
+      "key": "argenteus",
+      "query": "argenteus",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "recurrat",
+      "key": "recurrat",
+      "query": "recurrat",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "vitta",
+      "key": "vitta",
+      "query": "uitta",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "aurea",
+      "key": "aurea",
+      "query": "aurea",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "conteratur",
+      "key": "conteratur",
+      "query": "conteratur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "hydria",
+      "key": "hydria",
+      "query": "hydria",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "fontem",
+      "key": "fontem",
+      "query": "fontem",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "confringatur",
+      "key": "confringatur",
+      "query": "confringatur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "rota",
+      "key": "rota",
+      "query": "rota",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "cisternam",
+      "key": "cisternam",
+      "query": "cisternam",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "revertatur",
+      "key": "revertatur",
+      "query": "reuertatur",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "pulvis",
+      "key": "pulvis",
+      "query": "puluis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "redeat",
+      "key": "redeat",
+      "query": "redeat",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "sapientissimus",
+      "key": "sapientissimus",
+      "query": "sapientissimus",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "docuit",
+      "key": "docuit",
+      "query": "docuit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "populum",
+      "key": "populum",
+      "query": "populum",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "enarravit",
+      "key": "enarravit",
+      "query": "enarrauit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "fecerat",
+      "key": "fecerat",
+      "query": "fecerat",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "investigans",
+      "key": "investigans",
+      "query": "inuestigans",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "composuit",
+      "key": "composuit",
+      "query": "composuit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "parabolas",
+      "key": "parabolas",
+      "query": "parabolas",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "Quaesivit",
+      "key": "quaesivit",
+      "query": "quaesiuit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "utilia",
+      "key": "utilia",
+      "query": "utilia",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "conscripsit",
+      "key": "conscripsit",
+      "query": "conscripsit",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "rectissimos",
+      "key": "rectissimos",
+      "query": "rectissimos",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "veritate",
+      "key": "veritate",
+      "query": "ueritate",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "plenos",
+      "key": "plenos",
+      "query": "plenos",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "stimuli",
+      "key": "stimuli",
+      "query": "stimuli",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "clavi",
+      "key": "clavi",
+      "query": "claui",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "altum",
+      "key": "altum",
+      "query": "altum",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "defixi",
+      "key": "defixi",
+      "query": "defixi",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "magistrorum",
+      "key": "magistrorum",
+      "query": "magistrorum",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "consilium",
+      "key": "consilium",
+      "query": "consilium",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "data",
+      "key": "data",
+      "query": "data",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "pastore",
+      "key": "pastore",
+      "query": "pastore",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "fili",
+      "key": "fili",
+      "query": "fili",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "mi",
+      "key": "mi",
+      "query": "mi",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "requiras",
+      "key": "requiras",
+      "query": "requiras",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "Faciendi",
+      "key": "faciendi",
+      "query": "faciendi",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "libros",
+      "key": "libros",
+      "query": "libros",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "frequensque",
+      "key": "frequensque",
+      "query": "frequensque",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "meditatio",
+      "key": "meditatio",
+      "query": "meditatio",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "carnis",
+      "key": "carnis",
+      "query": "carnis",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "audiamus",
+      "key": "audiamus",
+      "query": "audiamus",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "mandata",
+      "key": "mandata",
+      "query": "mandata",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "observa",
+      "key": "observa",
+      "query": "obserua",
+      "count": 1,
+      "first": "12"
+    },
+    {
+      "form": "errato",
+      "key": "errato",
+      "query": "errato",
+      "count": 1,
+      "first": "12"
+    }
+  ]
+}

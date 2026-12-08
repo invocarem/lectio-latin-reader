@@ -157,6 +157,7 @@ Each new TestFlight build needs a higher **Build** number (`CURRENT_PROJECT_VERS
 | [`public/facsimiles/`](public/facsimiles/) | Per-work plates: [`gradibus/`](public/facsimiles/gradibus/) (`pl-939-940.png` retractatio, `pl-941-942.png` treatise), [`songs/`](public/facsimiles/songs/) (PL 183 sermons), and [`psalter/`](public/facsimiles/psalter/) (Vercellone 1861 Clementine, pp. 340–387) |
 | [`src/content/gradibus/`](src/content/gradibus/) | The *De gradibus* work: `de-gradibus.json` (aligned Latin, English, plate references, lectio `chunks`), `latin-units.json` (source), `lexicon/` (Bernard word list) |
 | [`src/content/canticum/`](src/content/canticum/) | The Song of Songs: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/ecclesiastes/`](src/content/ecclesiastes/) | Ecclesiastes: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/cantica/`](src/content/cantica/) | Bernard's *Sermones in Cantica Canticorum*: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/close.json`, `columns.json` (PL 183 plate map), `lexicon/` |
 | [`src/content/psalter/`](src/content/psalter/) | The Psalter work: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/` (Coverdale, Douay-Rheims), `lexicon/` |
 | [`src/content/rule/`](src/content/rule/) | The Rule of St Benedict work: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/verheyen.json`, `lexicon/` |

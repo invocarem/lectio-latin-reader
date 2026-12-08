@@ -22,7 +22,15 @@ type HomeProps = {
   studyEnabled?: boolean;
 };
 
-const OTHER: WorkId[] = ["gradibus", "cantica", "rule", "confessions", "psalter", "canticum"];
+const OTHER: WorkId[] = [
+  "gradibus",
+  "cantica",
+  "rule",
+  "confessions",
+  "psalter",
+  "canticum",
+  "ecclesiastes",
+];
 
 export function Home({ onOpen, studyEnabled = true }: HomeProps) {
   const other = worksFor(OTHER);

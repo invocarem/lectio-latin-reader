@@ -2,6 +2,7 @@ import type { ReaderWork, WorkId } from "../types";
 import { cantica } from "./cantica";
 import { canticum } from "./canticum";
 import { confessions } from "./confessions";
+import { ecclesiastes } from "./ecclesiastes";
 import { gradibus } from "./gradibus";
 import { psalter } from "./psalter";
 import { rule } from "./rule";
@@ -10,6 +11,7 @@ import { rule } from "./rule";
 export const works: ReaderWork[] = [
   gradibus,
   canticum,
+  ecclesiastes,
   cantica,
   psalter,
   rule,

@@ -41,6 +41,7 @@ export type ReaderMode = "lectio" | "study" | "office" | "office-lectio";
 export type WorkId =
   | "gradibus"
   | "canticum"
+  | "ecclesiastes"
   | "cantica"
   | "psalter"
   | "rule"

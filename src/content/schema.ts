@@ -5,6 +5,7 @@ export type TranslationId = string;
 export type WorkId =
   | "gradibus"
   | "canticum"
+  | "ecclesiastes"
   | "cantica"
   | "psalter"
   | "rule"

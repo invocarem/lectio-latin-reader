@@ -1,0 +1,10 @@
+{
+  "entries": {
+    "isra": {
+      "lemma": "Israël",
+      "pos": "N",
+      "gloss": "Israel — the kingdom the Preacher reigned over (Eccl 1:12, 'rex Israël in Ierusalem').",
+      "note": "latin.md keeps the diaeresis, so the word list splits Israël at ë into 'Isra' + 'l'; this card glosses the head of the word."
+    }
+  }
+}

@@ -4,6 +4,7 @@ import { confessions } from "../content/confessions";
 import { rule } from "../content/rule";
 import { cantica } from "../content/cantica";
 import { canticum } from "../content/canticum";
+import { ecclesiastes } from "../content/ecclesiastes";
 import { buildSlices, makeLectioCourse } from "./lectio";
 import type { SessionCourse } from "./course";
 
@@ -13,6 +14,7 @@ const cases: Array<[string, SessionCourse, ReaderWork]> = [
   ["rule", makeLectioCourse(rule), rule],
   ["cantica", makeLectioCourse(cantica), cantica],
   ["canticum", makeLectioCourse(canticum), canticum],
+  ["ecclesiastes", makeLectioCourse(ecclesiastes), ecclesiastes],
 ];
 
 describe("shared lectio course", () => {
@@ -81,6 +83,28 @@ describe("shared lectio course", () => {
     expect(canticum.lectio.length).toBeGreaterThan(slices.length);
     expect(slices.map((slice) => slice.step)).toEqual(
       canticum.chapters.map((chapter) => chapter.firstUnitId),
+    );
+  });
+
+  test("ecclesiastes is one slice per chapter, opening on the first verse", () => {
+    const slices = buildSlices(ecclesiastes);
+    expect(slices.map((slice) => slice.label)).toEqual([
+      "Caput 1",
+      "Caput 2",
+      "Caput 3",
+      "Caput 4",
+      "Caput 5",
+      "Caput 6",
+      "Caput 7",
+      "Caput 8",
+      "Caput 9",
+      "Caput 10",
+      "Caput 11",
+      "Caput 12",
+    ]);
+    expect(ecclesiastes.lectio.length).toBeGreaterThan(slices.length);
+    expect(slices.map((slice) => slice.step)).toEqual(
+      ecclesiastes.chapters.map((chapter) => chapter.firstUnitId),
     );
   });
 

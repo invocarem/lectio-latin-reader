@@ -43,6 +43,7 @@ export type SessionWork = "cursus" | WorkId;
 const WORK_IDS: readonly WorkId[] = [
   "gradibus",
   "canticum",
+  "ecclesiastes",
   "cantica",
   "psalter",
   "rule",
