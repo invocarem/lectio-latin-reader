@@ -26,6 +26,9 @@ xcuserdata
 # Reasonix agent workspace
 .reasonix
 
+# Foo AI agent workspace
+.foo-ai/
+
 # Ingest download cache
 tmp/
 
