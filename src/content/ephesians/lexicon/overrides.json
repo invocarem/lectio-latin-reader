@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "ris": {
+      "lemma": "aër",
+      "pos": "N",
+      "gloss": "air — 'secundum principem potestatis aëris huius' (Eph 2:2), the prince of the power of this air.",
+      "note": "latin.md keeps the diaeresis, so the word list splits aëris at ë into 'a' + 'ris'; this card glosses the tail of the word."
+    },
+    "isra": {
+      "lemma": "Israël",
+      "pos": "N",
+      "gloss": "Israel — 'alienati a conversatione Israël' (Eph 2:12), alienated from the conversation of Israel.",
+      "note": "latin.md keeps the diaeresis, so the word list splits Israël at ë into 'Isra' + 'l'; this card glosses the head of the word."
+    }
+  }
+}

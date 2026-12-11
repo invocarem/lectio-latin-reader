@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { Reader } from "./components/Reader";
 import { cantica } from "./content/cantica";
 import { ecclesiastes } from "./content/ecclesiastes";
+import { ephesians } from "./content/ephesians";
 import { gradibus } from "./content/gradibus";
 import { psalter } from "./content/psalter";
 import { works } from "./content/works";
@@ -75,6 +76,21 @@ describe("study reader mount", () => {
     expect(html).not.toContain('data-unit="ecclesiastes:2:');
     expect(html).toContain(">Caput 1<");
     expect(html).toContain(">Caput 12<");
+    expect(html).toContain('class="reader no-facsimile"');
+    expect(html).not.toContain("facsimile-viewport");
+    expect(html).not.toContain("Show facsimile");
+  });
+
+  test("ephesians mounts one chapter of verses with no plate and no plate control", () => {
+    const units = ephesians.study?.units ?? [];
+    const chapter1 = units.filter((unit) => unit.caput === 1);
+    expect(chapter1).toHaveLength(23);
+    const html = markup(ephesians, chapter1[0].id);
+    expect(articleCount(html)).toBe(chapter1.length * 2);
+    expect(html).toContain('data-unit="ephesians:1:');
+    expect(html).not.toContain('data-unit="ephesians:2:');
+    expect(html).toContain(">Caput 1<");
+    expect(html).toContain(">Caput 6<");
     expect(html).toContain('class="reader no-facsimile"');
     expect(html).not.toContain("facsimile-viewport");
     expect(html).not.toContain("Show facsimile");

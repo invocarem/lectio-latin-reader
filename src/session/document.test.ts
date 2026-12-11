@@ -145,8 +145,8 @@ describe("session document", () => {
     expect(isAnnotated(resetDoc, 50, "12")).toBe(true);
   });
 
-  test("confessions and rule passes serialize and parse like gradibus", () => {
-    for (const work of ["confessions", "rule"] as const) {
+  test("confessions, rule and ephesians passes serialize and parse like gradibus", () => {
+    for (const work of ["confessions", "rule", "ephesians"] as const) {
       let doc = createSession(work, "2026-09-27");
       doc = recordOpen(doc, `${work}:1:1`, "2026-09-27");
       expect(doc.pace).toBeUndefined();

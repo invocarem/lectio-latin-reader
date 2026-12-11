@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingest the Vulgate + Douay books (Canticum Canticorum, Ecclesiastes,
-Proverbs) and Bernard's Cantica sermons.
+Proverbs, Ephesians) and Bernard's Cantica sermons.
 
 Usage:
     python scripts/ingest_song.py              # every work
@@ -8,6 +8,7 @@ Usage:
     python scripts/ingest_song.py cantica
     python scripts/ingest_song.py ecclesiastes
     python scripts/ingest_song.py proverbs
+    python scripts/ingest_song.py ephesians
 """
 
 from __future__ import annotations
@@ -176,6 +177,28 @@ PROVERBS_VERSES = {
     29: 27,
     30: 33,
     31: 31,
+}
+
+# Clementine Ephesians: 6 chapters, 155 verses. The Challoner Douay follows the
+# same Vulgate index verse for verse, so no join or split is needed.
+EPHESIANS_VERSES = {
+    1: 23,
+    2: 22,
+    3: 21,
+    4: 32,
+    5: 33,
+    6: 24,
+}
+
+# Project Gutenberg #8300 carries a few transcription slips in Ephesians that
+# are not edition variants of the Challoner text (the Latin in latin.md keeps
+# in carne, in opus ministerii, corporis eius). Repair them here so that a
+# re-ingest keeps the fix instead of bringing the slips back.
+EPHESIANS_DOUAY_FIXES = {
+    (1, 7): ("riches of his, grace", "riches of his grace"),
+    (2, 11): ("gentiles is the flesh", "gentiles in the flesh"),
+    (4, 12): ("for the word of the ministry", "for the work of the ministry"),
+    (5, 30): ("members of him, body, of his flesh", "members of his body, of his flesh"),
 }
 
 
@@ -632,6 +655,109 @@ def ingest_proverbs() -> None:
 
 
 # ---------------------------------------------------------------------------
+# Pauli Epistola ad Ephesios
+# ---------------------------------------------------------------------------
+
+
+def ingest_ephesians() -> None:
+    CACHE.mkdir(parents=True, exist_ok=True)
+    wiki_path = CACHE / "ephesians.json"
+    douay_path = CACHE / "douay-bible.txt"
+    if not wiki_path.exists():
+        wiki_path.write_bytes(
+            fetch(
+                "https://la.wikisource.org/w/api.php?action=query"
+                "&titles=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios"
+                "&prop=revisions&rvprop=content&format=json&formatversion=2"
+            )
+        )
+    if not douay_path.exists():
+        douay_path.write_bytes(
+            fetch("https://www.gutenberg.org/cache/epub/8300/pg8300.txt")
+        )
+
+    wiki = json.loads(wiki_path.read_text(encoding="utf-8"))
+    wikitext = wiki["query"]["pages"][0]["revisions"][0]["content"]
+    latin = parse_vulgate(wikitext)
+    english = parse_douay_book(
+        douay_path.read_text(encoding="utf-8"),
+        "\nTHE EPISTLE OF ST. PAUL TO THE EPHESIANS\n",
+        "Ephesians",
+        end_marker="\nTHE EPISTLE OF ST. PAUL TO THE PHILIPPIANS\n",
+    )
+
+    print("Ephesians verse counts:")
+    chapters = []
+    douay_out: dict[str, dict[str, str]] = {}
+    for (cap, verse), (wrong, right) in EPHESIANS_DOUAY_FIXES.items():
+        text = english.get(cap, {}).get(verse, "")
+        if wrong not in text:
+            raise SystemExit(
+                f"Ephesians {cap}:{verse} no longer reads {wrong!r}; "
+                "the source may have changed, so recheck the correction"
+            )
+        english[cap][verse] = text.replace(wrong, right)
+    for cap in range(1, 7):
+        verses = latin.get(cap, {})
+        eng = english.get(cap, {})
+        expected = EPHESIANS_VERSES[cap]
+        latin_n = sorted(verses)
+        eng_n = sorted(eng)
+        print(f"  cap {cap}: latin {len(latin_n)} english {len(eng_n)} expected {expected}")
+        if latin_n != list(range(1, expected + 1)):
+            raise SystemExit(f"Ephesians Latin verses unexpected in cap {cap}: {latin_n}")
+        if eng_n != latin_n:
+            raise SystemExit(f"Ephesians Douay verses unexpected in cap {cap}: {eng_n}")
+        missing = [n for n in latin_n if not eng.get(n)]
+        if missing:
+            raise SystemExit(f"Ephesians Douay verses empty in cap {cap}: {missing}")
+        paragraphs = [{"n": str(n), "latin": verses[n]} for n in latin_n]
+        chapters.append(
+            {
+                "id": f"ephesians:{cap}",
+                "number": cap,
+                "title": f"Caput {cap}",
+                "md_heading": f"Caput {cap}",
+                "heading": "",
+                "paragraphs": paragraphs,
+            }
+        )
+        douay_out[str(cap)] = {str(n): eng[n] for n in latin_n}
+
+    dest = ROOT / "src/content/ephesians"
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "renderings").mkdir(exist_ok=True)
+    write_latin_md(
+        dest / "latin.md",
+        "Pauli Epistola ad Ephesios (Vulgata Clementina)",
+        "App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, per "
+        "la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file.",
+        chapters,
+    )
+    write_scaffold(dest / "scaffold.ts", "ephesians", chapters)
+    (dest / "renderings/douay.json").write_text(
+        json.dumps(
+            {
+                "source": "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+                "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+                "the Ephesians section; Challoner notes are omitted and hyphenation is "
+                "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+                "latin.md, which the Challoner Douay matches verse for verse.",
+                "chapters": douay_out,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote src/content/ephesians/ ({sum(len(c) for c in douay_out.values())} verses)")
+
+
+# ---------------------------------------------------------------------------
 # Sermones in Cantica Canticorum
 # ---------------------------------------------------------------------------
 
@@ -926,6 +1052,8 @@ def main() -> None:
         ingest_ecclesiastes()
     if which in {"all", "proverbs"}:
         ingest_proverbs()
+    if which in {"all", "ephesians"}:
+        ingest_ephesians()
 
 
 if __name__ == "__main__":
