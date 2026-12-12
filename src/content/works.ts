@@ -4,6 +4,8 @@ import { canticum } from "./canticum";
 import { confessions } from "./confessions";
 import { ecclesiastes } from "./ecclesiastes";
 import { ephesians } from "./ephesians";
+import { peters1 } from "./peters1";
+import { peters2 } from "./peters2";
 import { gradibus } from "./gradibus";
 import { psalter } from "./psalter";
 import { proverbs } from "./proverbs";
@@ -15,6 +17,8 @@ export const works: ReaderWork[] = [
   canticum,
   ecclesiastes,
   ephesians,
+  peters1,
+  peters2,
   proverbs,
   cantica,
   psalter,

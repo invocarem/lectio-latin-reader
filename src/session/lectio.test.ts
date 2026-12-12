@@ -7,6 +7,8 @@ import { canticum } from "../content/canticum";
 import { ecclesiastes } from "../content/ecclesiastes";
 import { proverbs } from "../content/proverbs";
 import { ephesians } from "../content/ephesians";
+import { peters1 } from "../content/peters1";
+import { peters2 } from "../content/peters2";
 import { buildSlices, makeLectioCourse } from "./lectio";
 import type { SessionCourse } from "./course";
 
@@ -19,6 +21,8 @@ const cases: Array<[string, SessionCourse, ReaderWork]> = [
   ["ecclesiastes", makeLectioCourse(ecclesiastes), ecclesiastes],
   ["proverbs", makeLectioCourse(proverbs), proverbs],
   ["ephesians", makeLectioCourse(ephesians), ephesians],
+  ["peters1", makeLectioCourse(peters1), peters1],
+  ["peters2", makeLectioCourse(peters2), peters2],
 ];
 
 describe("shared lectio course", () => {
@@ -131,6 +135,28 @@ describe("shared lectio course", () => {
     expect(ephesians.lectio.length).toBeGreaterThan(slices.length);
     expect(slices.map((slice) => slice.step)).toEqual(
       ephesians.chapters.map((chapter) => chapter.firstUnitId),
+    );
+  });
+
+  test("peters1 is one slice per chapter, opening on the first verse", () => {
+    const slices = buildSlices(peters1);
+    expect(slices).toHaveLength(5);
+    expect(slices[0].label).toBe("Caput 1");
+    expect(slices[4].label).toBe("Caput 5");
+    expect(peters1.lectio.length).toBeGreaterThan(slices.length);
+    expect(slices.map((slice) => slice.step)).toEqual(
+      peters1.chapters.map((chapter) => chapter.firstUnitId),
+    );
+  });
+
+  test("peters2 is one slice per chapter, opening on the first verse", () => {
+    const slices = buildSlices(peters2);
+    expect(slices).toHaveLength(3);
+    expect(slices[0].label).toBe("Caput 1");
+    expect(slices[2].label).toBe("Caput 3");
+    expect(peters2.lectio.length).toBeGreaterThan(slices.length);
+    expect(slices.map((slice) => slice.step)).toEqual(
+      peters2.chapters.map((chapter) => chapter.firstUnitId),
     );
   });
 

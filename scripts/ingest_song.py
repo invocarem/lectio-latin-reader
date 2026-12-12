@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingest the Vulgate + Douay books (Canticum Canticorum, Ecclesiastes,
-Proverbs, Ephesians) and Bernard's Cantica sermons.
+Proverbs, Ephesians, 1 Peter, 2 Peter) and Bernard's Cantica sermons.
 
 Usage:
     python scripts/ingest_song.py              # every work
@@ -9,6 +9,8 @@ Usage:
     python scripts/ingest_song.py ecclesiastes
     python scripts/ingest_song.py proverbs
     python scripts/ingest_song.py ephesians
+    python scripts/ingest_song.py peters1
+    python scripts/ingest_song.py peters2
 """
 
 from __future__ import annotations
@@ -19,6 +21,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -179,27 +182,127 @@ PROVERBS_VERSES = {
     31: 31,
 }
 
-# Clementine Ephesians: 6 chapters, 155 verses. The Challoner Douay follows the
-# same Vulgate index verse for verse, so no join or split is needed.
-EPHESIANS_VERSES = {
-    1: 23,
-    2: 22,
-    3: 21,
-    4: 32,
-    5: 33,
-    6: 24,
-}
+# The Clementine epistles that pair with the Challoner Douay. Both follow the
+# same Vulgate verse index, so no join or split is needed; each book names its
+# own sources, its own verse counts, and the slips to repair in the Gutenberg
+# text (the Latin in latin.md is the check).
+@dataclass(frozen=True)
+class VulgateDouayBook:
+    work: str
+    name: str
+    wiki_page: str
+    latin_title: str
+    latin_note: str
+    douay_heading: str
+    douay_chapter: str
+    douay_end: str
+    verses: dict[int, int]
+    douay_fixes: dict[tuple[int, int], tuple[str, str]]
+    douay_source: str
+    # Verses whose repair must still sit at the end of the verse (a trailing note).
+    douay_suffix_fixes: frozenset[tuple[int, int]] = frozenset()
 
-# Project Gutenberg #8300 carries a few transcription slips in Ephesians that
-# are not edition variants of the Challoner text (the Latin in latin.md keeps
-# in carne, in opus ministerii, corporis eius). Repair them here so that a
-# re-ingest keeps the fix instead of bringing the slips back.
-EPHESIANS_DOUAY_FIXES = {
-    (1, 7): ("riches of his, grace", "riches of his grace"),
-    (2, 11): ("gentiles is the flesh", "gentiles in the flesh"),
-    (4, 12): ("for the word of the ministry", "for the work of the ministry"),
-    (5, 30): ("members of him, body, of his flesh", "members of his body, of his flesh"),
-}
+
+EPHESIANS = VulgateDouayBook(
+    work="ephesians",
+    name="Ephesians",
+    wiki_page="Vulgata_Clementina/Pauli_Epistola_ad_Ephesios",
+    latin_title="Pauli Epistola ad Ephesios (Vulgata Clementina)",
+    latin_note=(
+        "App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, per "
+        "la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file."
+    ),
+    douay_heading="\nTHE EPISTLE OF ST. PAUL TO THE EPHESIANS\n",
+    douay_chapter="Ephesians",
+    douay_end="\nTHE EPISTLE OF ST. PAUL TO THE PHILIPPIANS\n",
+    verses={1: 23, 2: 22, 3: 21, 4: 32, 5: 33, 6: 24},
+    # Gutenberg #8300 slips that are not edition variants: the Latin keeps
+    # in carne, in opus ministerii, corporis eius.
+    douay_fixes={
+        (1, 7): ("riches of his, grace", "riches of his grace"),
+        (2, 11): ("gentiles is the flesh", "gentiles in the flesh"),
+        (4, 12): ("for the word of the ministry", "for the work of the ministry"),
+        (5, 30): ("members of him, body, of his flesh", "members of his body, of his flesh"),
+    },
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the Ephesians section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
+PETERS1 = VulgateDouayBook(
+    work="peters1",
+    name="1 Peter",
+    wiki_page="Vulgata_Clementina/Petri_Epistola_I",
+    latin_title="Petri Epistola I (Vulgata Clementina)",
+    latin_note=(
+        "App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Prima, "
+        "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file."
+    ),
+    douay_heading="\nTHE FIRST EPISTLE OF ST. PETER THE APOSTLE\n",
+    douay_chapter="1 Peter",
+    douay_end="\nTHE SECOND EPISTLE OF ST. PETER THE APOSTLE\n",
+    verses={1: 25, 2: 25, 3: 22, 4: 19, 5: 14},
+    # Gutenberg #8300 drops Galatia from the province list; the Latin keeps
+    # Galatiae, and the Challoner text reads "Pontus, Galatia, Cappadocia".
+    douay_fixes={
+        (1, 1): (
+            "through Pontus, Cappadocia, Asia and Bithynia",
+            "through Pontus, Galatia, Cappadocia, Asia and Bithynia",
+        ),
+    },
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the 1 Peter section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
+PETERS2 = VulgateDouayBook(
+    work="peters2",
+    name="2 Peter",
+    wiki_page="Vulgata_Clementina/Petri_Epistola_II",
+    latin_title="Petri Epistola II (Vulgata Clementina)",
+    latin_note=(
+        "App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Secunda, "
+        "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file."
+    ),
+    douay_heading="\nTHE SECOND EPISTLE OF ST. PETER THE APOSTLE\n",
+    douay_chapter="2 Peter",
+    douay_end="\nTHE FIRST EPISTLE OF ST. JOHN THE APOSTLE\n",
+    verses={1: 21, 2: 22, 3: 18},
+    # Gutenberg #8300 prints this Challoner note without the "..." the parser
+    # uses to spot notes, so it would otherwise land inside the verse.
+    douay_fixes={
+        (2, 13): (
+            "rioting in their feasts with you: The delights of a day: that is, the "
+            "short delights of this world, in which they place all their happiness.",
+            "rioting in their feasts with you:",
+        ),
+    },
+    douay_suffix_fixes=frozenset({(2, 13)}),
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the 2 Peter section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
 
 
 def fetch(url: str) -> bytes:
@@ -313,7 +416,9 @@ def parse_vulgate(wikitext: str) -> dict[int, dict[int, str]]:
         for j in range(0, len(toks) - 1, 2):
             n = int(toks[j])
             text = re.sub(r"<[^>]+>", "", toks[j + 1])
-            verses[n] = normalize_latin(text)
+            # The wikitext breaks a paragraph inside some verses (1 Pet 5:5).
+            # Left alone, the newline reaches latin.md as an unnumbered line.
+            verses[n] = normalize_latin(re.sub(r"\s+", " ", text))
         chapters[cap] = verses
     return chapters
 
@@ -655,19 +760,19 @@ def ingest_proverbs() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Pauli Epistola ad Ephesios
+# Clementine epistles with the Challoner Douay
 # ---------------------------------------------------------------------------
 
 
-def ingest_ephesians() -> None:
+def ingest_vulgate_douay(book: VulgateDouayBook) -> None:
     CACHE.mkdir(parents=True, exist_ok=True)
-    wiki_path = CACHE / "ephesians.json"
+    wiki_path = CACHE / f"{book.work}.json"
     douay_path = CACHE / "douay-bible.txt"
     if not wiki_path.exists():
         wiki_path.write_bytes(
             fetch(
                 "https://la.wikisource.org/w/api.php?action=query"
-                "&titles=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios"
+                f"&titles={book.wiki_page}"
                 "&prop=revisions&rvprop=content&format=json&formatversion=2"
             )
         )
@@ -679,42 +784,56 @@ def ingest_ephesians() -> None:
     wiki = json.loads(wiki_path.read_text(encoding="utf-8"))
     wikitext = wiki["query"]["pages"][0]["revisions"][0]["content"]
     latin = parse_vulgate(wikitext)
+    raw_douay = douay_path.read_text(encoding="utf-8")
+    # parse_douay_book() falls back to the whole file when a marker is missing,
+    # which would let the next book's verses overwrite this one's keys.
+    for label, marker in (("heading", book.douay_heading), ("end marker", book.douay_end)):
+        found = raw_douay.count(marker)
+        if found != 1:
+            raise SystemExit(
+                f"{book.name}: Douay {label} {marker.strip()!r} appears {found} times, expected once"
+            )
     english = parse_douay_book(
-        douay_path.read_text(encoding="utf-8"),
-        "\nTHE EPISTLE OF ST. PAUL TO THE EPHESIANS\n",
-        "Ephesians",
-        end_marker="\nTHE EPISTLE OF ST. PAUL TO THE PHILIPPIANS\n",
+        raw_douay,
+        book.douay_heading,
+        book.douay_chapter,
+        end_marker=book.douay_end,
     )
 
-    print("Ephesians verse counts:")
-    chapters = []
-    douay_out: dict[str, dict[str, str]] = {}
-    for (cap, verse), (wrong, right) in EPHESIANS_DOUAY_FIXES.items():
+    for (cap, verse), (wrong, right) in book.douay_fixes.items():
         text = english.get(cap, {}).get(verse, "")
-        if wrong not in text:
+        if (cap, verse) in book.douay_suffix_fixes:
+            matched = text.endswith(wrong)
+        else:
+            matched = text.count(wrong) == 1
+        if not matched:
             raise SystemExit(
-                f"Ephesians {cap}:{verse} no longer reads {wrong!r}; "
+                f"{book.name} {cap}:{verse} no longer reads {wrong!r} as expected; "
                 "the source may have changed, so recheck the correction"
             )
         english[cap][verse] = text.replace(wrong, right)
-    for cap in range(1, 7):
+
+    print(f"{book.name} verse counts:")
+    chapters = []
+    douay_out: dict[str, dict[str, str]] = {}
+    for cap in sorted(book.verses):
         verses = latin.get(cap, {})
         eng = english.get(cap, {})
-        expected = EPHESIANS_VERSES[cap]
+        expected = book.verses[cap]
         latin_n = sorted(verses)
         eng_n = sorted(eng)
         print(f"  cap {cap}: latin {len(latin_n)} english {len(eng_n)} expected {expected}")
         if latin_n != list(range(1, expected + 1)):
-            raise SystemExit(f"Ephesians Latin verses unexpected in cap {cap}: {latin_n}")
+            raise SystemExit(f"{book.name} Latin verses unexpected in cap {cap}: {latin_n}")
         if eng_n != latin_n:
-            raise SystemExit(f"Ephesians Douay verses unexpected in cap {cap}: {eng_n}")
+            raise SystemExit(f"{book.name} Douay verses unexpected in cap {cap}: {eng_n}")
         missing = [n for n in latin_n if not eng.get(n)]
         if missing:
-            raise SystemExit(f"Ephesians Douay verses empty in cap {cap}: {missing}")
+            raise SystemExit(f"{book.name} Douay verses empty in cap {cap}: {missing}")
         paragraphs = [{"n": str(n), "latin": verses[n]} for n in latin_n]
         chapters.append(
             {
-                "id": f"ephesians:{cap}",
+                "id": f"{book.work}:{cap}",
                 "number": cap,
                 "title": f"Caput {cap}",
                 "md_heading": f"Caput {cap}",
@@ -724,37 +843,33 @@ def ingest_ephesians() -> None:
         )
         douay_out[str(cap)] = {str(n): eng[n] for n in latin_n}
 
-    dest = ROOT / "src/content/ephesians"
+    dest = ROOT / f"src/content/{book.work}"
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "renderings").mkdir(exist_ok=True)
-    write_latin_md(
-        dest / "latin.md",
-        "Pauli Epistola ad Ephesios (Vulgata Clementina)",
-        "App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, per "
-        "la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
-        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file.",
-        chapters,
-    )
-    write_scaffold(dest / "scaffold.ts", "ephesians", chapters)
+    write_latin_md(dest / "latin.md", book.latin_title, book.latin_note, chapters)
+    write_scaffold(dest / "scaffold.ts", book.work, chapters)
     (dest / "renderings/douay.json").write_text(
         json.dumps(
-            {
-                "source": "Douay-Rheims, Challoner revision (1749–52). Public domain. "
-                "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
-                "the Ephesians section; Challoner notes are omitted and hyphenation is "
-                "kept as printed. Verse numbers follow the Clementine Vulgate index in "
-                "latin.md, which the Challoner Douay matches verse for verse.",
-                "chapters": douay_out,
-            },
+            {"source": book.douay_source, "chapters": douay_out},
             ensure_ascii=False,
             indent=2,
         )
         + "\n",
         encoding="utf-8",
     )
-    print(f"Wrote src/content/ephesians/ ({sum(len(c) for c in douay_out.values())} verses)")
+    print(f"Wrote src/content/{book.work}/ ({sum(len(c) for c in douay_out.values())} verses)")
+
+
+def ingest_ephesians() -> None:
+    ingest_vulgate_douay(EPHESIANS)
+
+
+def ingest_peters1() -> None:
+    ingest_vulgate_douay(PETERS1)
+
+
+def ingest_peters2() -> None:
+    ingest_vulgate_douay(PETERS2)
 
 
 # ---------------------------------------------------------------------------
@@ -1054,6 +1169,10 @@ def main() -> None:
         ingest_proverbs()
     if which in {"all", "ephesians"}:
         ingest_ephesians()
+    if which in {"all", "peters1"}:
+        ingest_peters1()
+    if which in {"all", "peters2"}:
+        ingest_peters2()
 
 
 if __name__ == "__main__":

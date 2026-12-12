@@ -7,6 +7,8 @@ export type WorkId =
   | "canticum"
   | "ecclesiastes"
   | "ephesians"
+  | "peters1"
+  | "peters2"
   | "proverbs"
   | "cantica"
   | "psalter"

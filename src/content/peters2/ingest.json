@@ -1,0 +1,13 @@
+{
+  "parser": {
+    "chapter_match": "^Caput\\s+(\\d+)\\s*$",
+    "numeral": "decimal",
+    "id_prefix": "peters2",
+    "id_sep": ":"
+  },
+  "verify": {
+    "chapter": "peters2:\\d+",
+    "paragraph": "p\\d+"
+  },
+  "note": "latin.md marks each chapter `## Caput N` (decimal, Clementine/Vulgate numbering). Chapter ids follow the namespacing rule for new works: peters2:1..peters2:3. Verses become p1..pN within each chapter. Source: la.wikisource.org Vulgata Clementina/Petri Epistola II; the Douay-Rheims Challoner column is in renderings/douay.json. The Challoner note that Gutenberg prints inside 2:13 carries no ellipsis, so the parser cannot spot it; ingest_peters2() cuts it, and fails loudly if the note is no longer the end of the verse."
+}

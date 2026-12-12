@@ -3,6 +3,8 @@ import canticumLexiconData from "./content/canticum/lexicon/lexicon.json";
 import confessionsLexiconData from "./content/confessions/lexicon/lexicon.json";
 import ecclesiastesLexiconData from "./content/ecclesiastes/lexicon/lexicon.json";
 import ephesiansLexiconData from "./content/ephesians/lexicon/lexicon.json";
+import peters1LexiconData from "./content/peters1/lexicon/lexicon.json";
+import peters2LexiconData from "./content/peters2/lexicon/lexicon.json";
 import gradibusLexiconData from "./content/gradibus/lexicon/lexicon.json";
 import psalterLexiconData from "./content/psalter/lexicon/lexicon.json";
 import proverbsLexiconData from "./content/proverbs/lexicon/lexicon.json";
@@ -105,6 +107,8 @@ const lexiconData: Record<WorkId, unknown> = {
   canticum: canticumLexiconData,
   ecclesiastes: ecclesiastesLexiconData,
   ephesians: ephesiansLexiconData,
+  peters1: peters1LexiconData,
+  peters2: peters2LexiconData,
   proverbs: proverbsLexiconData,
   cantica: canticaLexiconData,
   psalter: psalterLexiconData,

@@ -1,0 +1,10 @@
+{
+  "entries": {
+    "no": {
+      "lemma": "Noë",
+      "pos": "N",
+      "gloss": "Noah — 'octavum Noë iustitiae praeconem custodivit' (2 Pet 2:5), Noah, the eighth, the preacher of justice.",
+      "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'No' and the ë falls out as a separator; this card glosses that fragment."
+    }
+  }
+}

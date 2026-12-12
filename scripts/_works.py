@@ -23,6 +23,8 @@ WORKS = {
     "ecclesiastes": ("md", "src/content/ecclesiastes/latin.md", "src/content/ecclesiastes/lexicon"),
     "proverbs": ("md", "src/content/proverbs/latin.md", "src/content/proverbs/lexicon"),
     "ephesians": ("md", "src/content/ephesians/latin.md", "src/content/ephesians/lexicon"),
+    "peters1": ("md", "src/content/peters1/latin.md", "src/content/peters1/lexicon"),
+    "peters2": ("md", "src/content/peters2/latin.md", "src/content/peters2/lexicon"),
 }
 
 DEFAULT_WORK = "gradibus"

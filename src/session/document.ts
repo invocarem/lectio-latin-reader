@@ -45,6 +45,8 @@ const WORK_IDS: readonly WorkId[] = [
   "canticum",
   "ecclesiastes",
   "ephesians",
+  "peters1",
+  "peters2",
   "proverbs",
   "cantica",
   "psalter",

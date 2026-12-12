@@ -31,6 +31,8 @@ const OTHER: WorkId[] = [
   "canticum",
   "ecclesiastes",
   "ephesians",
+  "peters1",
+  "peters2",
   "proverbs",
 ];
 
