@@ -155,7 +155,7 @@ export function Office({ work, reading, onHome }: OfficeProps) {
   const [weekday, setWeekday] = useState<Weekday>(initial.weekday);
   const [hour, setHour] = useState<OfficeHour>(initial.hour);
   const [index, setIndex] = useState(initial.index);
-  const [englishOn, setEnglishOn] = useEnglish();
+  const [english, setEnglish] = useEnglish();
   const [dict, setDict] = useState<DictState | null>(null);
   const closeDict = useCallback(() => setDict(null), []);
   const stageRef = useRef<HTMLDivElement>(null);
@@ -312,7 +312,7 @@ export function Office({ work, reading, onHome }: OfficeProps) {
           />
         </div>
         <div className="tools">
-          <EnglishToggle on={englishOn} onChange={setEnglishOn} />
+          <EnglishToggle mode={english} onChange={setEnglish} />
           <ThemeToggle />
         </div>
       </header>
@@ -341,22 +341,24 @@ export function Office({ work, reading, onHome }: OfficeProps) {
                     onClick={() => session.toggleHighlight(line.psalm, line.noteKey, line.legacyNoteKey)}
                   />
                 </div>
-                <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
-                  <LatinText
-                    text={line.latin}
-                    unitId={line.id}
-                    activeToken={dict?.tokenKey}
-                    onWord={(word, el, tokenKey) => {
-                      setDict({
-                        word,
-                        rect: el.getBoundingClientRect(),
-                        tokenKey,
-                      });
-                    }}
-                  />
-                </div>
-                {englishOn ? (
-                  <p className="lectio-english" lang="en">
+                {english !== "english" ? (
+                  <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
+                    <LatinText
+                      text={line.latin}
+                      unitId={line.id}
+                      activeToken={dict?.tokenKey}
+                      onWord={(word, el, tokenKey) => {
+                        setDict({
+                          word,
+                          rect: el.getBoundingClientRect(),
+                          tokenKey,
+                        });
+                      }}
+                    />
+                  </div>
+                ) : null}
+                {english !== "latin" ? (
+                  <p className={`lectio-english${highlighted ? " highlighted" : ""}`} lang="en">
                     {line.english}
                   </p>
                 ) : null}
@@ -409,21 +411,23 @@ export function Office({ work, reading, onHome }: OfficeProps) {
                     {verses.map((verse) => (
                       <div key={verse.n} className="office-verse">
                         <span className="office-verse-n">{verse.n}</span>
-                        <div className="office-latin" lang="la">
-                          <LatinText
-                            text={normLatin(verse.latin)}
-                            unitId={`${slice.psalm}:${verse.n}`}
-                            activeToken={dict?.tokenKey}
-                            onWord={(word, el, tokenKey) => {
-                              setDict({
-                                word,
-                                rect: el.getBoundingClientRect(),
-                                tokenKey,
-                              });
-                            }}
-                          />
-                        </div>
-                        {englishOn ? (
+                        {english !== "english" ? (
+                          <div className="office-latin" lang="la">
+                            <LatinText
+                              text={normLatin(verse.latin)}
+                              unitId={`${slice.psalm}:${verse.n}`}
+                              activeToken={dict?.tokenKey}
+                              onWord={(word, el, tokenKey) => {
+                                setDict({
+                                  word,
+                                  rect: el.getBoundingClientRect(),
+                                  tokenKey,
+                                });
+                              }}
+                            />
+                          </div>
+                        ) : null}
+                        {english !== "latin" ? (
                           <p className="office-english" lang="en">
                             {verse.english}
                           </p>

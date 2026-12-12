@@ -31,7 +31,7 @@ type DictState = {
 };
 
 export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
-  const [englishOn, setEnglishOn] = useEnglish();
+  const [english, setEnglish] = useEnglish();
   const [showToc, setShowToc] = useState(false);
   const [dict, setDict] = useState<DictState | null>(null);
   const [editingId, setEditingId] = useState<string | null>(null);
@@ -231,7 +231,7 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
               <CapitaIcon />
             </button>
           ) : null}
-          <EnglishToggle on={englishOn} onChange={setEnglishOn} />
+          <EnglishToggle mode={english} onChange={setEnglish} />
           <ThemeToggle />
         </div>
       </header>
@@ -270,7 +270,7 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
 
         <div className="lectio-stage" ref={stageRef}>
           <article
-            className={`lectio-card${current.kind !== "section" && current.kind !== "retractatio" && current.kind !== "praefatio" ? " heading" : ""}`}
+            className={`lectio-card${current.kind !== "section" && current.kind !== "retractatio" && current.kind !== "praefatio" ? " heading" : ""}${english === "english" ? " english-only" : ""}`}
           >
             <div className="lectio-kicker-row">
               <p className="lectio-kicker">{kicker(current)}</p>
@@ -306,22 +306,24 @@ export function Lectio({ work, focusId, onFocus, onHome }: LectioProps) {
                 </div>
               )}
             </div>
-            <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
-              <LatinText
-                text={current.latin}
-                unitId={current.id}
-                activeToken={dict?.tokenKey}
-                onWord={(word, el, tokenKey) => {
-                  setDict({
-                    word,
-                    rect: el.getBoundingClientRect(),
-                    tokenKey,
-                  });
-                }}
-              />
-            </div>
-            {englishOn ? (
-              <p className="lectio-english" lang="en">
+            {english !== "english" ? (
+              <div className={`lectio-latin${highlighted ? " highlighted" : ""}`} lang="la">
+                <LatinText
+                  text={current.latin}
+                  unitId={current.id}
+                  activeToken={dict?.tokenKey}
+                  onWord={(word, el, tokenKey) => {
+                    setDict({
+                      word,
+                      rect: el.getBoundingClientRect(),
+                      tokenKey,
+                    });
+                  }}
+                />
+              </div>
+            ) : null}
+            {english !== "latin" ? (
+              <p className={`lectio-english${highlighted ? " highlighted" : ""}`} lang="en">
                 {current.english}
               </p>
             ) : null}

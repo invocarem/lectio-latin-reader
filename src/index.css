@@ -582,6 +582,23 @@ select option {
   line-height: 1.65;
 }
 
+/* English alone: it is the passage, not a note under the Latin. */
+.lectio-card.english-only .lectio-english {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* A chapter title reads the same in English alone as in Latin. */
+.lectio-card.heading.english-only .lectio-english {
+  font-family: "Source Serif 4", "Cormorant Garamond", serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--cinnabar);
+  line-height: 1.25;
+}
+
 .lectio-nav {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -799,6 +816,20 @@ button.brand:hover strong {
   border-color: var(--ink);
 }
 
+/* The English switch has three states, so it carries no aria-pressed. The two
+   states that show the English are marked: the pair, then the English alone. */
+.tool-icon[data-english="both"] {
+  background: var(--highlight);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.tool-icon[data-english="english"] {
+  background: var(--ink);
+  color: var(--on-accent);
+  border-color: var(--ink);
+}
+
 .text-lang {
   display: inline-flex;
   flex: none;
@@ -964,11 +995,13 @@ button.brand:hover strong {
   font-size: 0.86rem;
 }
 
-.reader.no-english .columns {
+.reader.no-english .columns,
+.reader.no-latin .columns {
   grid-template-columns: 1fr;
 }
 
-.reader.no-english .pane.english {
+.reader.no-english .pane.english,
+.reader.no-latin .pane.latin {
   display: none;
 }
 
@@ -1183,6 +1216,12 @@ button.brand:hover strong {
     max-height: 50vh;
   }
 
+  /* One pane on the page: no half-height cap and no rule under the Latin. */
+  .reader.no-english .pane.latin {
+    max-height: none;
+    border-bottom: 0;
+  }
+
   .home-card {
     padding: 1.35rem 1.2rem 1.2rem;
   }
@@ -1354,11 +1393,16 @@ button.brand:hover strong {
 
 .office-english {
   grid-column: 2;
-  grid-row: 2;
+  grid-row: 1;
   margin: 0;
   color: var(--ink-soft);
   font-size: 0.92rem;
   line-height: 1.4;
+}
+
+/* The English sits under its Latin when the Latin is on the page. */
+.office-latin + .office-english {
+  grid-row: 2;
 }
 
 /* Session panel (psalter / cursus pass), shown on the left */

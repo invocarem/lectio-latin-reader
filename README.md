@@ -8,9 +8,9 @@ Each page is one short passage.
 
 - **Lectio** reads a work section by section.
 - **Cursus** reads the psalms of the hours.
-- **Study**, on a wide screen, is the two-column view with the facsimile. Its session switch opens the pass in place of the chapter list.
+- **Study**, on a wide screen, sets Latin and English in two columns with the facsimile; the English switch drops a column. Its session switch opens the pass in place of the chapter list.
 
-Lectio, Study and Cursus share one switch: the English is shown beside the Latin or hidden, and the Latin always stays. That choice is kept. Tapping a Latin word opens a gloss from that work’s lexicon.
+Lectio, Study and Cursus share one switch: the Latin alone, the Latin with the English beside it, then the English alone, and back to the Latin. That choice is kept. Tapping a Latin word opens a gloss from that work’s lexicon.
 
 A **pass** counts the slices read, so a long work can be finished a little at a time. Progress and notes stay on the device. They can sync through a shared folder or the home sync service.
 
@@ -170,7 +170,7 @@ Each new TestFlight build needs a higher **Build** number (`CURRENT_PROJECT_VERS
 | [`scripts/split_lectio.py`](scripts/split_lectio.py) | Breaks long units into lectio chunks |
 | [`scripts/extract_cantica_plates.py`](scripts/extract_cantica_plates.py) | Maps PL 183 columns onto sermon paragraphs and renders `public/facsimiles/songs/` |
 
-The reader is a TypeScript Vite + React app. Lectio and Cursus show one passage at a time, the Latin always with the English beside it or hidden. Study keeps chapter navigation on the left with Latin and English in parallel, and its session switch puts the pass in place of the chapter list. The facsimile can be toggled from the study header.
+The reader is a TypeScript Vite + React app. Lectio and Cursus show one passage at a time. One switch in the top bar walks three states: the Latin alone (the default), the Latin with the English beside it, then the English alone, and back to the Latin. Study keeps chapter navigation on the left with Latin and English in parallel, and the same switch drops a column. Its session switch puts the pass in place of the chapter list. The facsimile can be toggled from the study header.
 
 ## Lexicon
 

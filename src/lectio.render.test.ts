@@ -2,6 +2,7 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Lectio } from "./components/Lectio";
+import { ENGLISH_KEY } from "./english";
 import { proverbs } from "./content/proverbs";
 import { works } from "./content/works";
 import type { ReaderWork } from "./types";
@@ -17,23 +18,56 @@ function markup(work: ReaderWork, focusId: string): string {
   );
 }
 
+/** Render with a saved switch state, which the hook reads once at mount. */
+function markupWith(stored: string | null, work: ReaderWork, focusId: string): string {
+  vi.stubGlobal("localStorage", {
+    getItem: (key: string) => (key === ENGLISH_KEY ? stored : null),
+  });
+  try {
+    return markup(work, focusId);
+  } finally {
+    vi.unstubAllGlobals();
+  }
+}
+
 describe("lectio reading switch", () => {
   const first = proverbs.lectio[0];
+  const latin = "Parabolae";
+  const english = "The parables of Solomon";
 
-  test("the Latin is always on the page, with the English beside it", () => {
+  test("the Latin alone is the default", () => {
     const html = markup(proverbs, first.id);
     expect(html).toContain('class="lectio-latin"');
-    expect(html).toContain("Parabolae");
-    expect(html).toContain("The parables of Solomon");
+    expect(html).toContain(latin);
+    expect(html).not.toContain(english);
+    expect(html).toContain('aria-label="Show English translation"');
+    expect(html).toContain('data-english="latin"');
   });
 
-  test("one English switch in the top bar, and no reading-language choice", () => {
-    const html = markup(proverbs, first.id);
-    expect(html).toContain('aria-label="Hide English translation"');
-    expect(html).not.toContain('aria-label="Latin only"');
-    expect(html).not.toContain('aria-label="English only"');
-    expect(html).not.toContain('aria-label="Reading language"');
-    expect(html).not.toContain("lang-english");
+  test("one press puts the English beside the Latin", () => {
+    const html = markupWith("both", proverbs, first.id);
+    expect(html).toContain(latin);
+    expect(html).toContain(english);
+    expect(html).toContain('aria-label="Show English only"');
+    expect(html).toContain('data-english="both"');
+  });
+
+  test("the next press leaves the English alone", () => {
+    const html = markupWith("english", proverbs, first.id);
+    expect(html).not.toContain('class="lectio-latin"');
+    expect(html).not.toContain(latin);
+    expect(html).toContain(english);
+    expect(html).toContain('aria-label="Show Latin only"');
+    expect(html).toContain('data-english="english"');
+    expect(html).toContain("english-only");
+  });
+
+  test("one English switch, and no separate reading-language choice", () => {
+    for (const stored of ["latin", "both", "english"]) {
+      const html = markupWith(stored, proverbs, first.id);
+      expect(html, stored).not.toContain('aria-label="Reading language"');
+      expect(html, stored).not.toContain("lang-english");
+    }
   });
 });
 

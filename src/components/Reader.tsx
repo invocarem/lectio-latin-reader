@@ -42,7 +42,7 @@ export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
   // A work with no plate references gets no facsimile column and no control.
   const hasPlates = units.some((unit) => unit.facsimile != null);
   const [showPlate, setShowPlate] = useState(hasPlates && work.study?.facsimile !== false);
-  const [showEnglish, setShowEnglish] = useEnglish();
+  const [english, setEnglish] = useEnglish();
   const pass = passFor(work);
   const session = useSession(pass === "lectio" ? work.id : "cursus", {
     persist: pass != null,
@@ -98,7 +98,9 @@ export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
       block: "start",
       behavior: "smooth",
     });
-  }, [current.id]);
+    // A hidden pane cannot scroll, so the mode is a dependency: showing it
+    // again lands on the focused unit instead of the top of the pane.
+  }, [current.id, english]);
 
   const changeZoom = useCallback(
     (next: ((z: number) => number) | number) => {
@@ -212,7 +214,7 @@ export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
           <AppTitle line={`${work.brandShort} · ${work.brandLine}`} onHome={onHome} />
         </div>
         <div className="tools">
-          <EnglishToggle on={showEnglish} onChange={setShowEnglish} />
+          <EnglishToggle mode={english} onChange={setEnglish} />
           {hasPlates ? (
             <button
               type="button"
@@ -233,7 +235,8 @@ export function Reader({ work, focusId, onFocus, onHome }: ReaderProps) {
         className={[
           "reader",
           showPlate ? "" : "no-facsimile",
-          showEnglish ? "" : "no-english",
+          english === "latin" ? "no-english" : "",
+          english === "english" ? "no-latin" : "",
           session.open ? "session-open" : "",
         ]
           .filter(Boolean)

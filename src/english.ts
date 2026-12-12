@@ -1,11 +1,24 @@
 /**
- * English on or off, for Lectio, Study and Cursus. Latin is always shown in
- * all three, so this one switch only says whether the English is beside it.
+ * English beside the Latin, the English alone, or the Latin alone, for Lectio,
+ * Study and Cursus. One switch walks the three states in order:
+ * latin -> both -> english -> latin.
  */
+
+export type EnglishMode = "latin" | "both" | "english";
 
 export const ENGLISH_KEY = "lectio.english";
 
-/** Saved choice. English is shown unless it was turned off. */
-export function parseEnglish(stored: string | null): boolean {
-  return stored !== "off";
+/** Saved choice. The Latin alone is the default. */
+export function parseEnglish(stored: string | null): EnglishMode {
+  if (stored === "english") return "english";
+  // "on" is what the two-state switch saved before there was a third state.
+  if (stored === "on" || stored === "both") return "both";
+  return "latin";
+}
+
+/** The one switch walks latin -> both -> english -> latin. */
+export function nextEnglish(mode: EnglishMode): EnglishMode {
+  if (mode === "latin") return "both";
+  if (mode === "both") return "english";
+  return "latin";
 }

@@ -1,49 +1,63 @@
 import { useCallback, useState } from "react";
-import { ENGLISH_KEY, parseEnglish } from "../english";
+import { ENGLISH_KEY, nextEnglish, parseEnglish, type EnglishMode } from "../english";
 import { EnglishIcon } from "./icons";
 
-function storedEnglish(): boolean {
-  if (typeof localStorage === "undefined") return true;
+function storedEnglish(): EnglishMode {
+  if (typeof localStorage === "undefined") return "latin";
   try {
     return parseEnglish(localStorage.getItem(ENGLISH_KEY));
   } catch {
     // Private mode can refuse storage; the default holds.
-    return true;
+    return "latin";
   }
 }
 
-/** English shown or hidden. Latin is always shown, so this is the only choice. */
-export function useEnglish(): [boolean, (next: boolean) => void] {
-  const [shown, setShown] = useState<boolean>(storedEnglish);
-
-  const choose = useCallback((next: boolean) => {
-    setShown(next);
-    try {
-      localStorage.setItem(ENGLISH_KEY, next ? "on" : "off");
-    } catch {
-      // Private mode can refuse storage; the choice still holds for this view.
-    }
-  }, []);
-
-  return [shown, choose];
+/** Save the choice. Private mode can refuse storage; the view keeps it anyway. */
+export function storeEnglish(next: EnglishMode): void {
+  if (typeof localStorage === "undefined") return;
+  try {
+    localStorage.setItem(ENGLISH_KEY, next);
+  } catch {
+    // Private mode can refuse storage.
+  }
 }
 
-/** The one top-bar switch: the English beside the Latin, or the Latin alone. */
+/** Latin alone, Latin with English, or English alone. */
+export function useEnglish(): [EnglishMode, (next: EnglishMode) => void] {
+  const [mode, setMode] = useState<EnglishMode>(storedEnglish);
+
+  const choose = useCallback((next: EnglishMode) => {
+    setMode(next);
+    storeEnglish(next);
+  }, []);
+
+  return [mode, choose];
+}
+
+/** What the next press does, which is what the label names. */
+const LABEL: Record<EnglishMode, string> = {
+  latin: "Show English translation",
+  both: "Show English only",
+  english: "Show Latin only",
+};
+
+/** The one top-bar switch: Latin alone, Latin beside English, or English alone. */
 export function EnglishToggle({
-  on,
+  mode,
   onChange,
 }: {
-  on: boolean;
-  onChange: (next: boolean) => void;
+  mode: EnglishMode;
+  onChange: (next: EnglishMode) => void;
 }) {
+  const label = LABEL[mode];
   return (
     <button
       type="button"
       className="tool-icon"
-      aria-pressed={on}
-      aria-label={on ? "Hide English translation" : "Show English translation"}
-      title={on ? "Hide English translation" : "Show English translation"}
-      onClick={() => onChange(!on)}
+      data-english={mode}
+      aria-label={label}
+      title={label}
+      onClick={() => onChange(nextEnglish(mode))}
     >
       <EnglishIcon />
     </button>

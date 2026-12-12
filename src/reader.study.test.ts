@@ -6,6 +6,7 @@ import { cantica } from "./content/cantica";
 import { ecclesiastes } from "./content/ecclesiastes";
 import { ephesians } from "./content/ephesians";
 import { gradibus } from "./content/gradibus";
+import { ENGLISH_KEY } from "./english";
 import { psalter } from "./content/psalter";
 import { works } from "./content/works";
 
@@ -40,7 +41,7 @@ describe("study reader mount", () => {
     expect(html).toContain(">Sermo 86<");
     // the sermon heading now pairs with its English title in the Study pane
     expect(html).toContain("Concerning the very title of the book");
-    expect(html).toContain('class="reader no-facsimile"');
+    expect(html).toContain('class="reader no-facsimile no-english"');
     expect(html).toContain('aria-pressed="false" aria-label="Show facsimile"');
     expect(html).not.toContain("facsimile-viewport");
   });
@@ -76,7 +77,7 @@ describe("study reader mount", () => {
     expect(html).not.toContain('data-unit="ecclesiastes:2:');
     expect(html).toContain(">Caput 1<");
     expect(html).toContain(">Caput 12<");
-    expect(html).toContain('class="reader no-facsimile"');
+    expect(html).toContain('class="reader no-facsimile no-english"');
     expect(html).not.toContain("facsimile-viewport");
     expect(html).not.toContain("Show facsimile");
   });
@@ -91,9 +92,48 @@ describe("study reader mount", () => {
     expect(html).not.toContain('data-unit="ephesians:2:');
     expect(html).toContain(">Caput 1<");
     expect(html).toContain(">Caput 6<");
-    expect(html).toContain('class="reader no-facsimile"');
+    expect(html).toContain('class="reader no-facsimile no-english"');
     expect(html).not.toContain("facsimile-viewport");
     expect(html).not.toContain("Show facsimile");
+  });
+
+  test("the Latin alone is the default, so the English pane is hidden", () => {
+    const units = ephesians.study?.units ?? [];
+    const html = markup(ephesians, units[0].id);
+    expect(html).toContain("no-english");
+    expect(html).not.toContain("no-latin");
+    expect(html).toContain(">Latina<");
+  });
+
+  test("latin + english keeps both panes", () => {
+    vi.stubGlobal("localStorage", {
+      getItem: (key: string) => (key === ENGLISH_KEY ? "both" : null),
+    });
+    try {
+      const units = ephesians.study?.units ?? [];
+      const html = markup(ephesians, units[0].id);
+      expect(html).not.toContain("no-english");
+      expect(html).not.toContain("no-latin");
+      expect(html).toContain(">Latina<");
+      expect(html).toContain(">English<");
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  test("english alone drops the Latin pane and keeps one column", () => {
+    vi.stubGlobal("localStorage", {
+      getItem: (key: string) => (key === ENGLISH_KEY ? "english" : null),
+    });
+    try {
+      const units = ephesians.study?.units ?? [];
+      const html = markup(ephesians, units[0].id);
+      expect(html).toContain("no-latin");
+      expect(html).not.toContain("no-english");
+      expect(html).toContain(">English<");
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   test("de gradibus still mounts the whole treatise with the plate open", () => {
