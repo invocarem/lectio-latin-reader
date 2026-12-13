@@ -5,6 +5,8 @@ import { Reader } from "./components/Reader";
 import { cantica } from "./content/cantica";
 import { ecclesiastes } from "./content/ecclesiastes";
 import { ephesians } from "./content/ephesians";
+import { corinthians1 } from "./content/corinthians1";
+import { romans } from "./content/romans";
 import { peters1 } from "./content/peters1";
 import { peters2 } from "./content/peters2";
 import { gradibus } from "./content/gradibus";
@@ -94,6 +96,36 @@ describe("study reader mount", () => {
     expect(html).not.toContain('data-unit="ephesians:2:');
     expect(html).toContain(">Caput 1<");
     expect(html).toContain(">Caput 6<");
+    expect(html).toContain('class="reader no-facsimile no-english"');
+    expect(html).not.toContain("facsimile-viewport");
+    expect(html).not.toContain("Show facsimile");
+  });
+
+  test("corinthians1 mounts one chapter of verses with no plate and no plate control", () => {
+    const units = corinthians1.study?.units ?? [];
+    const chapter1 = units.filter((unit) => unit.caput === 1);
+    expect(chapter1).toHaveLength(31);
+    const html = markup(corinthians1, chapter1[0].id);
+    expect(articleCount(html)).toBe(chapter1.length * 2);
+    expect(html).toContain('data-unit="corinthians1:1:');
+    expect(html).not.toContain('data-unit="corinthians1:2:');
+    expect(html).toContain(">Caput 1<");
+    expect(html).toContain(">Caput 16<");
+    expect(html).toContain('class="reader no-facsimile no-english"');
+    expect(html).not.toContain("facsimile-viewport");
+    expect(html).not.toContain("Show facsimile");
+  });
+
+  test("romans mounts one chapter of verses with no plate and no plate control", () => {
+    const units = romans.study?.units ?? [];
+    const chapter1 = units.filter((unit) => unit.caput === 1);
+    expect(chapter1).toHaveLength(32);
+    const html = markup(romans, chapter1[0].id);
+    expect(articleCount(html)).toBe(chapter1.length * 2);
+    expect(html).toContain('data-unit="romans:1:');
+    expect(html).not.toContain('data-unit="romans:2:');
+    expect(html).toContain(">Caput 1<");
+    expect(html).toContain(">Caput 16<");
     expect(html).toContain('class="reader no-facsimile no-english"');
     expect(html).not.toContain("facsimile-viewport");
     expect(html).not.toContain("Show facsimile");

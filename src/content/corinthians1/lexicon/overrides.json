@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "chlo": {
+      "lemma": "Chloë",
+      "pos": "N",
+      "gloss": "Chloe — 'ab iis, qui sunt Chloës' (1 Cor 1:11), by them that are of the house of Chloe.",
+      "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'Chlo' and the ë falls out as a separator; this card glosses that head."
+    },
+    "isra": {
+      "lemma": "Israël",
+      "pos": "N",
+      "gloss": "Israel — 'Videte Israël secundum carnem' (1 Cor 10:18), behold Israel according to the flesh.",
+      "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'Isra' and the ë falls out as a separator; this card glosses that head."
+    },
+    "ra": {
+      "lemma": "aër",
+      "pos": "N",
+      "gloss": "air — 'eritis enim in aëra loquentes' (1 Cor 14:9), for you shall be speaking into the air.",
+      "note": "tail of aëra, which the ë splits into 'a' + 'ra'; the head 'a' is the common preposition, so only this tail can be carded."
+    },
+    "rem": {
+      "lemma": "aër",
+      "pos": "N",
+      "gloss": "air — 'sic pugno, non quasi aërem verberans' (1 Cor 9:26), I so fight, not as one beating the air.",
+      "note": "tail of aërem, which the ë splits into 'a' + 'rem'; Whitaker would otherwise read rem as res, 'a thing'."
+    }
+  }
+}

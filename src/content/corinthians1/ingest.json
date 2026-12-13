@@ -1,0 +1,13 @@
+{
+  "parser": {
+    "chapter_match": "^Caput\\s+(\\d+)\\s*$",
+    "numeral": "decimal",
+    "id_prefix": "corinthians1",
+    "id_sep": ":"
+  },
+  "verify": {
+    "chapter": "corinthians1:\\d+",
+    "paragraph": "p\\d+"
+  },
+  "note": "latin.md marks each chapter `## Caput N` (decimal, Clementine/Vulgate numbering). Chapter ids follow the namespacing rule for new works: corinthians1:1..corinthians1:16. Verses become p1..pN within each chapter. Source: la.wikisource.org Vulgata Clementina/Pauli Epistola ad Corinthios I; the Douay-Rheims Challoner column is in renderings/douay.json. Gutenberg drops 'the third day' from 15:4 (the Latin keeps tertia die) and slips twice more, 'tine' for 'time' in 15:8 and a doubled 'I' in 9:1; ingest_corinthians1() repairs all three and fails loudly if the printed text changes."
+}

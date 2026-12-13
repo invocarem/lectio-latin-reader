@@ -2,7 +2,7 @@
 
 A reader for a few Latin works, with a close English beside the Latin. The title is **Per cancellos**, and the name under the icon is **Cancelli**, short enough to fit. On the home screen the line under the title is *Through the gate, a psalm at a time*. The choice, the alternatives and where the strings live are recorded in [NAMING.md](NAMING.md).
 
-The front of the home screen is the weekly cursus of the Psalms according to the Rule. Under **Other works** are Bernard’s *Steps of Humility and Pride*, his sermons on the Song of Songs, the Rule of St Benedict, Augustine’s *Confessions*, the Psalter, the Song itself, Ecclesiastes, Proverbs, the letter to the Ephesians, and the first and second letters of Peter.
+The front of the home screen is the weekly cursus of the Psalms according to the Rule. Under **Other works** are Bernard’s *Steps of Humility and Pride*, his sermons on the Song of Songs, the Rule of St Benedict, Augustine’s *Confessions*, the Psalter, the Song itself, Ecclesiastes, Proverbs, the letters to the Romans, the Corinthians and the Ephesians, and the first and second letters of Peter.
 
 Each page is one short passage.
 
@@ -158,6 +158,8 @@ Each new TestFlight build needs a higher **Build** number (`CURRENT_PROJECT_VERS
 | [`src/content/gradibus/`](src/content/gradibus/) | The *De gradibus* work: `de-gradibus.json` (aligned Latin, English, plate references, lectio `chunks`), `latin-units.json` (source), `lexicon/` (Bernard word list) |
 | [`src/content/canticum/`](src/content/canticum/) | The Song of Songs: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/ecclesiastes/`](src/content/ecclesiastes/) | Ecclesiastes: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/corinthians1/`](src/content/corinthians1/) | 1 Corinthians (Paul, *Pauli Epistola ad Corinthios I*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/romans/`](src/content/romans/) | Romans (Paul, *Pauli Epistola ad Romanos*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/ephesians/`](src/content/ephesians/) | Ephesians (Paul, *Pauli Epistola ad Ephesios*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/peters1/`](src/content/peters1/) | 1 Peter (*Petri Epistola I*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/peters2/`](src/content/peters2/) | 2 Peter (*Petri Epistola II*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |

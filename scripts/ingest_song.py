@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Ingest the Vulgate + Douay books (Canticum Canticorum, Ecclesiastes,
-Proverbs, Ephesians, 1 Peter, 2 Peter) and Bernard's Cantica sermons.
+Proverbs, Romans, 1 Corinthians, Ephesians, 1 Peter, 2 Peter) and Bernard's
+Cantica sermons.
 
 Usage:
     python scripts/ingest_song.py              # every work
@@ -8,6 +9,8 @@ Usage:
     python scripts/ingest_song.py cantica
     python scripts/ingest_song.py ecclesiastes
     python scripts/ingest_song.py proverbs
+    python scripts/ingest_song.py romans
+    python scripts/ingest_song.py corinthians1
     python scripts/ingest_song.py ephesians
     python scripts/ingest_song.py peters1
     python scripts/ingest_song.py peters2
@@ -231,6 +234,127 @@ EPHESIANS = VulgateDouayBook(
         "Douay-Rheims, Challoner revision (1749–52). Public domain. "
         "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
         "the Ephesians section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
+ROMANS = VulgateDouayBook(
+    work="romans",
+    name="Romans",
+    wiki_page="Vulgata_Clementina/Pauli_Epistola_ad_Romanos",
+    latin_title="Pauli Epistola ad Romanos (Vulgata Clementina)",
+    latin_note=(
+        "App working text: Vulgata Clementina, Pauli Epistola ad Romanos, per "
+        "la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file."
+    ),
+    douay_heading="\nTHE EPISTLE OF ST. PAUL THE APOSTLE TO THE ROMANS\n",
+    douay_chapter="Romans",
+    douay_end="\nTHE FIRST EPISTLE OF ST. PAUL TO THE CORINTHIANS\n",
+    verses={
+        1: 32,
+        2: 29,
+        3: 31,
+        4: 25,
+        5: 21,
+        6: 23,
+        7: 25,
+        8: 39,
+        9: 33,
+        10: 21,
+        11: 36,
+        12: 21,
+        13: 14,
+        14: 23,
+        15: 33,
+        16: 27,
+    },
+    # Two Challoner notes in Gutenberg #8300 carry no ellipsis, so the parser
+    # cannot spot them; both sit at the end of the verse and are cut here.
+    douay_fixes={
+        (3, 4): (
+            " God only is essentially true. All men in their own capacity are liable "
+            "to lies and errors: nevertheless God, who is the truth, will make good "
+            "his promise of keeping his church in all truth. See St. John 16.13.",
+            "",
+        ),
+        (14, 2): (
+            " Eat all things. Viz., without observing the distinction of clean and "
+            "unclean meats, prescribed by the law of Moses: which was now no longer "
+            "obligatory. Some weak Christians, converted from among the Jews, as we "
+            "here gather from the apostle, made a scruple of eating such meats as "
+            "were deemed unclean by the law; such as swine's flesh, etc., which the "
+            "stronger sort of Christians did eat without scruple. Now the apostle, to "
+            "reconcile them together, exhorts the former not to judge or condemn the "
+            "latter, using their Christian liberty; and the latter, to take care not "
+            "to despise or scandalize their weaker brethren, either by bringing them "
+            "to eat what in their conscience they think they should not, or by giving "
+            "them such offence, as to endanger the driving them thereby from the "
+            "Christian religion.",
+            "",
+        ),
+    },
+    douay_suffix_fixes=frozenset({(3, 4), (14, 2)}),
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the Romans section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
+CORINTHIANS1 = VulgateDouayBook(
+    work="corinthians1",
+    name="1 Corinthians",
+    wiki_page="Vulgata_Clementina/Pauli_Epistola_ad_Corinthios_I",
+    latin_title="Pauli Epistola ad Corinthios I (Vulgata Clementina)",
+    latin_note=(
+        "App working text: Vulgata Clementina, Pauli Epistola ad Corinthios Prima, "
+        "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
+        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
+        "never edits this file."
+    ),
+    douay_heading="\nTHE FIRST EPISTLE OF ST. PAUL TO THE CORINTHIANS\n",
+    douay_chapter="1 Corinthians",
+    douay_end="\nTHE SECOND EPISTLE OF ST. PAUL TO THE CORINTHIANS\n",
+    verses={
+        1: 31,
+        2: 16,
+        3: 23,
+        4: 21,
+        5: 13,
+        6: 20,
+        7: 40,
+        8: 13,
+        9: 27,
+        10: 33,
+        11: 34,
+        12: 31,
+        13: 13,
+        14: 40,
+        15: 58,
+        16: 24,
+    },
+    # Gutenberg #8300 drops "the third day" from 15:4 (the Latin keeps
+    # resurrexit tertia die), then slips twice more: "tine" for "time" in 15:8
+    # and a doubled "I" in 9:1.
+    douay_fixes={
+        (15, 4): (
+            "and that he rose again according to the scriptures",
+            "and that he rose again the third day according to the scriptures",
+        ),
+        (15, 8): ("out of due tine", "out of due time"),
+        (9, 1): ("Am I not I free?", "Am not I free?"),
+    },
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the 1 Corinthians section; Challoner notes are omitted and hyphenation is "
         "kept as printed. Verse numbers follow the Clementine Vulgate index in "
         "latin.md, which the Challoner Douay matches verse for verse."
     ),
@@ -811,7 +935,11 @@ def ingest_vulgate_douay(book: VulgateDouayBook) -> None:
                 f"{book.name} {cap}:{verse} no longer reads {wrong!r} as expected; "
                 "the source may have changed, so recheck the correction"
             )
-        english[cap][verse] = text.replace(wrong, right)
+        if (cap, verse) in book.douay_suffix_fixes:
+            # Cut the suffix itself: a repeat earlier in the verse is not ours.
+            english[cap][verse] = text[: -len(wrong)] + right
+        else:
+            english[cap][verse] = text.replace(wrong, right)
 
     print(f"{book.name} verse counts:")
     chapters = []
@@ -862,6 +990,14 @@ def ingest_vulgate_douay(book: VulgateDouayBook) -> None:
 
 def ingest_ephesians() -> None:
     ingest_vulgate_douay(EPHESIANS)
+
+
+def ingest_romans() -> None:
+    ingest_vulgate_douay(ROMANS)
+
+
+def ingest_corinthians1() -> None:
+    ingest_vulgate_douay(CORINTHIANS1)
 
 
 def ingest_peters1() -> None:
@@ -1169,6 +1305,10 @@ def main() -> None:
         ingest_proverbs()
     if which in {"all", "ephesians"}:
         ingest_ephesians()
+    if which in {"all", "romans"}:
+        ingest_romans()
+    if which in {"all", "corinthians1"}:
+        ingest_corinthians1()
     if which in {"all", "peters1"}:
         ingest_peters1()
     if which in {"all", "peters2"}:

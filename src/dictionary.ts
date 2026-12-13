@@ -1,6 +1,7 @@
 import canticaLexiconData from "./content/cantica/lexicon/lexicon.json";
 import canticumLexiconData from "./content/canticum/lexicon/lexicon.json";
 import confessionsLexiconData from "./content/confessions/lexicon/lexicon.json";
+import corinthians1LexiconData from "./content/corinthians1/lexicon/lexicon.json";
 import ecclesiastesLexiconData from "./content/ecclesiastes/lexicon/lexicon.json";
 import ephesiansLexiconData from "./content/ephesians/lexicon/lexicon.json";
 import peters1LexiconData from "./content/peters1/lexicon/lexicon.json";
@@ -8,6 +9,7 @@ import peters2LexiconData from "./content/peters2/lexicon/lexicon.json";
 import gradibusLexiconData from "./content/gradibus/lexicon/lexicon.json";
 import psalterLexiconData from "./content/psalter/lexicon/lexicon.json";
 import proverbsLexiconData from "./content/proverbs/lexicon/lexicon.json";
+import romansLexiconData from "./content/romans/lexicon/lexicon.json";
 import ruleLexiconData from "./content/rule/lexicon/lexicon.json";
 import type { WorkId } from "./types";
 
@@ -106,6 +108,8 @@ const lexiconData: Record<WorkId, unknown> = {
   gradibus: gradibusLexiconData,
   canticum: canticumLexiconData,
   ecclesiastes: ecclesiastesLexiconData,
+  romans: romansLexiconData,
+  corinthians1: corinthians1LexiconData,
   ephesians: ephesiansLexiconData,
   peters1: peters1LexiconData,
   peters2: peters2LexiconData,

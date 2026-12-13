@@ -7,6 +7,8 @@ import { canticum } from "../content/canticum";
 import { ecclesiastes } from "../content/ecclesiastes";
 import { proverbs } from "../content/proverbs";
 import { ephesians } from "../content/ephesians";
+import { corinthians1 } from "../content/corinthians1";
+import { romans } from "../content/romans";
 import { peters1 } from "../content/peters1";
 import { peters2 } from "../content/peters2";
 import { buildSlices, makeLectioCourse } from "./lectio";
@@ -21,6 +23,8 @@ const cases: Array<[string, SessionCourse, ReaderWork]> = [
   ["ecclesiastes", makeLectioCourse(ecclesiastes), ecclesiastes],
   ["proverbs", makeLectioCourse(proverbs), proverbs],
   ["ephesians", makeLectioCourse(ephesians), ephesians],
+  ["corinthians1", makeLectioCourse(corinthians1), corinthians1],
+  ["romans", makeLectioCourse(romans), romans],
   ["peters1", makeLectioCourse(peters1), peters1],
   ["peters2", makeLectioCourse(peters2), peters2],
 ];
@@ -124,6 +128,28 @@ describe("shared lectio course", () => {
     expect(proverbs.lectio.length).toBeGreaterThan(slices.length);
     expect(slices.map((slice) => slice.step)).toEqual(
       proverbs.chapters.map((chapter) => chapter.firstUnitId),
+    );
+  });
+
+  test("corinthians1 is one slice per chapter, opening on the first verse", () => {
+    const slices = buildSlices(corinthians1);
+    expect(slices).toHaveLength(16);
+    expect(slices[0].label).toBe("Caput 1");
+    expect(slices[15].label).toBe("Caput 16");
+    expect(corinthians1.lectio.length).toBeGreaterThan(slices.length);
+    expect(slices.map((slice) => slice.step)).toEqual(
+      corinthians1.chapters.map((chapter) => chapter.firstUnitId),
+    );
+  });
+
+  test("romans is one slice per chapter, opening on the first verse", () => {
+    const slices = buildSlices(romans);
+    expect(slices).toHaveLength(16);
+    expect(slices[0].label).toBe("Caput 1");
+    expect(slices[15].label).toBe("Caput 16");
+    expect(romans.lectio.length).toBeGreaterThan(slices.length);
+    expect(slices.map((slice) => slice.step)).toEqual(
+      romans.chapters.map((chapter) => chapter.firstUnitId),
     );
   });
 

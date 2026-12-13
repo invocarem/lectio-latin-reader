@@ -30,6 +30,8 @@ const OTHER: WorkId[] = [
   "psalter",
   "canticum",
   "ecclesiastes",
+  "romans",
+  "corinthians1",
   "ephesians",
   "peters1",
   "peters2",

@@ -6,6 +6,8 @@ export type WorkId =
   | "gradibus"
   | "canticum"
   | "ecclesiastes"
+  | "romans"
+  | "corinthians1"
   | "ephesians"
   | "peters1"
   | "peters2"

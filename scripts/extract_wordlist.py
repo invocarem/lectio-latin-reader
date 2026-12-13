@@ -29,6 +29,8 @@ WORKS = {
     "canticum": ("md", "src/content/canticum/latin.md", "src/content/canticum/lexicon"),
     "ecclesiastes": ("md", "src/content/ecclesiastes/latin.md", "src/content/ecclesiastes/lexicon"),
     "proverbs": ("md", "src/content/proverbs/latin.md", "src/content/proverbs/lexicon"),
+    "romans": ("md", "src/content/romans/latin.md", "src/content/romans/lexicon"),
+    "corinthians1": ("md", "src/content/corinthians1/latin.md", "src/content/corinthians1/lexicon"),
     "ephesians": ("md", "src/content/ephesians/latin.md", "src/content/ephesians/lexicon"),
     "peters1": ("md", "src/content/peters1/latin.md", "src/content/peters1/lexicon"),
     "peters2": ("md", "src/content/peters2/latin.md", "src/content/peters2/lexicon"),
