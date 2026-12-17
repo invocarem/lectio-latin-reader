@@ -1,12 +1,12 @@
 # Liber Proverbiorum (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Liber Proverbiorum (quem Hebræi Misle appellant), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Liber Proverbiorum (quem Hebræi Misle appellant), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
 ## Caput 1
 
-1. Parabolae Salomonis, filii David, regis Israël,
+1. Parabolae Salomonis, filii David, regis Israel,
 
 2. ad sciendam sapientiam et disciplinam;
 
@@ -412,7 +412,7 @@
 
 16. Intexui funibus lectulum meum; stravi tapetibus pictis ex Aegypto:
 
-17. aspersi cubile meum myrrha, et aloë, et cinnamomo.
+17. aspersi cubile meum myrrha, et aloe, et cinnamomo.
 
 18. Veni, inebriemur uberibus, et fruamur cupitis amplexibus donec illucescat dies.
 
@@ -1140,9 +1140,7 @@
 
 6. Multi colunt personam potentis, et amici sunt dona tribuentis.
 
-7. Fratres hominis pauperis oderunt eum; insuper et amici procul recesserunt ab eo.
-
-Qui tantum verba sectatur nihil habebit;
+7. Fratres hominis pauperis oderunt eum; insuper et amici procul recesserunt ab eo. Qui tantum verba sectatur nihil habebit;
 
 8. qui autem possessor est mentis diligit animam suam, et custos prudentiae inveniet bona.
 
@@ -1402,7 +1400,7 @@ Qui tantum verba sectatur nihil habebit;
 
 9. In auribus insipientium ne loquaris, qui despicient doctrinam eloquii tui.
 
-10. Ne attingas parvulorum terminos, et agrum pupillorum ne introëas:
+10. Ne attingas parvulorum terminos, et agrum pupillorum ne introeas:
 
 11. propinquus enim illorum fortis est, et ipse iudicabit contra te causam illorum.
 

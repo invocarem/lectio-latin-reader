@@ -93,14 +93,17 @@ describe("corinthians1 content", () => {
     expect(last?.english).toContain("My charity be with you all");
   });
 
-  test("the four ë verses keep their diaeresis", () => {
+  test("the four ë words are folded to plain e", () => {
     const verse = (chapterId: string, section: number) =>
       versesIn(chapterId).find((unit) => unit.section === section) ?? null;
 
-    expect(verse("corinthians1:1", 11)?.latin).toContain("Chloës");
-    expect(verse("corinthians1:9", 26)?.latin).toContain("aërem");
-    expect(verse("corinthians1:10", 18)?.latin).toContain("Israël");
-    expect(verse("corinthians1:14", 9)?.latin).toContain("aëra");
+    expect(verse("corinthians1:1", 11)?.latin).toContain("Chloes");
+    expect(verse("corinthians1:9", 26)?.latin).toContain("aerem");
+    expect(verse("corinthians1:10", 18)?.latin).toContain("Israel");
+    expect(verse("corinthians1:14", 9)?.latin).toContain("aera");
+    for (const unit of corinthians1.lectio) {
+      expect(unit.latin).not.toContain("ë");
+    }
   });
 
   // Gutenberg #8300 drops "the third day" from 15:4 and slips in 15:8 and 9:1;
@@ -133,11 +136,7 @@ describe("corinthians1 lexicon", () => {
     entries: Array<{ key: string; no_gloss?: boolean }>;
   };
 
-  // The reader keeps these whole, but the extractor splits them at the ë, so
-  // the word list has no key for any of the four spellings.
-  const UNREACHABLE = ["aëra", "aërem", "chloës", "israël"];
-
-  test("the four ë spellings are the only words the click path cannot resolve", () => {
+  test("every verse word resolves through the reader's lookup", () => {
     const lexicon = lexiconFor("corinthians1");
     const missing = new Set<string>();
     for (const unit of corinthians1.lectio) {
@@ -146,34 +145,22 @@ describe("corinthians1 lexicon", () => {
         if (!lexicon.lookup(raw)) missing.add(raw.toLowerCase());
       }
     }
-    expect([...missing].sort()).toEqual([...UNREACHABLE].sort());
+    expect([...missing]).toEqual([]);
   });
 
-  // A fifth diaeresis word would be a decision, not a silent pass: a trailing
-  // ë resolves to the wrong key rather than none, so pin the tokens too.
-  test("the only non-ascii words in the text are the four known spellings", () => {
-    const tokens = new Set<string>();
-    for (const unit of corinthians1.lectio) {
-      for (const raw of unit.latin.split(/[^A-Za-z\u00C0-\u024F]+/)) {
-        if (/[^\x00-\x7F]/.test(raw)) tokens.add(raw.toLowerCase());
-      }
-    }
-    expect([...tokens].sort()).toEqual([...UNREACHABLE].sort());
-  });
-
-  test("the split fragments carry curated cards in the word list", () => {
-    // The extractor tokenises [A-Za-z]+, so the spellings reach the list as
-    // chlo, isra, ra and rem. The cards repair that data; they are not a click
-    // path, which the test above pins down.
+  test("the folded Chloes and aera carry curated cards", () => {
+    // normalize_latin writes ë as plain e, so the four spellings reach the word
+    // list whole. Whitaker reads chloes as unknown and aera first as darnel;
+    // the cards cover those two, while aerem and Israel need no help.
     const lexicon = lexiconFor("corinthians1");
-    expect(lexicon.lookup("Chlo")?.edited?.lemma).toBe("Chloë");
-    expect(lexicon.lookup("Isra")?.edited?.lemma).toBe("Israël");
-    expect(lexicon.lookup("ra")?.edited?.lemma).toBe("aër");
-    expect(lexicon.lookup("rem")?.edited?.lemma).toBe("aër");
-    expect(lex.curated_count).toBe(4);
+    expect(lexicon.lookup("Chloes")?.edited?.lemma).toBe("Chloë");
+    expect(lexicon.lookup("aera")?.edited?.lemma).toBe("aër");
+    expect(lexicon.lookup("aerem")?.no_gloss).toBe(false);
+    expect(lexicon.lookup("Israel")?.no_gloss).toBe(false);
+    expect(lex.curated_count).toBe(2);
   });
 
-  test("the unglossed forms are exactly the 11 names plus the three curated fragments", () => {
+  test("the unglossed forms are exactly the proper names Whitaker does not know", () => {
     const unglossed = lex.entries
       .filter((entry) => entry.no_gloss)
       .map((entry) => entry.key)
@@ -183,20 +170,16 @@ describe("corinthians1 lexicon", () => {
       "achaici",
       "atha",
       "barnabas",
-      "chlo",
+      "chloes",
       "iacobo",
-      "isra",
       "maran",
       "priscilla",
-      "ra",
       "sosthenes",
       "stephanae",
       "timotheum",
       "timotheus",
     ]);
-    // rem does have Whitaker senses (of res); its card replaces a wrong gloss.
-    expect(unglossed).not.toContain("rem");
-    expect(lex.no_gloss_count).toBe(14);
+    expect(lex.no_gloss_count).toBe(12);
     expect(lex.form_count).toBe(1948);
     expect(lex.entries).toHaveLength(1948);
   });

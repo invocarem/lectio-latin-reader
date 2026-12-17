@@ -44,7 +44,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p10.1", ...tl("Obsecro autem vos fratres per nomen Domini nostri Iesu Christi: ut idipsum dicatis omnes, et non sint in vobis schismata: sitis autem perfecti in eodem sensu, et in eadem sententia.") },
       ]),
       paragraph("p11", "11", [
-        { id: "p11.1", ...tl("Significatum est enim mihi de vobis fratres mei ab iis, qui sunt Chloës, quia contentiones sunt inter vos.") },
+        { id: "p11.1", ...tl("Significatum est enim mihi de vobis fratres mei ab iis, qui sunt Chloes, quia contentiones sunt inter vos.") },
       ]),
       paragraph("p12", "12", [
         { id: "p12.1", ...tl("Hoc autem dico, quod unusquisque vestrum dicit: Ego quidem sum Pauli: ego autem Apollo: ego vero Cephae: ego autem Christi.") },
@@ -684,7 +684,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p25.1", ...tl("Omnis autem qui in agone contendit, ab omnibus se abstinet, et illi quidem ut corruptibilem coronam accipiant: nos autem incorruptam.") },
       ]),
       paragraph("p26", "26", [
-        { id: "p26.1", ...tl("Ego igitur sic curro, non quasi in incertum: sic pugno, non quasi aërem verberans:") },
+        { id: "p26.1", ...tl("Ego igitur sic curro, non quasi in incertum: sic pugno, non quasi aerem verberans:") },
       ]),
       paragraph("p27", "27", [
         { id: "p27.1", ...tl("sed castigo corpus meum, et in servitutem redigo: ne forte cum aliis praedicaverim, ipse reprobus efficiar.") },
@@ -749,7 +749,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p17.1", ...tl("Quoniam unus panis, unum corpus multi sumus, omnes qui de uno pane participamus.") },
       ]),
       paragraph("p18", "18", [
-        { id: "p18.1", ...tl("Videte Israël secundum carnem: nonne qui edunt hostias, participes sunt altaris?") },
+        { id: "p18.1", ...tl("Videte Israel secundum carnem: nonne qui edunt hostias, participes sunt altaris?") },
       ]),
       paragraph("p19", "19", [
         { id: "p19.1", ...tl("Quid ergo? dico quod idolis immolatum sit aliquid? aut quod idolum, sit aliquid?") },
@@ -1087,7 +1087,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p8.1", ...tl("Etenim si incertam vocem det tuba, quis parabit se ad bellum?") },
       ]),
       paragraph("p9", "9", [
-        { id: "p9.1", ...tl("Ita et vos per linguam nisi manifestum sermonem dederitis: quomodo scietur id quod dicitur? eritis enim in aëra loquentes.") },
+        { id: "p9.1", ...tl("Ita et vos per linguam nisi manifestum sermonem dederitis: quomodo scietur id quod dicitur? eritis enim in aera loquentes.") },
       ]),
       paragraph("p10", "10", [
         { id: "p10.1", ...tl("Tam multa, ut puta genera linguarum sunt in hoc mundo: et nihil sine voce est.") },

@@ -1,7 +1,7 @@
 {
   "source": "src/content/ephesians/latin.md",
   "form_count": 882,
-  "token_count": 2151,
+  "token_count": 2150,
   "forms": [
     {
       "form": "in",
@@ -186,16 +186,16 @@
       "first": "2"
     },
     {
-      "form": "a",
-      "key": "a",
-      "query": "a",
-      "count": 11,
-      "first": "1"
-    },
-    {
       "form": "omnibus",
       "key": "omnibus",
       "query": "omnibus",
+      "count": 10,
+      "first": "1"
+    },
+    {
+      "form": "a",
+      "key": "a",
+      "query": "a",
       "count": 10,
       "first": "1"
     },
@@ -2461,9 +2461,9 @@
       "first": "2"
     },
     {
-      "form": "ris",
-      "key": "ris",
-      "query": "ris",
+      "form": "aeris",
+      "key": "aeris",
+      "query": "aeris",
       "count": 1,
       "first": "2"
     },
@@ -2678,9 +2678,9 @@
       "first": "2"
     },
     {
-      "form": "Isra",
-      "key": "isra",
-      "query": "isra",
+      "form": "Israel",
+      "key": "israel",
+      "query": "israel",
       "count": 1,
       "first": "2"
     },

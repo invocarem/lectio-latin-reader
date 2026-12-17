@@ -1,6 +1,6 @@
 # Pauli Epistola ad Corinthios I (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Pauli Epistola ad Corinthios Prima, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Pauli Epistola ad Corinthios Prima, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -26,7 +26,7 @@
 
 10. Obsecro autem vos fratres per nomen Domini nostri Iesu Christi: ut idipsum dicatis omnes, et non sint in vobis schismata: sitis autem perfecti in eodem sensu, et in eadem sententia.
 
-11. Significatum est enim mihi de vobis fratres mei ab iis, qui sunt Chloës, quia contentiones sunt inter vos.
+11. Significatum est enim mihi de vobis fratres mei ab iis, qui sunt Chloes, quia contentiones sunt inter vos.
 
 12. Hoc autem dico, quod unusquisque vestrum dicit: Ego quidem sum Pauli: ego autem Apollo: ego vero Cephae: ego autem Christi.
 
@@ -442,7 +442,7 @@
 
 25. Omnis autem qui in agone contendit, ab omnibus se abstinet, et illi quidem ut corruptibilem coronam accipiant: nos autem incorruptam.
 
-26. Ego igitur sic curro, non quasi in incertum: sic pugno, non quasi aërem verberans:
+26. Ego igitur sic curro, non quasi in incertum: sic pugno, non quasi aerem verberans:
 
 27. sed castigo corpus meum, et in servitutem redigo: ne forte cum aliis praedicaverim, ipse reprobus efficiar.
 
@@ -484,7 +484,7 @@
 
 17. Quoniam unus panis, unum corpus multi sumus, omnes qui de uno pane participamus.
 
-18. Videte Israël secundum carnem: nonne qui edunt hostias, participes sunt altaris?
+18. Videte Israel secundum carnem: nonne qui edunt hostias, participes sunt altaris?
 
 19. Quid ergo? dico quod idolis immolatum sit aliquid? aut quod idolum, sit aliquid?
 
@@ -704,7 +704,7 @@
 
 8. Etenim si incertam vocem det tuba, quis parabit se ad bellum?
 
-9. Ita et vos per linguam nisi manifestum sermonem dederitis: quomodo scietur id quod dicitur? eritis enim in aëra loquentes.
+9. Ita et vos per linguam nisi manifestum sermonem dederitis: quomodo scietur id quod dicitur? eritis enim in aera loquentes.
 
 10. Tam multa, ut puta genera linguarum sunt in hoc mundo: et nihil sine voce est.
 

@@ -2,7 +2,7 @@
   "source": "canticum/lexicon/analyses.json",
   "engine": "whitakers-words",
   "form_count": 829,
-  "no_gloss_count": 9,
+  "no_gloss_count": 8,
   "entries": [
     {
       "key": "et",
@@ -1180,8 +1180,8 @@
       ],
       "senses": [
         {
-          "lemma": "mi  X",
-          "pos": null,
+          "lemma": "mi",
+          "pos": "ADJ",
           "gloss": "my, mine;"
         },
         {
@@ -7010,6 +7010,11 @@
           "lemma": "botrus, botrus",
           "pos": "N",
           "gloss": "cluster of grapes; (Vulgate 4 Ezra 9:21);"
+        },
+        {
+          "lemma": "botrys, botryos/i",
+          "pos": "N",
+          "gloss": "plant similar to wormwood/mugwort; (also called artemisia);"
         }
       ],
       "no_gloss": false
@@ -9114,21 +9119,22 @@
       "no_gloss": false
     },
     {
-      "key": "isra",
-      "form": "Isra",
-      "query": "isra",
+      "key": "israel",
+      "form": "Israel",
+      "query": "israel",
       "count": 1,
       "first": "3",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true,
-      "edited": {
-        "lemma": "Israël",
-        "pos": "N",
-        "gloss": "Israel — the covenant people of God.",
-        "note": "Form 'Isra' arises because the ligature/ë splits the token (Israël)"
-      },
-      "curated": true
+      "pos": [
+        "N"
+      ],
+      "senses": [
+        {
+          "lemma": "Israel, Israelis",
+          "pos": "N",
+          "gloss": "Israel/Jacob; Israelites, decedents of Israel; people of God;"
+        }
+      ],
+      "no_gloss": false
     },
     {
       "key": "tenentes",
@@ -9231,13 +9237,13 @@
       ],
       "senses": [
         {
-          "lemma": "uniuscuiusque  X",
-          "pos": null,
+          "lemma": "uniuscuiusque",
+          "pos": "PRON",
           "gloss": "each one; -que = and (enclitic, translated before attached word); completes plerus/uter;"
         },
         {
-          "lemma": "uniuscuiusque  X",
-          "pos": null,
+          "lemma": "uniuscuiusque",
+          "pos": "PRON",
           "gloss": "each one;"
         }
       ],
@@ -10809,25 +10815,19 @@
       "no_gloss": false
     },
     {
-      "key": "alo",
-      "form": "alo",
-      "query": "alo",
+      "key": "aloe",
+      "form": "aloe",
+      "query": "aloe",
       "count": 1,
       "first": "4",
       "pos": [
-        "N",
-        "V"
+        "N"
       ],
       "senses": [
         {
-          "lemma": "alum, ali",
+          "lemma": "aloe, aloes",
           "pos": "N",
-          "gloss": "species of comfrey plant; garlic;"
-        },
-        {
-          "lemma": "alo, alere, alui, altus",
-          "pos": "V",
-          "gloss": "feed, nourish, rear, nurse, suckle; cherish; support, maintain, develop;"
+          "gloss": "aloe plant (Aloe vera); thickened aloe juice (as purgative); bitterness;"
         }
       ],
       "no_gloss": false
@@ -14786,6 +14786,16 @@
           "lemma": "botrus, botri",
           "pos": "N",
           "gloss": "grape;"
+        },
+        {
+          "lemma": "botryson, botri",
+          "pos": "N",
+          "gloss": "kind of medicine; (prepared from excrements L+S);"
+        },
+        {
+          "lemma": "botrys, botryos/i",
+          "pos": "N",
+          "gloss": "plant similar to wormwood/mugwort; (also called artemisia);"
         }
       ],
       "no_gloss": false
@@ -14876,6 +14886,16 @@
           "lemma": "botrus, botri",
           "pos": "N",
           "gloss": "grape;"
+        },
+        {
+          "lemma": "botryson, botri",
+          "pos": "N",
+          "gloss": "kind of medicine; (prepared from excrements L+S);"
+        },
+        {
+          "lemma": "botrys, botryos/i",
+          "pos": "N",
+          "gloss": "plant similar to wormwood/mugwort; (also called artemisia);"
         }
       ],
       "no_gloss": false
@@ -17124,5 +17144,5 @@
       "no_gloss": false
     }
   ],
-  "curated_count": 9
+  "curated_count": 8
 }

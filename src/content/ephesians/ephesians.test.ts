@@ -1,6 +1,7 @@
 import { ephesians as source } from "./work";
 import { ephesians } from "./index";
 import { works, workById } from "../works";
+import { lexiconFor } from "../../dictionary";
 import lexiconData from "./lexicon/lexicon.json";
 
 /**
@@ -127,31 +128,26 @@ describe("ephesians lexicon", () => {
     entries: Array<{ key: string; curated?: boolean; edited?: Card }>;
   };
 
-  test("the two split diaeresis forms carry curated cards", () => {
-    // extract_wordlist.py tokenises [A-Za-z]+, so latin.md's aëris and Israël
-    // arrive as ris and Isra; the cards gloss those fragments, as Ecclesiastes
-    // does for its own Israël.
-    const byKey = new Map(lex.entries.map((entry) => [entry.key, entry]));
-    expect(byKey.get("ris")?.curated).toBe(true);
-    expect(byKey.get("ris")?.edited?.lemma).toBe("aër");
-    expect(byKey.get("isra")?.curated).toBe(true);
-    expect(byKey.get("isra")?.edited?.lemma).toBe("Israël");
-    expect(lex.curated_count).toBe(2);
-  });
-
-  test("every verse word is in the closed list", () => {
-    const keys = new Set(lex.entries.map((entry) => entry.key));
+  test("every verse word resolves through the reader's lookup", () => {
+    const lexicon = lexiconFor("ephesians");
     const missing = new Set<string>();
     for (const unit of ephesians.lectio) {
       for (const raw of unit.latin.split(/[^A-Za-z\u00C0-\u024F]+/)) {
         if (!raw) continue;
-        const key = raw.toLowerCase();
-        // aëris / Israël split in the word list, so the tail is not a key.
-        if (key === "aëris" || key === "israël") continue;
-        if (!keys.has(key)) missing.add(key);
+        if (!lexicon.lookup(raw)) missing.add(raw.toLowerCase());
       }
     }
     expect([...missing]).toEqual([]);
+  });
+
+  test("the folded aeris carries a curated card", () => {
+    // normalize_latin writes ë as plain e, so aëris reaches the word list as
+    // aeris, which Whitaker reads first as darnel; the card puts the air sense
+    // first. Israël is a word Whitaker knows, so it needs no card.
+    const entry = lexiconFor("ephesians").lookup("aeris");
+    expect(entry?.curated).toBe(true);
+    expect(entry?.edited?.lemma).toBe("aër");
+    expect(lex.curated_count).toBe(1);
   });
 });
 

@@ -1,0 +1,13 @@
+{
+  "parser": {
+    "chapter_match": "^Caput\\s+(\\d+)\\s*$",
+    "numeral": "decimal",
+    "id_prefix": "mark",
+    "id_sep": ":"
+  },
+  "verify": {
+    "chapter": "mark:\\d+",
+    "paragraph": "p\\d+"
+  },
+  "note": "latin.md marks each chapter `## Caput N` (decimal, Clementine/Vulgate numbering). Chapter ids follow the namespacing rule for new works: mark:1..mark:16. Verses become p1..pN within each chapter. Source: la.wikisource.org Vulgata Clementina/Evangelium Secundum Marcum; the Douay-Rheims Challoner column is in renderings/douay.json. Gutenberg drops 'with' in 1:6 and 'be' in 16:16, and misreads two letters (8:39, 14:71); ingest_mark() repairs all four and fails loudly if the printed text changes."
+}

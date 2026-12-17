@@ -7,6 +7,10 @@ import { canticum } from "../content/canticum";
 import { ecclesiastes } from "../content/ecclesiastes";
 import { proverbs } from "../content/proverbs";
 import { ephesians } from "../content/ephesians";
+import { matthew } from "../content/matthew";
+import { mark } from "../content/mark";
+import { luke } from "../content/luke";
+import { john } from "../content/john";
 import { corinthians1 } from "../content/corinthians1";
 import { romans } from "../content/romans";
 import { peters1 } from "../content/peters1";
@@ -23,6 +27,10 @@ const cases: Array<[string, SessionCourse, ReaderWork]> = [
   ["ecclesiastes", makeLectioCourse(ecclesiastes), ecclesiastes],
   ["proverbs", makeLectioCourse(proverbs), proverbs],
   ["ephesians", makeLectioCourse(ephesians), ephesians],
+  ["matthew", makeLectioCourse(matthew), matthew],
+  ["mark", makeLectioCourse(mark), mark],
+  ["luke", makeLectioCourse(luke), luke],
+  ["john", makeLectioCourse(john), john],
   ["corinthians1", makeLectioCourse(corinthians1), corinthians1],
   ["romans", makeLectioCourse(romans), romans],
   ["peters1", makeLectioCourse(peters1), peters1],
@@ -130,6 +138,24 @@ describe("shared lectio course", () => {
       proverbs.chapters.map((chapter) => chapter.firstUnitId),
     );
   });
+
+  for (const [work, chapters] of [
+    [matthew, 28],
+    [mark, 16],
+    [luke, 24],
+    [john, 21],
+  ] as const) {
+    test(`${work.id} is one slice per chapter, opening on the first verse`, () => {
+      const slices = buildSlices(work);
+      expect(slices).toHaveLength(chapters);
+      expect(slices[0].label).toBe("Caput 1");
+      expect(slices[chapters - 1].label).toBe(`Caput ${chapters}`);
+      expect(work.lectio.length).toBeGreaterThan(slices.length);
+      expect(slices.map((slice) => slice.step)).toEqual(
+        work.chapters.map((chapter) => chapter.firstUnitId),
+      );
+    });
+  }
 
   test("corinthians1 is one slice per chapter, opening on the first verse", () => {
     const slices = buildSlices(corinthians1);

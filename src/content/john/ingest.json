@@ -1,0 +1,13 @@
+{
+  "parser": {
+    "chapter_match": "^Caput\\s+(\\d+)\\s*$",
+    "numeral": "decimal",
+    "id_prefix": "john",
+    "id_sep": ":"
+  },
+  "verify": {
+    "chapter": "john:\\d+",
+    "paragraph": "p\\d+"
+  },
+  "note": "latin.md marks each chapter `## Caput N` (decimal, Clementine/Vulgate numbering). Chapter ids follow the namespacing rule for new works: john:1..john:21. Verses become p1..pN within each chapter. Source: la.wikisource.org Vulgata Clementina/Evangelium Secundum Joannem; the Douay-Rheims Challoner column is in renderings/douay.json. Gutenberg drops 'in' in 10:42, and the Challoner note it prints inside 12:8 carries no ellipsis; ingest_john() repairs both and fails loudly if the printed text changes."
+}

@@ -1,6 +1,6 @@
 # Petri Epistola II (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Secunda, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Secunda, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -60,7 +60,7 @@
 
 4. Si enim Deus angelis peccantibus non pepercit, sed rudentibus inferni detractos in tartarum tradidit cruciandos, in iudicium reservari.
 
-5. Et originali mundo non pepercit, sed octavum Noë iustitiae praeconem custodivit, diluvium mundo impiorum inducens.
+5. Et originali mundo non pepercit, sed octavum Noe iustitiae praeconem custodivit, diluvium mundo impiorum inducens.
 
 6. Et civitates Sodomorum et Gomorrhaeorum in cinerem redigens, eversione damnavit: exemplum eorum, qui impie acturi sunt, ponens:
 

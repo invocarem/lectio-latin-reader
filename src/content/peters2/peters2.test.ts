@@ -126,12 +126,11 @@ describe("peters2 lexicon", () => {
     expect([...missing]).toEqual([]);
   });
 
-  test("the split Noë resolves to the curated card", () => {
-    // extract_wordlist.py tokenises [A-Za-z]+, so latin.md's Noë arrives as No
-    // and Whitaker reads it as the verb "swim". The card corrects that, and
-    // normalise() strips the trailing ë, so the click lands on the card.
-    const entry = lexiconFor("peters2").lookup("Noë");
-    expect(entry?.key).toBe("no");
+  test("the folded Noe resolves to the curated card", () => {
+    // normalize_latin writes ë as plain e, so Noë reaches the list as noe,
+    // which Whitaker reads as a form of nere, "to spin"; the card gives the name.
+    const entry = lexiconFor("peters2").lookup("Noe");
+    expect(entry?.key).toBe("noe");
     expect(entry?.curated).toBe(true);
     expect(entry?.edited?.lemma).toBe("Noë");
     expect(lex.curated_count).toBe(1);

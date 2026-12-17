@@ -1,8 +1,8 @@
 {
   "source": "peters1/lexicon/analyses.json",
   "engine": "whitakers-words",
-  "form_count": 840,
-  "no_gloss_count": 6,
+  "form_count": 839,
+  "no_gloss_count": 4,
   "entries": [
     {
       "key": "in",
@@ -3529,16 +3529,6 @@
         }
       ],
       "no_gloss": false
-    },
-    {
-      "key": "co",
-      "form": "co",
-      "query": "co",
-      "count": 2,
-      "first": "3",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true
     },
     {
       "key": "ne",
@@ -11800,14 +11790,22 @@
       "no_gloss": false
     },
     {
-      "key": "rceat",
-      "form": "rceat",
-      "query": "rceat",
+      "key": "coerceat",
+      "form": "coerceat",
+      "query": "coerceat",
       "count": 1,
       "first": "3",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true
+      "pos": [
+        "V"
+      ],
+      "senses": [
+        {
+          "lemma": "coerceo, coercere, coercui, coercitus",
+          "pos": "V",
+          "gloss": "enclose, confine; restrain, check, curb, repress; limit; preserve; punish;"
+        }
+      ],
+      "no_gloss": false
     },
     {
       "key": "linguam",
@@ -12945,27 +12943,39 @@
       "no_gloss": false
     },
     {
-      "key": "no",
-      "form": "No",
-      "query": "no",
+      "key": "noe",
+      "form": "Noe",
+      "query": "noe",
       "count": 1,
       "first": "3",
       "pos": [
-        "V"
+        "V",
+        "ADV",
+        "CONJ"
       ],
       "senses": [
         {
-          "lemma": "no, nare, navi, -",
+          "lemma": "neo, nere, nevi, netus",
           "pos": "V",
-          "gloss": "swim, float;"
+          "gloss": "spin; weave; produce by spinning;"
+        },
+        {
+          "lemma": "ne",
+          "pos": "ADV",
+          "gloss": "not; (intro clause of purpose with subj verb); [ne....quidem => not even]; truly, indeed, verily, assuredly; (particle of assurance); (w/personal PRON);"
+        },
+        {
+          "lemma": "ne",
+          "pos": "CONJ",
+          "gloss": "that not, lest; (for negative of IMP);"
         }
       ],
       "no_gloss": false,
       "edited": {
         "lemma": "Noë",
         "pos": "N",
-        "gloss": "Noah — 'in diebus Noë, cum fabricaretur arca' (1 Pet 3:20), in the days of Noah, when the ark was a building.",
-        "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'No' and the ë falls out as a separator; this card glosses that fragment."
+        "gloss": "Noah — 'in diebus Noe, cum fabricaretur arca' (1 Pet 3:20), in the days of Noah, when the ark was a building.",
+        "note": "Whitaker reads noe as a form of nere, 'to spin'; this card gives the name."
       },
       "curated": true
     },
@@ -17543,25 +17553,19 @@
       "no_gloss": false
     },
     {
-      "key": "lecta",
-      "form": "lecta",
-      "query": "lecta",
+      "key": "coelecta",
+      "form": "coelecta",
+      "query": "coelecta",
       "count": 1,
       "first": "5",
       "pos": [
-        "ADJ",
-        "VPAR"
+        "ADJ"
       ],
       "senses": [
         {
-          "lemma": "lectus, lecta -um, lectior -or -us, lectissimus -a -um",
+          "lemma": "coelectus, coelecta, coelectum",
           "pos": "ADJ",
-          "gloss": "chosen, picked, selected; choice, excellent; (pl. as subst = picked men);"
-        },
-        {
-          "lemma": "lego, legere, legi, lectus",
-          "pos": "V",
-          "gloss": "read; gather, collect (cremated bones); furl (sail), weigh (anchor); pick out;"
+          "gloss": "elected together;"
         }
       ],
       "no_gloss": false

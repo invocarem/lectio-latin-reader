@@ -8,6 +8,10 @@ import { ephesians } from "./ephesians";
 import { peters1 } from "./peters1";
 import { peters2 } from "./peters2";
 import { gradibus } from "./gradibus";
+import { john } from "./john";
+import { luke } from "./luke";
+import { mark } from "./mark";
+import { matthew } from "./matthew";
 import { psalter } from "./psalter";
 import { proverbs } from "./proverbs";
 import { romans } from "./romans";
@@ -18,6 +22,10 @@ export const works: ReaderWork[] = [
   gradibus,
   canticum,
   ecclesiastes,
+  matthew,
+  mark,
+  luke,
+  john,
   romans,
   corinthians1,
   ephesians,

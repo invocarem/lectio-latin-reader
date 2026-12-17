@@ -1,6 +1,6 @@
 # Pauli Epistola ad Romanos (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Pauli Epistola ad Romanos, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Pauli Epistola ad Romanos, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -494,11 +494,11 @@
 
 3. Optabam enim ego ipse anathema esse a Christo pro fratribus meis, qui sunt cognati mei secundum carnem,
 
-4. qui sunt Israëlitae, quorum adoptio est filiorum, et gloria, et testamentum, et legislatio, et obsequium, et promissa:
+4. qui sunt Israelitae, quorum adoptio est filiorum, et gloria, et testamentum, et legislatio, et obsequium, et promissa:
 
 5. quorum patres, et ex quibus est Christus secundum carnem, qui est super omnia Deus benedictus in saecula. Amen.
 
-6. Non autem quod exciderit verbum Dei. Non enim omnes qui ex Israël sunt, ii sunt Israëlitae:
+6. Non autem quod exciderit verbum Dei. Non enim omnes qui ex Israel sunt, ii sunt Israelitae:
 
 7. neque qui semen sunt Abrahae, omnes filii: sed in Isaac vocabitur tibi semen:
 
@@ -540,7 +540,7 @@
 
 26. Et erit: in loco, ubi dictum est eis: Non plebs mea vos: ibi vocabuntur filii Dei vivi.
 
-27. Isaias autem clamat pro Israël: Si fuerit numerus filiorum Israël tamquam arena maris, reliquiae salvae fient.
+27. Isaias autem clamat pro Israel: Si fuerit numerus filiorum Israel tamquam arena maris, reliquiae salvae fient.
 
 28. Verbum enim consummans, et abbrevians in aequitate: quia verbum breviatum faciet Dominus super terram:
 
@@ -548,7 +548,7 @@
 
 30. Quid ergo dicemus? Quod gentes, quae non sectabantur iustitiam, apprehenderunt iustitiam: iustitiam autem, quae ex fide est.
 
-31. Israël vero sectando legem iustitiae, in legem iustitiae non pervenit.
+31. Israel vero sectando legem iustitiae, in legem iustitiae non pervenit.
 
 32. Quare? Quia non ex fide, sed quasi ex operibus: offenderunt enim in lapidem offensionis,
 
@@ -594,19 +594,19 @@
 
 18. Sed dico: Numquid non audierunt? Et quidem in omnem terram exivit sonus eorum, et in fines orbis terrae verba eorum.
 
-19. Sed dico: Numquid Israël non cognovit? Primus Moyses dicit: Ego ad aemulationem vos adducam in non gentem: in gentem insipientem, in iram vos mittam.
+19. Sed dico: Numquid Israel non cognovit? Primus Moyses dicit: Ego ad aemulationem vos adducam in non gentem: in gentem insipientem, in iram vos mittam.
 
 20. Isaias autem audet, et dicit: Inventus sum a non quaerentibus me: palam apparui iis qui me non interrogabant.
 
-21. Ad Israël autem dicit: Tota die expandi manus meas ad populum non credentem, et contradicentem.
+21. Ad Israel autem dicit: Tota die expandi manus meas ad populum non credentem, et contradicentem.
 
 ---
 
 ## Caput 11
 
-1. Dico ergo: Numquid Deus repulit populum suum? Absit. Nam et ego Israëlita sum ex semine Abraham, de tribu Beniamin:
+1. Dico ergo: Numquid Deus repulit populum suum? Absit. Nam et ego Israelita sum ex semine Abraham, de tribu Beniamin:
 
-2. non repulit Deus plebem suam, quam praescivit. An nescitis in Elia quid dicit Scriptura? quemadmodum interpellat Deum adversum Israël:
+2. non repulit Deus plebem suam, quam praescivit. An nescitis in Elia quid dicit Scriptura? quemadmodum interpellat Deum adversum Israel:
 
 3. Domine, prophetas tuos occiderunt, altaria tua suffoderunt: et ego relictus sum solus, et quaerunt animam meam.
 
@@ -616,7 +616,7 @@
 
 6. Si autem gratia, iam non ex operibus: alioquin gratia iam non est gratia.
 
-7. Quid ergo? Quod quaerebat Israël, hoc non est consecutus: electio autem consecuta est: ceteri vero excaecati sunt:
+7. Quid ergo? Quod quaerebat Israel, hoc non est consecutus: electio autem consecuta est: ceteri vero excaecati sunt:
 
 8. sicut scriptum est: Dedit illis Deus spiritum compunctionis: oculos ut non videant, et aures ut non audiant, usque in hodiernum diem.
 
@@ -652,9 +652,9 @@
 
 24. Nam si tu ex naturali excisus es oleastro, et contra naturam insertus es in bonam olivam: quanto magis ii qui secundum naturam inserentur suae olivae?
 
-25. Nolo enim vos ignorare, fratres, mysterium hoc (ut non sitis vobis ipsis sapientes), quia caecitas ex parte contigit in Israël, donec plenitudo gentium intraret,
+25. Nolo enim vos ignorare, fratres, mysterium hoc (ut non sitis vobis ipsis sapientes), quia caecitas ex parte contigit in Israel, donec plenitudo gentium intraret,
 
-26. et sic omnis Israël salvus fieret, sicut scriptum est: Veniet ex Sion, qui eripiat, et avertat impietatem a Iacob.
+26. et sic omnis Israel salvus fieret, sicut scriptum est: Veniet ex Sion, qui eripiat, et avertat impietatem a Iacob.
 
 27. Et hoc illis a me testamentum: cum abstulero peccata eorum.
 

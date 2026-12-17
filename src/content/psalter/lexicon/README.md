@@ -90,3 +90,4 @@ python tools/apply_overrides.py --work psalter
 | `tools/analyze-in-docker.sh --work psalter` | Host; mounts the repo at `/work` |
 | `tools/parse_analyses.py --work psalter` | Host; `analyses.json` → `lexicon.json` |
 | `tools/apply_overrides.py --work psalter` | Host; merges `overrides.json` into `lexicon.json` |
+- **The diaeresis is not folded here.** Unlike the Vulgate–Douay works, the Psalter's `latin.md` keeps the source ë (`Doëg`, `Introëat`, `Maëleth`, `aëris`), the display folds it through `normLatin`, and the word list holds the split forms (`isra`, `silo`). Clicking a displayed `Israel` or `Siloe` therefore still finds no entry; folding this work's text and rebuilding its lexicon is a separate job.

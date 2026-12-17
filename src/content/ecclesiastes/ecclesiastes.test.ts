@@ -1,5 +1,7 @@
 import { ecclesiastes as source } from "./work";
 import { ecclesiastes } from "./index";
+import { lexiconFor } from "../../dictionary";
+import lexiconData from "./lexicon/lexicon.json";
 
 /**
  * The Clementine Vulgate index for Ecclesiastes. The Challoner Douay column is
@@ -131,5 +133,38 @@ describe("ecclesiastes study", () => {
 
   test("no verse claims a plate", () => {
     expect(units.every((unit) => unit.facsimile === null)).toBe(true);
+  });
+});
+
+describe("ecclesiastes fold and lexicon", () => {
+  const lex = lexiconData as {
+    curated_count?: number;
+    entries: Array<{ key: string; no_gloss?: boolean }>;
+  };
+
+  test("no verse keeps the diaeresis", () => {
+    for (const unit of ecclesiastes.lectio) {
+      expect(unit.latin).not.toContain("ë");
+    }
+  });
+
+  test("every verse word resolves through the reader's lookup", () => {
+    const lexicon = lexiconFor("ecclesiastes");
+    const missing = new Set<string>();
+    for (const unit of ecclesiastes.lectio) {
+      for (const raw of unit.latin.split(/[^A-Za-z\u00C0-\u024F]+/)) {
+        if (!raw) continue;
+        if (!lexicon.lookup(raw)) missing.add(raw.toLowerCase());
+      }
+    }
+    expect([...missing]).toEqual([]);
+  });
+
+  test("the folded Israel is a Whitaker word, not a split fragment", () => {
+    const lexicon = lexiconFor("ecclesiastes");
+    expect(lexicon.lookup("Israël")).toBeUndefined();
+    expect(lexicon.lookup("Israel")?.no_gloss).toBe(false);
+    expect(lexicon.lookup("Isra")).toBeUndefined();
+    expect(lex.curated_count).toBe(0);
   });
 });

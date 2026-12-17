@@ -47,7 +47,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p11.1", ...tl("Non est priorum memoria; sed nec eorum quidem quae postea futura sunt erit recordatio apud eos qui futuri sunt in novissimo.") },
       ]),
       paragraph("p12", "12", [
-        { id: "p12.1", ...tl("Ego Ecclesiastes fui rex Israël in Ierusalem;") },
+        { id: "p12.1", ...tl("Ego Ecclesiastes fui rex Israel in Ierusalem;") },
       ]),
       paragraph("p13", "13", [
         { id: "p13.1", ...tl("et proposui in animo meo quaerere et investigare sapienter de omnibus quae fiunt sub sole. Hanc occupationem pessimam dedit Deus filiis hominum, ut occuparentur in ea.") },

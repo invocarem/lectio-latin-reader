@@ -2,7 +2,7 @@
   "source": "ecclesiastes/lexicon/analyses.json",
   "engine": "whitakers-words",
   "form_count": 1498,
-  "no_gloss_count": 1,
+  "no_gloss_count": 0,
   "entries": [
     {
       "key": "et",
@@ -10787,21 +10787,22 @@
       "no_gloss": false
     },
     {
-      "key": "isra",
-      "form": "Isra",
-      "query": "isra",
+      "key": "israel",
+      "form": "Israel",
+      "query": "israel",
       "count": 1,
       "first": "1",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true,
-      "edited": {
-        "lemma": "Israël",
-        "pos": "N",
-        "gloss": "Israel — the kingdom the Preacher reigned over (Eccl 1:12, 'rex Israël in Ierusalem').",
-        "note": "latin.md keeps the diaeresis, so the word list splits Israël at ë into 'Isra' + 'l'; this card glosses the head of the word."
-      },
-      "curated": true
+      "pos": [
+        "N"
+      ],
+      "senses": [
+        {
+          "lemma": "Israel, Israelis",
+          "pos": "N",
+          "gloss": "Israel/Jacob; Israelites, decedents of Israel; people of God;"
+        }
+      ],
+      "no_gloss": false
     },
     {
       "key": "proposui",
@@ -31373,5 +31374,5 @@
       "no_gloss": false
     }
   ],
-  "curated_count": 1
+  "curated_count": 0
 }

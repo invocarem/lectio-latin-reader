@@ -207,7 +207,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p9.1", ...tl("non reddentes malum pro malo, nec maledictum pro maledicto, sed e contrario benedicentes: quia in hoc vocati estis, ut benedictionem haereditate possideatis.") },
       ]),
       paragraph("p10", "10", [
-        { id: "p10.1", ...tl("Qui enim vult vitam diligere, et dies videre bonos, coërceat linguam suam a malo, et labia eius ne loquantur dolum.") },
+        { id: "p10.1", ...tl("Qui enim vult vitam diligere, et dies videre bonos, coerceat linguam suam a malo, et labia eius ne loquantur dolum.") },
       ]),
       paragraph("p11", "11", [
         { id: "p11.1", ...tl("Declinet a malo, et faciat bonum: inquirat pacem, et sequatur eam:") },
@@ -237,7 +237,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p19.1", ...tl("In quo et his, qui in carcere erant, spiritibus veniens praedicavit:") },
       ]),
       paragraph("p20", "20", [
-        { id: "p20.1", ...tl("qui increduli fuerant aliquando, quando exspectabant Dei patientiam in diebus Noë, cum fabricaretur arca: in qua pauci, id est octo animae, salvae factae sunt per aquam.") },
+        { id: "p20.1", ...tl("qui increduli fuerant aliquando, quando exspectabant Dei patientiam in diebus Noe, cum fabricaretur arca: in qua pauci, id est octo animae, salvae factae sunt per aquam.") },
       ]),
       paragraph("p21", "21", [
         { id: "p21.1", ...tl("Quod et vos nunc similis formae salvos fecit baptisma: non carnis depositio sordium, sed conscientiae bonae interrogatio in Deum per resurrectionem Iesu Christi.") },
@@ -355,7 +355,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p12.1", ...tl("Per Silvanum fidelem fratrem vobis, ut arbitror, breviter scripsi: obsecrans et contestans, hanc esse veram gratiam Dei, in qua statis.") },
       ]),
       paragraph("p13", "13", [
-        { id: "p13.1", ...tl("Salutat vos ecclesia quae est in Babylone coëlecta, et Marcus filius meus.") },
+        { id: "p13.1", ...tl("Salutat vos ecclesia quae est in Babylone coelecta, et Marcus filius meus.") },
       ]),
       paragraph("p14", "14", [
         { id: "p14.1", ...tl("Salutate invicem in osculo sancto. Gratia vobis omnibus qui estis in Christo Iesu. Amen.") },

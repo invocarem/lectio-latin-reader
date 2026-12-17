@@ -1,6 +1,6 @@
 # Pauli Epistola ad Ephesios (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -58,7 +58,7 @@
 
 1. Et vos, cum essetis mortui delictis et peccatis vestris,
 
-2. in quibus aliquando ambulastis secundum saeculum mundi huius, secundum principem potestatis aëris huius, spiritus, qui nunc operatur in filios diffidentiae,
+2. in quibus aliquando ambulastis secundum saeculum mundi huius, secundum principem potestatis aeris huius, spiritus, qui nunc operatur in filios diffidentiae,
 
 3. in quibus et nos omnes aliquando conversati sumus in desideriis carnis nostrae, facientes voluntatem carnis et cogitationum, et eramus natura filii irae, sicut et ceteri:
 
@@ -78,7 +78,7 @@
 
 11. Propter quod memores estote quod aliquando vos gentes in carne, qui dicimini praeputium ab ea quae dicitur circumcisio in carne, manu facta:
 
-12. quia eratis illo in tempore sine Christo, alienati a conversatione Israël, et hospites testamentorum, promissionis spem non habentes, et sine Deo in hoc mundo.
+12. quia eratis illo in tempore sine Christo, alienati a conversatione Israel, et hospites testamentorum, promissionis spem non habentes, et sine Deo in hoc mundo.
 
 13. Nunc autem in Christo Iesu, vos, qui aliquando eratis longe, facti estis prope in sanguine Christi.
 

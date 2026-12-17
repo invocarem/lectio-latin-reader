@@ -2,7 +2,7 @@
   "source": "corinthians1/lexicon/analyses.json",
   "engine": "whitakers-words",
   "form_count": 1948,
-  "no_gloss_count": 14,
+  "no_gloss_count": 12,
   "entries": [
     {
       "key": "et",
@@ -925,46 +925,6 @@
       "no_gloss": false
     },
     {
-      "key": "a",
-      "form": "a",
-      "query": "a",
-      "count": 18,
-      "first": "1",
-      "pos": [
-        "N",
-        "PREP",
-        "INTERJ"
-      ],
-      "senses": [
-        {
-          "lemma": "A., abb.",
-          "pos": "N",
-          "gloss": "Aulus (Roman praenomen); (abb. A./Au.); [Absolvo, Antiquo => free, reject];"
-        },
-        {
-          "lemma": "a., abb.",
-          "pos": "N",
-          "gloss": "year; abb. ann./a.; [regnavit a(nnis). XLIIII => he reigned for 44 years];"
-        },
-        {
-          "lemma": "a",
-          "pos": "PREP",
-          "gloss": "by (agent), from (departure, cause, remote origin/time); after (reference);"
-        },
-        {
-          "lemma": "a",
-          "pos": "PREP",
-          "gloss": "ante, abb. a.; [in calendar expression a. d. = ante diem => before the day];"
-        },
-        {
-          "lemma": "a",
-          "pos": "INTERJ",
-          "gloss": "Ah!; (distress/regret/pity, appeal/entreaty, surprise/joy, objection/contempt);"
-        }
-      ],
-      "no_gloss": false
-    },
-    {
       "key": "sine",
       "form": "sine",
       "query": "sine",
@@ -1127,6 +1087,46 @@
           "lemma": "vir, viri",
           "pos": "N",
           "gloss": "man; husband; hero; person of courage, honor, and nobility;"
+        }
+      ],
+      "no_gloss": false
+    },
+    {
+      "key": "a",
+      "form": "a",
+      "query": "a",
+      "count": 16,
+      "first": "1",
+      "pos": [
+        "N",
+        "PREP",
+        "INTERJ"
+      ],
+      "senses": [
+        {
+          "lemma": "A., abb.",
+          "pos": "N",
+          "gloss": "Aulus (Roman praenomen); (abb. A./Au.); [Absolvo, Antiquo => free, reject];"
+        },
+        {
+          "lemma": "a., abb.",
+          "pos": "N",
+          "gloss": "year; abb. ann./a.; [regnavit a(nnis). XLIIII => he reigned for 44 years];"
+        },
+        {
+          "lemma": "a",
+          "pos": "PREP",
+          "gloss": "by (agent), from (departure, cause, remote origin/time); after (reference);"
+        },
+        {
+          "lemma": "a",
+          "pos": "PREP",
+          "gloss": "ante, abb. a.; [in calendar expression a. d. = ante diem => before the day];"
+        },
+        {
+          "lemma": "a",
+          "pos": "INTERJ",
+          "gloss": "Ah!; (distress/regret/pity, appeal/entreaty, surprise/joy, objection/contempt);"
         }
       ],
       "no_gloss": false
@@ -15440,9 +15440,9 @@
       "no_gloss": false
     },
     {
-      "key": "chlo",
-      "form": "Chlo",
-      "query": "chlo",
+      "key": "chloes",
+      "form": "Chloes",
+      "query": "chloes",
       "count": 1,
       "first": "1",
       "pos": [],
@@ -15451,8 +15451,8 @@
       "edited": {
         "lemma": "Chloë",
         "pos": "N",
-        "gloss": "Chloe — 'ab iis, qui sunt Chloës' (1 Cor 1:11), by them that are of the house of Chloe.",
-        "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'Chlo' and the ë falls out as a separator; this card glosses that head."
+        "gloss": "Chloe — 'ab iis, qui sunt Chloes' (1 Cor 1:11), by them that are of the house of Chloe.",
+        "note": "Whitaker has no entry for the name."
       },
       "curated": true
     },
@@ -27047,9 +27047,9 @@
       "no_gloss": false
     },
     {
-      "key": "rem",
-      "form": "rem",
-      "query": "rem",
+      "key": "aerem",
+      "form": "aerem",
+      "query": "aerem",
       "count": 1,
       "first": "9",
       "pos": [
@@ -27057,19 +27057,12 @@
       ],
       "senses": [
         {
-          "lemma": "res, rei",
+          "lemma": "aer, aeris",
           "pos": "N",
-          "gloss": "thing; event/affair/business; fact; cause; property; [~ familiaris => property]"
+          "gloss": "air (one of 4 elements); atmosphere, sky; cloud, mist, weather; breeze; odor;"
         }
       ],
-      "no_gloss": false,
-      "edited": {
-        "lemma": "aër",
-        "pos": "N",
-        "gloss": "air — 'sic pugno, non quasi aërem verberans' (1 Cor 9:26), I so fight, not as one beating the air.",
-        "note": "tail of aërem, which the ë splits into 'a' + 'rem'; Whitaker would otherwise read rem as res, 'a thing'."
-      },
-      "curated": true
+      "no_gloss": false
     },
     {
       "key": "verberans",
@@ -28473,21 +28466,22 @@
       "no_gloss": false
     },
     {
-      "key": "isra",
-      "form": "Isra",
-      "query": "isra",
+      "key": "israel",
+      "form": "Israel",
+      "query": "israel",
       "count": 1,
       "first": "10",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true,
-      "edited": {
-        "lemma": "Israël",
-        "pos": "N",
-        "gloss": "Israel — 'Videte Israël secundum carnem' (1 Cor 10:18), behold Israel according to the flesh.",
-        "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'Isra' and the ë falls out as a separator; this card glosses that head."
-      },
-      "curated": true
+      "pos": [
+        "N"
+      ],
+      "senses": [
+        {
+          "lemma": "Israel, Israelis",
+          "pos": "N",
+          "gloss": "Israel/Jacob; Israelites, decedents of Israel; people of God;"
+        }
+      ],
+      "no_gloss": false
     },
     {
       "key": "hostias",
@@ -33543,19 +33537,37 @@
       "no_gloss": false
     },
     {
-      "key": "ra",
-      "form": "ra",
-      "query": "ra",
+      "key": "aera",
+      "form": "aera",
+      "query": "aera",
       "count": 1,
       "first": "14",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true,
+      "pos": [
+        "N"
+      ],
+      "senses": [
+        {
+          "lemma": "aera, aerae",
+          "pos": "N",
+          "gloss": "darnel (grass/weed, grows among wheat, subject to ergot, thereby dangerous); parameter from which a calculation is made; item of account; era/epoch;"
+        },
+        {
+          "lemma": "aer, aeris",
+          "pos": "N",
+          "gloss": "air (one of 4 elements); atmosphere, sky; cloud, mist, weather; breeze; odor;"
+        },
+        {
+          "lemma": "aes, aeris",
+          "pos": "N",
+          "gloss": "money, pay, fee, fare; copper/bronze/brass, base metal; (w/alienum) debt; gong;"
+        }
+      ],
+      "no_gloss": false,
       "edited": {
         "lemma": "aër",
         "pos": "N",
-        "gloss": "air — 'eritis enim in aëra loquentes' (1 Cor 14:9), for you shall be speaking into the air.",
-        "note": "tail of aëra, which the ë splits into 'a' + 'ra'; the head 'a' is the common preposition, so only this tail can be carded."
+        "gloss": "air — 'eritis enim in aera loquentes' (1 Cor 14:9), for you shall be speaking into the air.",
+        "note": "Whitaker reads aera first as darnel, the weed; this card puts the air sense first."
       },
       "curated": true
     },
@@ -40051,5 +40063,5 @@
       "no_gloss": true
     }
   ],
-  "curated_count": 4
+  "curated_count": 2
 }

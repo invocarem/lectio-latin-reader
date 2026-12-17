@@ -1,5 +1,7 @@
 import { proverbs as source } from "./work";
 import { proverbs } from "./index";
+import { lexiconFor } from "../../dictionary";
+import lexiconData from "./lexicon/lexicon.json";
 
 /**
  * The Clementine Vulgate index for Proverbs. The Challoner Douay column is
@@ -73,7 +75,7 @@ describe("proverbs content", () => {
 
   test("known verses line up across the two languages", () => {
     const first = versesIn("proverbs:1")[0];
-    expect(first.latin).toBe("Parabolae Salomonis, filii David, regis Israël,");
+    expect(first.latin).toBe("Parabolae Salomonis, filii David, regis Israel,");
     expect(first.english).toBe(
       "The parables of Solomon, the son of David, king of Israel,",
     );
@@ -136,5 +138,49 @@ describe("proverbs study", () => {
 
   test("no verse claims a plate", () => {
     expect(units.every((unit) => unit.facsimile === null)).toBe(true);
+  });
+});
+
+describe("proverbs fold and lexicon", () => {
+  const lex = lexiconData as {
+    curated_count?: number;
+    no_gloss_count?: number;
+    form_count?: number;
+    entries: Array<{ key: string; no_gloss?: boolean }>;
+  };
+
+  test("no verse keeps the diaeresis", () => {
+    for (const unit of proverbs.lectio) {
+      expect(unit.latin).not.toContain("ë");
+    }
+  });
+
+  // The wikitext breaks a paragraph inside 19:7; the verse is joined here.
+  test("19:7 is one verse, not a stray unnumbered line", () => {
+    const verse = proverbs.lectio.find(
+      (unit) => unit.chapterId === "proverbs:19" && unit.section === 7,
+    );
+    expect(verse?.latin).toContain("Qui tantum verba sectatur nihil habebit;");
+    expect(verse?.latin).not.toContain("\n");
+  });
+
+  test("every verse word resolves through the reader's lookup", () => {
+    const lexicon = lexiconFor("proverbs");
+    const missing = new Set<string>();
+    for (const unit of proverbs.lectio) {
+      for (const raw of unit.latin.split(/[^A-Za-z\u00C0-\u024F]+/)) {
+        if (!raw) continue;
+        if (!lexicon.lookup(raw)) missing.add(raw.toLowerCase());
+      }
+    }
+    expect([...missing]).toEqual([]);
+  });
+
+  test("the lexicon is a fresh Whitaker analysis, not the borrowed stopgap", () => {
+    expect(lex.form_count).toBe(3426);
+    expect(lex.entries).toHaveLength(3426);
+    expect(lex.no_gloss_count).toBe(3);
+    expect(lex.curated_count).toBe(0);
+    expect(lexiconFor("proverbs").lookup("Israel")?.no_gloss).toBe(false);
   });
 });

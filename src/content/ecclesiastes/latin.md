@@ -1,6 +1,6 @@
 # Liber Ecclesiastes (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Liber Ecclesiastes (qui ab Hebræis Coheleth appellatur), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Liber Ecclesiastes (qui ab Hebræis Coheleth appellatur), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -28,7 +28,7 @@
 
 11. Non est priorum memoria; sed nec eorum quidem quae postea futura sunt erit recordatio apud eos qui futuri sunt in novissimo.
 
-12. Ego Ecclesiastes fui rex Israël in Ierusalem;
+12. Ego Ecclesiastes fui rex Israel in Ierusalem;
 
 13. et proposui in animo meo quaerere et investigare sapienter de omnibus quae fiunt sub sole. Hanc occupationem pessimam dedit Deus filiis hominum, ut occuparentur in ea.
 

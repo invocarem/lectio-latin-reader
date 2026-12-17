@@ -2,7 +2,7 @@
 
 A reader for a few Latin works, with a close English beside the Latin. The title is **Per cancellos**, and the name under the icon is **Cancelli**, short enough to fit. On the home screen the line under the title is *Through the gate, a psalm at a time*. The choice, the alternatives and where the strings live are recorded in [NAMING.md](NAMING.md).
 
-The front of the home screen is the weekly cursus of the Psalms according to the Rule. Under **Other works** are Bernard’s *Steps of Humility and Pride*, his sermons on the Song of Songs, the Rule of St Benedict, Augustine’s *Confessions*, the Psalter, the Song itself, Ecclesiastes, Proverbs, the letters to the Romans, the Corinthians and the Ephesians, and the first and second letters of Peter.
+The front of the home screen is the weekly cursus of the Psalms according to the Rule. Under **Other works** are Bernard’s *Steps of Humility and Pride*, his sermons on the Song of Songs, the Rule of St Benedict, Augustine’s *Confessions*, the Psalter, the Song itself, the four Gospels, Ecclesiastes, Proverbs, the letters to the Romans, the Corinthians and the Ephesians, and the first and second letters of Peter.
 
 Each page is one short passage.
 
@@ -158,6 +158,10 @@ Each new TestFlight build needs a higher **Build** number (`CURRENT_PROJECT_VERS
 | [`src/content/gradibus/`](src/content/gradibus/) | The *De gradibus* work: `de-gradibus.json` (aligned Latin, English, plate references, lectio `chunks`), `latin-units.json` (source), `lexicon/` (Bernard word list) |
 | [`src/content/canticum/`](src/content/canticum/) | The Song of Songs: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/ecclesiastes/`](src/content/ecclesiastes/) | Ecclesiastes: `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/matthew/`](src/content/matthew/) | Matthew (*Evangelium Secundum Matthaeum*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/mark/`](src/content/mark/) | Mark (*Evangelium Secundum Marcum*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/luke/`](src/content/luke/) | Luke (*Evangelium Secundum Lucam*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
+| [`src/content/john/`](src/content/john/) | John (*Evangelium Secundum Joannem*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/corinthians1/`](src/content/corinthians1/) | 1 Corinthians (Paul, *Pauli Epistola ad Corinthios I*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/romans/`](src/content/romans/) | Romans (Paul, *Pauli Epistola ad Romanos*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
 | [`src/content/ephesians/`](src/content/ephesians/) | Ephesians (Paul, *Pauli Epistola ad Ephesios*): `latin.md` + `scaffold.ts`/`work.ts`, `renderings/douay.json`, `lexicon/` |
@@ -187,5 +191,7 @@ bash scripts/analyze-in-docker.sh --work canticum       # full list
 python scripts/parse_analyses.py --work canticum        # analyses.json -> lexicon.json
 python scripts/apply_overrides.py --work canticum       # merge curated overrides.json
 ```
+
+The Vulgate–Douay works fold the source diaeresis to plain e at ingest (`Noë`→`Noe`, `Israël`→`Israel`), so their word lists keep those words whole. The Psalter is the exception: its `latin.md` keeps the ë, and its word list holds the split forms.
 
 Needs a Whitaker image (Words at `/opt/whitakers-words/bin/words`). Build with `docker build -t whitaker-mcp -f services/whitaker/Dockerfile services/whitaker` if you do not already have one. Each work keeps its lexicon under its own `lexicon/` directory. The Steps list is [`src/content/gradibus/lexicon/README.md`](src/content/gradibus/lexicon/README.md).

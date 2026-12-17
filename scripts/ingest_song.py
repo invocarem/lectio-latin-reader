@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ingest the Vulgate + Douay books (Canticum Canticorum, Ecclesiastes,
-Proverbs, Romans, 1 Corinthians, Ephesians, 1 Peter, 2 Peter) and Bernard's
-Cantica sermons.
+Proverbs, the four Gospels, Romans, 1 Corinthians, Ephesians, 1 Peter,
+2 Peter) and Bernard's Cantica sermons.
 
 Usage:
     python scripts/ingest_song.py              # every work
@@ -9,6 +9,10 @@ Usage:
     python scripts/ingest_song.py cantica
     python scripts/ingest_song.py ecclesiastes
     python scripts/ingest_song.py proverbs
+    python scripts/ingest_song.py matthew
+    python scripts/ingest_song.py mark
+    python scripts/ingest_song.py luke
+    python scripts/ingest_song.py john
     python scripts/ingest_song.py romans
     python scripts/ingest_song.py corinthians1
     python scripts/ingest_song.py ephesians
@@ -189,6 +193,17 @@ PROVERBS_VERSES = {
 # same Vulgate verse index, so no join or split is needed; each book names its
 # own sources, its own verse counts, and the slips to repair in the Gutenberg
 # text (the Latin in latin.md is the check).
+# Provenance tail shared by the Vulgate books. The app's working text folds the
+# ligatures and the diaeresis, and writes consonantal i as i.
+LATIN_NOTE = (
+    "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
+    "public domain); ae/oe ligatures written ae/oe, diaeresis written plain "
+    "(Noë→Noe, Israël→Israel), and consonantal i written i not j "
+    "(ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never "
+    "edits this file."
+)
+
+
 @dataclass(frozen=True)
 class VulgateDouayBook:
     work: str
@@ -206,17 +221,135 @@ class VulgateDouayBook:
     douay_suffix_fixes: frozenset[tuple[int, int]] = frozenset()
 
 
+MATTHEW = VulgateDouayBook(
+    work="matthew",
+    name="Matthew",
+    wiki_page="Vulgata_Clementina/Evangelium_Secundum_Matthaeum",
+    latin_title="Evangelium Secundum Matthaeum (Vulgata Clementina)",
+    latin_note="App working text: Vulgata Clementina, Evangelium Secundum Matthaeum, " + LATIN_NOTE,
+    douay_heading="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO SAINT MATTHEW\n",
+    douay_chapter="Matthew",
+    douay_end="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO ST. MARK\n",
+    verses={
+        1: 25, 2: 23, 3: 17, 4: 25, 5: 48, 6: 34, 7: 29, 8: 34, 9: 38, 10: 42,
+        11: 30, 12: 50, 13: 58, 14: 36, 15: 39, 16: 28, 17: 26, 18: 35, 19: 30, 20: 34,
+        21: 46, 22: 46, 23: 39, 24: 51, 25: 46, 26: 75, 27: 66, 28: 20,
+    },
+    # Gutenberg #8300 prints an apostrophe slip in 17:26 ("it's" for "its").
+    douay_fixes={
+        (17, 26): ("opened it's mouth", "opened its mouth"),
+    },
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the Matthew section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse — except at "
+        "16:3, where the Clementine starts 16:4 with the 'Faciem ergo caeli' "
+        "clause that the Douay ends 16:3 with."
+    ),
+)
+
+MARK = VulgateDouayBook(
+    work="mark",
+    name="Mark",
+    wiki_page="Vulgata_Clementina/Evangelium_Secundum_Marcum",
+    latin_title="Evangelium Secundum Marcum (Vulgata Clementina)",
+    latin_note="App working text: Vulgata Clementina, Evangelium Secundum Marcum, " + LATIN_NOTE,
+    douay_heading="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO ST. MARK\n",
+    douay_chapter="Mark",
+    douay_end="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO ST. LUKE\n",
+    verses={
+        1: 45, 2: 28, 3: 35, 4: 40, 5: 43, 6: 56, 7: 37, 8: 39,
+        9: 49, 10: 52, 11: 33, 12: 44, 13: 37, 14: 72, 15: 47, 16: 20,
+    },
+    # Gutenberg #8300 drops short words in four places: "with" (1:6), "be"
+    # (16:16), and reads an OCR letter for "I" (8:39) and for "to" (14:71).
+    douay_fixes={
+        (1, 6): ("was clothed camel's hair", "was clothed with camel's hair"),
+        (8, 39): ("Amen f say to you", "Amen I say to you"),
+        (14, 71): ("began o curse and to swear", "began to curse and to swear"),
+        (16, 16): ("shall he condemned", "shall be condemned"),
+        (4, 38): ("doth, it not concern thee", "doth it not concern thee"),
+        (5, 38): ("they cone to the house", "they come to the house"),
+        (5, 39): ("to them Why make you this ado", "to them: Why make you this ado"),
+        (14, 58): ("I Will destroy this temple", "I will destroy this temple"),
+        (14, 70): ("after a, while", "after a while"),
+    },
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the Mark section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
+LUKE = VulgateDouayBook(
+    work="luke",
+    name="Luke",
+    wiki_page="Vulgata_Clementina/Evangelium_Secundum_Lucam",
+    latin_title="Evangelium Secundum Lucam (Vulgata Clementina)",
+    latin_note="App working text: Vulgata Clementina, Evangelium Secundum Lucam, " + LATIN_NOTE,
+    douay_heading="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO ST. LUKE\n",
+    douay_chapter="Luke",
+    douay_end="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO ST. JOHN\n",
+    verses={
+        1: 80, 2: 52, 3: 38, 4: 44, 5: 39, 6: 49, 7: 50, 8: 56,
+        9: 62, 10: 42, 11: 54, 12: 59, 13: 35, 14: 35, 15: 32, 16: 31,
+        17: 37, 18: 43, 19: 48, 20: 47, 21: 38, 22: 71, 23: 56, 24: 53,
+    },
+    douay_fixes={},
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the Luke section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
+JOHN = VulgateDouayBook(
+    work="john",
+    name="John",
+    wiki_page="Vulgata_Clementina/Evangelium_Secundum_Joannem",
+    latin_title="Evangelium Secundum Joannem (Vulgata Clementina)",
+    latin_note="App working text: Vulgata Clementina, Evangelium Secundum Joannem, " + LATIN_NOTE,
+    douay_heading="\nTHE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO ST. JOHN\n",
+    douay_chapter="John",
+    douay_end="\nTHE ACTS OF THE APOSTLES\n",
+    verses={
+        1: 51, 2: 25, 3: 36, 4: 54, 5: 47, 6: 72, 7: 53, 8: 59,
+        9: 41, 10: 42, 11: 56, 12: 50, 13: 38, 14: 31, 15: 27, 16: 33,
+        17: 26, 18: 40, 19: 42, 20: 31, 21: 25,
+    },
+    # Gutenberg #8300 drops "in" (10:42) and prints the Challoner note on 12:8
+    # without an ellipsis, so it would otherwise land inside the verse.
+    douay_fixes={
+        (10, 42): ("many believed n him", "many believed in him"),
+        (9, 31): ("doth his, will, him he heareth", "doth his will, him he heareth"),
+        (12, 8): (
+            " See the annotation of St. Matt. 26. 11.",
+            "",
+        ),
+    },
+    douay_suffix_fixes=frozenset({(12, 8)}),
+    douay_source=(
+        "Douay-Rheims, Challoner revision (1749–52). Public domain. "
+        "Text from Project Gutenberg #8300 (The Holy Bible, Douay-Rheims Version), "
+        "the John section; Challoner notes are omitted and hyphenation is "
+        "kept as printed. Verse numbers follow the Clementine Vulgate index in "
+        "latin.md, which the Challoner Douay matches verse for verse."
+    ),
+)
+
 EPHESIANS = VulgateDouayBook(
     work="ephesians",
     name="Ephesians",
     wiki_page="Vulgata_Clementina/Pauli_Epistola_ad_Ephesios",
     latin_title="Pauli Epistola ad Ephesios (Vulgata Clementina)",
     latin_note=(
-        "App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, per "
-        "la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
-        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file."
+        "App working text: Vulgata Clementina, Pauli Epistola ad Ephesios, " + LATIN_NOTE
     ),
     douay_heading="\nTHE EPISTLE OF ST. PAUL TO THE EPHESIANS\n",
     douay_chapter="Ephesians",
@@ -245,11 +378,7 @@ ROMANS = VulgateDouayBook(
     wiki_page="Vulgata_Clementina/Pauli_Epistola_ad_Romanos",
     latin_title="Pauli Epistola ad Romanos (Vulgata Clementina)",
     latin_note=(
-        "App working text: Vulgata Clementina, Pauli Epistola ad Romanos, per "
-        "la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
-        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file."
+        "App working text: Vulgata Clementina, Pauli Epistola ad Romanos, " + LATIN_NOTE
     ),
     douay_heading="\nTHE EPISTLE OF ST. PAUL THE APOSTLE TO THE ROMANS\n",
     douay_chapter="Romans",
@@ -313,11 +442,7 @@ CORINTHIANS1 = VulgateDouayBook(
     wiki_page="Vulgata_Clementina/Pauli_Epistola_ad_Corinthios_I",
     latin_title="Pauli Epistola ad Corinthios I (Vulgata Clementina)",
     latin_note=(
-        "App working text: Vulgata Clementina, Pauli Epistola ad Corinthios Prima, "
-        "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
-        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file."
+        "App working text: Vulgata Clementina, Pauli Epistola ad Corinthios Prima, " + LATIN_NOTE
     ),
     douay_heading="\nTHE FIRST EPISTLE OF ST. PAUL TO THE CORINTHIANS\n",
     douay_chapter="1 Corinthians",
@@ -366,11 +491,7 @@ PETERS1 = VulgateDouayBook(
     wiki_page="Vulgata_Clementina/Petri_Epistola_I",
     latin_title="Petri Epistola I (Vulgata Clementina)",
     latin_note=(
-        "App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Prima, "
-        "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
-        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file."
+        "App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Prima, " + LATIN_NOTE
     ),
     douay_heading="\nTHE FIRST EPISTLE OF ST. PETER THE APOSTLE\n",
     douay_chapter="1 Peter",
@@ -399,11 +520,7 @@ PETERS2 = VulgateDouayBook(
     wiki_page="Vulgata_Clementina/Petri_Epistola_II",
     latin_title="Petri Epistola II (Vulgata Clementina)",
     latin_note=(
-        "App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Secunda, "
-        "per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, "
-        "public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file."
+        "App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Secunda, " + LATIN_NOTE
     ),
     douay_heading="\nTHE SECOND EPISTLE OF ST. PETER THE APOSTLE\n",
     douay_chapter="2 Peter",
@@ -455,6 +572,11 @@ def normalize_latin(text: str) -> str:
         .replace("Æ", "Ae")
         .replace("œ", "oe")
         .replace("Œ", "Oe")
+        # The diaeresis is a reading mark, not a letter: write it plain so the
+        # word list keeps Noë/Israël/introëuntes whole instead of splitting
+        # them at the ë (which also collides with at, as, intro, gerunt).
+        .replace("ë", "e")
+        .replace("Ë", "E")
         .replace("j", "i")
         .replace("J", "I")
     )
@@ -669,10 +791,7 @@ def ingest_canticum() -> None:
     write_latin_md(
         dest / "latin.md",
         "Canticum Canticorum (Vulgata Clementina)",
-        "App working text: Vulgata Clementina, Canticum Canticorum, per la.wikisource.org "
-        "(Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures "
-        "written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). "
-        "For the study reader only; the app never edits this file.",
+        "App working text: Vulgata Clementina, Canticum Canticorum, " + LATIN_NOTE,
         chapters,
     )
     write_scaffold(dest / "scaffold.ts", "canticum", chapters)
@@ -762,10 +881,7 @@ def ingest_ecclesiastes() -> None:
         dest / "latin.md",
         "Liber Ecclesiastes (Vulgata Clementina)",
         "App working text: Vulgata Clementina, Liber Ecclesiastes (qui ab Hebræis Coheleth "
-        "appellatur), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate "
-        "Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file.",
+        "appellatur), " + LATIN_NOTE,
         chapters,
     )
     write_scaffold(dest / "scaffold.ts", "ecclesiastes", chapters)
@@ -857,10 +973,7 @@ def ingest_proverbs() -> None:
         dest / "latin.md",
         "Liber Proverbiorum (Vulgata Clementina)",
         "App working text: Vulgata Clementina, Liber Proverbiorum (quem Hebræi Misle "
-        "appellant), per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate "
-        "Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written "
-        "i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app "
-        "never edits this file.",
+        "appellant), " + LATIN_NOTE,
         chapters,
     )
     write_scaffold(dest / "scaffold.ts", "proverbs", chapters)
@@ -986,6 +1099,22 @@ def ingest_vulgate_douay(book: VulgateDouayBook) -> None:
         encoding="utf-8",
     )
     print(f"Wrote src/content/{book.work}/ ({sum(len(c) for c in douay_out.values())} verses)")
+
+
+def ingest_matthew() -> None:
+    ingest_vulgate_douay(MATTHEW)
+
+
+def ingest_mark() -> None:
+    ingest_vulgate_douay(MARK)
+
+
+def ingest_luke() -> None:
+    ingest_vulgate_douay(LUKE)
+
+
+def ingest_john() -> None:
+    ingest_vulgate_douay(JOHN)
 
 
 def ingest_ephesians() -> None:
@@ -1305,6 +1434,14 @@ def main() -> None:
         ingest_proverbs()
     if which in {"all", "ephesians"}:
         ingest_ephesians()
+    if which in {"all", "matthew"}:
+        ingest_matthew()
+    if which in {"all", "mark"}:
+        ingest_mark()
+    if which in {"all", "luke"}:
+        ingest_luke()
+    if which in {"all", "john"}:
+        ingest_john()
     if which in {"all", "romans"}:
         ingest_romans()
     if which in {"all", "corinthians1"}:

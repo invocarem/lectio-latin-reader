@@ -97,7 +97,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p4.1", ...tl("Si enim Deus angelis peccantibus non pepercit, sed rudentibus inferni detractos in tartarum tradidit cruciandos, in iudicium reservari.") },
       ]),
       paragraph("p5", "5", [
-        { id: "p5.1", ...tl("Et originali mundo non pepercit, sed octavum Noë iustitiae praeconem custodivit, diluvium mundo impiorum inducens.") },
+        { id: "p5.1", ...tl("Et originali mundo non pepercit, sed octavum Noe iustitiae praeconem custodivit, diluvium mundo impiorum inducens.") },
       ]),
       paragraph("p6", "6", [
         { id: "p6.1", ...tl("Et civitates Sodomorum et Gomorrhaeorum in cinerem redigens, eversione damnavit: exemplum eorum, qui impie acturi sunt, ponens:") },

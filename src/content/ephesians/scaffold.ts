@@ -94,7 +94,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p1.1", ...tl("Et vos, cum essetis mortui delictis et peccatis vestris,") },
       ]),
       paragraph("p2", "2", [
-        { id: "p2.1", ...tl("in quibus aliquando ambulastis secundum saeculum mundi huius, secundum principem potestatis aëris huius, spiritus, qui nunc operatur in filios diffidentiae,") },
+        { id: "p2.1", ...tl("in quibus aliquando ambulastis secundum saeculum mundi huius, secundum principem potestatis aeris huius, spiritus, qui nunc operatur in filios diffidentiae,") },
       ]),
       paragraph("p3", "3", [
         { id: "p3.1", ...tl("in quibus et nos omnes aliquando conversati sumus in desideriis carnis nostrae, facientes voluntatem carnis et cogitationum, et eramus natura filii irae, sicut et ceteri:") },
@@ -124,7 +124,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p11.1", ...tl("Propter quod memores estote quod aliquando vos gentes in carne, qui dicimini praeputium ab ea quae dicitur circumcisio in carne, manu facta:") },
       ]),
       paragraph("p12", "12", [
-        { id: "p12.1", ...tl("quia eratis illo in tempore sine Christo, alienati a conversatione Israël, et hospites testamentorum, promissionis spem non habentes, et sine Deo in hoc mundo.") },
+        { id: "p12.1", ...tl("quia eratis illo in tempore sine Christo, alienati a conversatione Israel, et hospites testamentorum, promissionis spem non habentes, et sine Deo in hoc mundo.") },
       ]),
       paragraph("p13", "13", [
         { id: "p13.1", ...tl("Nunc autem in Christo Iesu, vos, qui aliquando eratis longe, facti estis prope in sanguine Christi.") },

@@ -1,7 +1,7 @@
 {
   "source": "src/content/romans/latin.md",
   "form_count": 1968,
-  "token_count": 6610,
+  "token_count": 6607,
   "forms": [
     {
       "form": "in",
@@ -501,13 +501,6 @@
       "first": "5"
     },
     {
-      "form": "Isra",
-      "key": "isra",
-      "query": "isra",
-      "count": 13,
-      "first": "9"
-    },
-    {
       "form": "carnem",
       "key": "carnem",
       "query": "carnem",
@@ -716,6 +709,13 @@
       "query": "mors",
       "count": 10,
       "first": "5"
+    },
+    {
+      "form": "Israel",
+      "key": "israel",
+      "query": "israel",
+      "count": 10,
+      "first": "9"
     },
     {
       "form": "spiritum",
@@ -4085,9 +4085,9 @@
       "first": "9"
     },
     {
-      "form": "litae",
-      "key": "litae",
-      "query": "litae",
+      "form": "Israelitae",
+      "key": "israelitae",
+      "query": "israelitae",
       "count": 2,
       "first": "9"
     },
@@ -9923,9 +9923,9 @@
       "first": "10"
     },
     {
-      "form": "lita",
-      "key": "lita",
-      "query": "lita",
+      "form": "Israelita",
+      "key": "israelita",
+      "query": "israelita",
       "count": 1,
       "first": "11"
     },

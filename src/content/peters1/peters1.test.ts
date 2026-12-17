@@ -123,42 +123,39 @@ describe("peters1 lexicon", () => {
     entries: Array<{ key: string; no_gloss?: boolean }>;
   };
 
-  // The two coë- words split into fragments that the reader cannot reach:
-  // coërceat -> co + rceat, coëlecta -> co + lecta. See the lexicon README.
-  const UNREACHABLE = new Set(["coërceat", "coëlecta"]);
-
-  test("every reachable verse word resolves through the reader's lookup", () => {
+  test("every verse word resolves through the reader's lookup", () => {
     const lexicon = lexiconFor("peters1");
     const missing = new Set<string>();
     for (const unit of peters1.lectio) {
       for (const raw of unit.latin.split(/[^A-Za-z\u00C0-\u024F]+/)) {
         if (!raw) continue;
-        const key = raw.toLowerCase();
-        if (UNREACHABLE.has(key)) continue;
-        if (!lexicon.lookup(raw)) missing.add(key);
+        if (!lexicon.lookup(raw)) missing.add(raw.toLowerCase());
       }
     }
     expect([...missing]).toEqual([]);
   });
 
-  test("the split Noë resolves to the curated card", () => {
-    const entry = lexiconFor("peters1").lookup("Noë");
-    expect(entry?.key).toBe("no");
-    expect(entry?.curated).toBe(true);
-    expect(entry?.edited?.lemma).toBe("Noë");
+  test("the folded Noe carries a curated card, and the coe- words are whole", () => {
+    // normalize_latin writes ë as plain e, so Noë reaches the list as noe
+    // (which Whitaker reads as a form of nere, "to spin"), and coërceat and
+    // coëlecta reach it as whole words Whitaker can read.
+    const lexicon = lexiconFor("peters1");
+    const noe = lexicon.lookup("Noe");
+    expect(noe?.key).toBe("noe");
+    expect(noe?.curated).toBe(true);
+    expect(noe?.edited?.lemma).toBe("Noë");
+    expect(lexicon.lookup("coërceat")).toBeUndefined();
+    expect(lexicon.lookup("coerceat")?.no_gloss).toBe(false);
+    expect(lexicon.lookup("coelecta")).toBeDefined();
     expect(lex.curated_count).toBe(1);
   });
 
-  test("the two coë- words do not resolve, and their fragments are the gaps", () => {
-    const lexicon = lexiconFor("peters1");
-    expect(lexicon.lookup("coërceat")).toBeUndefined();
-    expect(lexicon.lookup("coëlecta")).toBeUndefined();
-
+  test("the unglossed forms are the proper names Whitaker does not know", () => {
     const unglossed = lex.entries
       .filter((entry) => entry.no_gloss)
       .map((entry) => entry.key)
       .sort();
-    expect(unglossed).toEqual(["bithyniae", "cappadociae", "co", "rceat", "sara", "sion"]);
+    expect(unglossed).toEqual(["bithyniae", "cappadociae", "sara", "sion"]);
   });
 });
 

@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "nathanael": {
+      "lemma": "Nathanael",
+      "pos": "N",
+      "gloss": "Nathanael — 'Invenit Philippus Nathanael' (John 1:45), Philip findeth Nathanael; 'Ecce vere Israelita, in quo dolus non est' (1:47).",
+      "note": "Whitaker has no entry for the name."
+    },
+    "siloe": {
+      "lemma": "Siloë",
+      "pos": "N",
+      "gloss": "Siloam — 'Vade, lava in natatoria Siloe' (John 9:7), Go, wash in the pool of Siloam.",
+      "note": "Whitaker reads siloe as an adjective, 'snub-nosed'; this card gives the place."
+    },
+    "maria": {
+      "lemma": "Maria",
+      "pos": "N",
+      "gloss": "Mary — 'stabat iuxta crucem Iesu mater eius… Maria Cleophae, et Maria Magdalene' (John 19:25), his mother, Mary of Cleophas and Mary Magdalen by the cross.",
+      "note": "Whitaker puts the sea sense of mare first; this card gives the name."
+    }
+  }
+}

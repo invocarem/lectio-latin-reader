@@ -14,7 +14,7 @@ export const scaffoldChapters: Chapter[] = [
     heading: "",
     paragraphs: [
       paragraph("p1", "1", [
-        { id: "p1.1", ...tl("Parabolae Salomonis, filii David, regis Israël,") },
+        { id: "p1.1", ...tl("Parabolae Salomonis, filii David, regis Israel,") },
       ]),
       paragraph("p2", "2", [
         { id: "p2.1", ...tl("ad sciendam sapientiam et disciplinam;") },
@@ -635,7 +635,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p16.1", ...tl("Intexui funibus lectulum meum; stravi tapetibus pictis ex Aegypto:") },
       ]),
       paragraph("p17", "17", [
-        { id: "p17.1", ...tl("aspersi cubile meum myrrha, et aloë, et cinnamomo.") },
+        { id: "p17.1", ...tl("aspersi cubile meum myrrha, et aloe, et cinnamomo.") },
       ]),
       paragraph("p18", "18", [
         { id: "p18.1", ...tl("Veni, inebriemur uberibus, et fruamur cupitis amplexibus donec illucescat dies.") },
@@ -1751,7 +1751,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p6.1", ...tl("Multi colunt personam potentis, et amici sunt dona tribuentis.") },
       ]),
       paragraph("p7", "7", [
-        { id: "p7.1", ...tl("Fratres hominis pauperis oderunt eum; insuper et amici procul recesserunt ab eo.\n\nQui tantum verba sectatur nihil habebit;") },
+        { id: "p7.1", ...tl("Fratres hominis pauperis oderunt eum; insuper et amici procul recesserunt ab eo. Qui tantum verba sectatur nihil habebit;") },
       ]),
       paragraph("p8", "8", [
         { id: "p8.1", ...tl("qui autem possessor est mentis diligit animam suam, et custos prudentiae inveniet bona.") },
@@ -2149,7 +2149,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p9.1", ...tl("In auribus insipientium ne loquaris, qui despicient doctrinam eloquii tui.") },
       ]),
       paragraph("p10", "10", [
-        { id: "p10.1", ...tl("Ne attingas parvulorum terminos, et agrum pupillorum ne introëas:") },
+        { id: "p10.1", ...tl("Ne attingas parvulorum terminos, et agrum pupillorum ne introeas:") },
       ]),
       paragraph("p11", "11", [
         { id: "p11.1", ...tl("propinquus enim illorum fortis est, et ipse iudicabit contra te causam illorum.") },

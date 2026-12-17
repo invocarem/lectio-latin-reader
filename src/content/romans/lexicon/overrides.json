@@ -1,22 +1,3 @@
 {
-  "entries": {
-    "isra": {
-      "lemma": "Israël",
-      "pos": "N",
-      "gloss": "Israel — 'Non enim omnes qui ex Israël sunt, ii sunt Israëlitae' (Rom 9:6), not all who are of Israel are Israelites.",
-      "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'Isra' and the ë falls out as a separator; the three spellings share this head, so one card serves them."
-    },
-    "litae": {
-      "lemma": "Israëlitae",
-      "pos": "N",
-      "gloss": "Israelites — 'qui sunt Israëlitae, quorum adoptio est filiorum' (Rom 9:4), who are Israelites, whose is the adoption as of children.",
-      "note": "tail of Israëlitae, which the ë splits into 'Isra' + 'litae'; Whitaker would otherwise read litae as a form of linere, 'to smear'."
-    },
-    "lita": {
-      "lemma": "Israëlita",
-      "pos": "N",
-      "gloss": "Israelite — 'Nam et ego Israëlita sum ex semine Abraham' (Rom 11:1), for I also am an Israelite of the seed of Abraham.",
-      "note": "tail of Israëlita, which the ë splits into 'Isra' + 'lita'; Whitaker would otherwise read lita as a form of linere, 'to smear'."
-    }
-  }
+  "entries": {}
 }

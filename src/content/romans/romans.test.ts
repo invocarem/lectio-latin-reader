@@ -92,7 +92,7 @@ describe("romans content", () => {
     expect(last?.english).toContain("for ever and ever");
 
     const israelites = versesIn("romans:9").find((unit) => unit.section === 6);
-    expect(israelites?.latin).toContain("Israëlitae");
+    expect(israelites?.latin).toContain("Israelitae");
     expect(israelites?.english).toContain("Israelites");
   });
 
@@ -123,11 +123,7 @@ describe("romans lexicon", () => {
     entries: Array<{ key: string; no_gloss?: boolean }>;
   };
 
-  // The reader keeps these whole, but the extractor splits them at the ë, so
-  // the word list has no key for any of the three spellings.
-  const UNREACHABLE = ["israël", "israëlita", "israëlitae"];
-
-  test("the three ë spellings are the only words the click path cannot resolve", () => {
+  test("every verse word resolves through the reader's lookup", () => {
     const lexicon = lexiconFor("romans");
     const missing = new Set<string>();
     for (const unit of romans.lectio) {
@@ -136,33 +132,30 @@ describe("romans lexicon", () => {
         if (!lexicon.lookup(raw)) missing.add(raw.toLowerCase());
       }
     }
-    expect([...missing].sort()).toEqual([...UNREACHABLE].sort());
+    expect([...missing]).toEqual([]);
   });
 
-  test("the split fragments carry curated cards in the word list", () => {
-    // The extractor tokenises [A-Za-z]+, so the three spellings reach the list
-    // as isra, lita and litae. The cards repair that data; they are not a click
-    // path, which the test above pins down.
+  test("the folded Israel words keep Whitaker's own glosses, so no card is needed", () => {
+    // normalize_latin writes ë as plain e, so Israël/Israëlita/Israëlitae reach
+    // the word list as whole words Whitaker glosses itself.
     const lexicon = lexiconFor("romans");
-    expect(lexicon.lookup("Isra")?.edited?.lemma).toBe("Israël");
-    expect(lexicon.lookup("lita")?.edited?.lemma).toBe("Israëlita");
-    expect(lexicon.lookup("litae")?.edited?.lemma).toBe("Israëlitae");
-    expect(lex.curated_count).toBe(3);
+    expect(lexicon.lookup("Israël")).toBeUndefined();
+    expect(lexicon.lookup("Israel")?.no_gloss).toBe(false);
+    expect(lexicon.lookup("Israelita")?.no_gloss).toBe(false);
+    expect(lexicon.lookup("Israelitae")?.no_gloss).toBe(false);
+    expect(lex.curated_count).toBe(0);
   });
 
-  test("the unglossed forms are 24 proper names plus the curated isra", () => {
+  test("the unglossed forms are the proper names Whitaker does not know", () => {
     const unglossed = lex.entries
       .filter((entry) => entry.no_gloss)
       .map((entry) => entry.key)
       .sort();
-    expect(unglossed).toHaveLength(25);
-    expect(unglossed).toContain("isra");
+    expect(unglossed).toHaveLength(24);
     for (const name of ["abraham", "beniamin", "isaac", "sion", "timotheus"]) {
       expect(unglossed).toContain(name);
     }
-    // lita and litae do have Whitaker senses; their cards replace a wrong gloss.
-    expect(unglossed).not.toContain("lita");
-    expect(unglossed).not.toContain("litae");
+    expect(unglossed).not.toContain("israel");
   });
 });
 

@@ -5,6 +5,10 @@ import { Reader } from "./components/Reader";
 import { cantica } from "./content/cantica";
 import { ecclesiastes } from "./content/ecclesiastes";
 import { ephesians } from "./content/ephesians";
+import { matthew } from "./content/matthew";
+import { mark } from "./content/mark";
+import { luke } from "./content/luke";
+import { john } from "./content/john";
 import { corinthians1 } from "./content/corinthians1";
 import { romans } from "./content/romans";
 import { peters1 } from "./content/peters1";
@@ -100,6 +104,28 @@ describe("study reader mount", () => {
     expect(html).not.toContain("facsimile-viewport");
     expect(html).not.toContain("Show facsimile");
   });
+
+  for (const [work, chapters, firstChapterVerses] of [
+    [matthew, 28, 25],
+    [mark, 16, 45],
+    [luke, 24, 80],
+    [john, 21, 51],
+  ] as const) {
+    test(`${work.id} mounts one chapter of verses with no plate and no plate control`, () => {
+      const units = work.study?.units ?? [];
+      const chapter1 = units.filter((unit) => unit.caput === 1);
+      expect(chapter1).toHaveLength(firstChapterVerses);
+      const html = markup(work, chapter1[0].id);
+      expect(articleCount(html)).toBe(chapter1.length * 2);
+      expect(html).toContain(`data-unit="${work.id}:1:`);
+      expect(html).not.toContain(`data-unit="${work.id}:2:`);
+      expect(html).toContain(">Caput 1<");
+      expect(html).toContain(`>Caput ${chapters}<`);
+      expect(html).toContain('class="reader no-facsimile no-english"');
+      expect(html).not.toContain("facsimile-viewport");
+      expect(html).not.toContain("Show facsimile");
+    });
+  }
 
   test("corinthians1 mounts one chapter of verses with no plate and no plate control", () => {
     const units = corinthians1.study?.units ?? [];

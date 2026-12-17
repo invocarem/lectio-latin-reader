@@ -1,0 +1,46 @@
+{
+  "entries": {
+    "maria": {
+      "lemma": "Maria",
+      "pos": "N",
+      "gloss": "Mary — 'et nomen virginis Maria' (Luke 1:27), and the virgin's name was Mary.",
+      "note": "Whitaker puts the sea sense of mare first; this card gives the name."
+    },
+    "anna": {
+      "lemma": "Anna",
+      "pos": "N",
+      "gloss": "Anna — 'Anna prophetissa, filia Phanuel, de tribu Aser' (Luke 2:36), Anna the prophetess, the daughter of Phanuel, of the tribe of Aser.",
+      "note": "Whitaker reads anna as a verb, 'pass the year'; this card gives the name."
+    },
+    "elisabeth": {
+      "lemma": "Elisabeth",
+      "pos": "N",
+      "gloss": "Elizabeth — 'Elisabeth uxor eius' (Luke 1:5), Elizabeth his wife, the mother of John the Baptist.",
+      "note": "Whitaker guesses at two words; this card gives the name."
+    },
+    "ioanna": {
+      "lemma": "Ioanna",
+      "pos": "N",
+      "gloss": "Joanna — 'Ioanna uxor Chusae procuratoris Herodis' (Luke 8:3), Joanna the wife of Chusa, Herod's steward; at the tomb in 24:10.",
+      "note": "Whitaker guesses at two words; this card gives the name."
+    },
+    "aera": {
+      "lemma": "aes",
+      "pos": "N",
+      "gloss": "copper money — 'viduam pauperculam mittentem aera minuta duo' (Luke 21:2), a poor widow casting in two mites.",
+      "note": "Here aera is the plural of aes, copper money, not of aer, air; Whitaker puts the darnel sense first."
+    },
+    "noe": {
+      "lemma": "Noë",
+      "pos": "N",
+      "gloss": "Noah — 'Et sicut factum est in diebus Noe, ita erit et in diebus Filii hominis' (Luke 17:26), and as it came to pass in the days of Noah, so shall it be in the days of the Son of man.",
+      "note": "Whitaker reads noe as a form of nere, 'to spin'; this card gives the name."
+    },
+    "siloe": {
+      "lemma": "Siloë",
+      "pos": "N",
+      "gloss": "Siloam — 'supra quos cecidit turris in Siloe' (Luke 13:4), those upon whom the tower of Siloam fell.",
+      "note": "Whitaker reads siloe as an adjective, 'snub-nosed'; this card gives the place."
+    }
+  }
+}

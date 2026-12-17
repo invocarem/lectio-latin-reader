@@ -1,6 +1,6 @@
 # Canticum Canticorum (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Canticum Canticorum, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Canticum Canticorum, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -92,7 +92,7 @@
 
 6. Quae est ista quae ascendit per desertum sicut virgula fumi ex aromatibus myrrhae, et thuris, et universi pulveris pigmentarii?
 
-7. En lectulum Salomonis sexaginta fortes ambiunt ex fortissimis Israël,
+7. En lectulum Salomonis sexaginta fortes ambiunt ex fortissimis Israel,
 
 8. omnes tenentes gladios, et ad bella doctissimi: uniuscuiusque ensis super femur suum propter timores nocturnos.
 
@@ -132,7 +132,7 @@
 
 13. Emissiones tuae paradisus malorum punicorum, cum pomorum fructibus, cypri cum nardo.
 
-14. Nardus et crocus, fistula et cinnamomum, cum universis lignis Libani; myrrha et aloë, cum omnibus primis unguentis.
+14. Nardus et crocus, fistula et cinnamomum, cum universis lignis Libani; myrrha et aloe, cum omnibus primis unguentis.
 
 15. Fons hortorum, puteus aquarum viventium, quae fluunt impetu de Libano.
 

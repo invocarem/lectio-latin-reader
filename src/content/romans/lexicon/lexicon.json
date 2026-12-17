@@ -2,7 +2,7 @@
   "source": "romans/lexicon/analyses.json",
   "engine": "whitakers-words",
   "form_count": 1968,
-  "no_gloss_count": 25,
+  "no_gloss_count": 24,
   "entries": [
     {
       "key": "in",
@@ -1527,23 +1527,6 @@
       "no_gloss": false
     },
     {
-      "key": "isra",
-      "form": "Isra",
-      "query": "isra",
-      "count": 13,
-      "first": "9",
-      "pos": [],
-      "senses": [],
-      "no_gloss": true,
-      "edited": {
-        "lemma": "Israël",
-        "pos": "N",
-        "gloss": "Israel — 'Non enim omnes qui ex Israël sunt, ii sunt Israëlitae' (Rom 9:6), not all who are of Israel are Israelites.",
-        "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'Isra' and the ë falls out as a separator; the three spellings share this head, so one card serves them."
-      },
-      "curated": true
-    },
-    {
       "key": "carnem",
       "form": "carnem",
       "query": "carnem",
@@ -2226,6 +2209,24 @@
           "lemma": "mors, mortis",
           "pos": "N",
           "gloss": "death; corpse; annihilation;"
+        }
+      ],
+      "no_gloss": false
+    },
+    {
+      "key": "israel",
+      "form": "Israel",
+      "query": "israel",
+      "count": 10,
+      "first": "9",
+      "pos": [
+        "N"
+      ],
+      "senses": [
+        {
+          "lemma": "Israel, Israelis",
+          "pos": "N",
+          "gloss": "Israel/Jacob; Israelites, decedents of Israel; people of God;"
         }
       ],
       "no_gloss": false
@@ -12689,29 +12690,22 @@
       "no_gloss": false
     },
     {
-      "key": "litae",
-      "form": "litae",
-      "query": "litae",
+      "key": "israelitae",
+      "form": "Israelitae",
+      "query": "israelitae",
       "count": 2,
       "first": "9",
       "pos": [
-        "VPAR"
+        "N"
       ],
       "senses": [
         {
-          "lemma": "lino, linere, levi, litus",
-          "pos": "V",
-          "gloss": "smear, plaster (with); seal (wine jar); erase/rub over; befoul; cover/overlay;"
+          "lemma": "Israelita, Israelitae",
+          "pos": "N",
+          "gloss": "Israelite;"
         }
       ],
-      "no_gloss": false,
-      "edited": {
-        "lemma": "Israëlitae",
-        "pos": "N",
-        "gloss": "Israelites — 'qui sunt Israëlitae, quorum adoptio est filiorum' (Rom 9:4), who are Israelites, whose is the adoption as of children.",
-        "note": "tail of Israëlitae, which the ë splits into 'Isra' + 'litae'; Whitaker would otherwise read litae as a form of linere, 'to smear'."
-      },
-      "curated": true
+      "no_gloss": false
     },
     {
       "key": "testamentum",
@@ -29605,35 +29599,22 @@
       "no_gloss": false
     },
     {
-      "key": "lita",
-      "form": "lita",
-      "query": "lita",
+      "key": "israelita",
+      "form": "Israelita",
+      "query": "israelita",
       "count": 1,
       "first": "11",
       "pos": [
-        "VPAR",
-        "V"
+        "N"
       ],
       "senses": [
         {
-          "lemma": "lino, linere, levi, litus",
-          "pos": "V",
-          "gloss": "smear, plaster (with); seal (wine jar); erase/rub over; befoul; cover/overlay;"
-        },
-        {
-          "lemma": "lito, litare, litavi, litatus",
-          "pos": "V",
-          "gloss": "obtain/give favorable omens from sacrifice; make (acceptable) offering (to);"
+          "lemma": "Israelita, Israelitae",
+          "pos": "N",
+          "gloss": "Israelite;"
         }
       ],
-      "no_gloss": false,
-      "edited": {
-        "lemma": "Israëlita",
-        "pos": "N",
-        "gloss": "Israelite — 'Nam et ego Israëlita sum ex semine Abraham' (Rom 11:1), for I also am an Israelite of the seed of Abraham.",
-        "note": "tail of Israëlita, which the ë splits into 'Isra' + 'lita'; Whitaker would otherwise read lita as a form of linere, 'to smear'."
-      },
-      "curated": true
+      "no_gloss": false
     },
     {
       "key": "tribu",
@@ -40813,5 +40794,5 @@
       "no_gloss": false
     }
   ],
-  "curated_count": 3
+  "curated_count": 0
 }

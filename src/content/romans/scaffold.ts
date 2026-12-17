@@ -762,13 +762,13 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p3.1", ...tl("Optabam enim ego ipse anathema esse a Christo pro fratribus meis, qui sunt cognati mei secundum carnem,") },
       ]),
       paragraph("p4", "4", [
-        { id: "p4.1", ...tl("qui sunt Israëlitae, quorum adoptio est filiorum, et gloria, et testamentum, et legislatio, et obsequium, et promissa:") },
+        { id: "p4.1", ...tl("qui sunt Israelitae, quorum adoptio est filiorum, et gloria, et testamentum, et legislatio, et obsequium, et promissa:") },
       ]),
       paragraph("p5", "5", [
         { id: "p5.1", ...tl("quorum patres, et ex quibus est Christus secundum carnem, qui est super omnia Deus benedictus in saecula. Amen.") },
       ]),
       paragraph("p6", "6", [
-        { id: "p6.1", ...tl("Non autem quod exciderit verbum Dei. Non enim omnes qui ex Israël sunt, ii sunt Israëlitae:") },
+        { id: "p6.1", ...tl("Non autem quod exciderit verbum Dei. Non enim omnes qui ex Israel sunt, ii sunt Israelitae:") },
       ]),
       paragraph("p7", "7", [
         { id: "p7.1", ...tl("neque qui semen sunt Abrahae, omnes filii: sed in Isaac vocabitur tibi semen:") },
@@ -831,7 +831,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p26.1", ...tl("Et erit: in loco, ubi dictum est eis: Non plebs mea vos: ibi vocabuntur filii Dei vivi.") },
       ]),
       paragraph("p27", "27", [
-        { id: "p27.1", ...tl("Isaias autem clamat pro Israël: Si fuerit numerus filiorum Israël tamquam arena maris, reliquiae salvae fient.") },
+        { id: "p27.1", ...tl("Isaias autem clamat pro Israel: Si fuerit numerus filiorum Israel tamquam arena maris, reliquiae salvae fient.") },
       ]),
       paragraph("p28", "28", [
         { id: "p28.1", ...tl("Verbum enim consummans, et abbrevians in aequitate: quia verbum breviatum faciet Dominus super terram:") },
@@ -843,7 +843,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p30.1", ...tl("Quid ergo dicemus? Quod gentes, quae non sectabantur iustitiam, apprehenderunt iustitiam: iustitiam autem, quae ex fide est.") },
       ]),
       paragraph("p31", "31", [
-        { id: "p31.1", ...tl("Israël vero sectando legem iustitiae, in legem iustitiae non pervenit.") },
+        { id: "p31.1", ...tl("Israel vero sectando legem iustitiae, in legem iustitiae non pervenit.") },
       ]),
       paragraph("p32", "32", [
         { id: "p32.1", ...tl("Quare? Quia non ex fide, sed quasi ex operibus: offenderunt enim in lapidem offensionis,") },
@@ -914,13 +914,13 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p18.1", ...tl("Sed dico: Numquid non audierunt? Et quidem in omnem terram exivit sonus eorum, et in fines orbis terrae verba eorum.") },
       ]),
       paragraph("p19", "19", [
-        { id: "p19.1", ...tl("Sed dico: Numquid Israël non cognovit? Primus Moyses dicit: Ego ad aemulationem vos adducam in non gentem: in gentem insipientem, in iram vos mittam.") },
+        { id: "p19.1", ...tl("Sed dico: Numquid Israel non cognovit? Primus Moyses dicit: Ego ad aemulationem vos adducam in non gentem: in gentem insipientem, in iram vos mittam.") },
       ]),
       paragraph("p20", "20", [
         { id: "p20.1", ...tl("Isaias autem audet, et dicit: Inventus sum a non quaerentibus me: palam apparui iis qui me non interrogabant.") },
       ]),
       paragraph("p21", "21", [
-        { id: "p21.1", ...tl("Ad Israël autem dicit: Tota die expandi manus meas ad populum non credentem, et contradicentem.") },
+        { id: "p21.1", ...tl("Ad Israel autem dicit: Tota die expandi manus meas ad populum non credentem, et contradicentem.") },
       ]),
     ],
   },
@@ -931,10 +931,10 @@ export const scaffoldChapters: Chapter[] = [
     heading: "",
     paragraphs: [
       paragraph("p1", "1", [
-        { id: "p1.1", ...tl("Dico ergo: Numquid Deus repulit populum suum? Absit. Nam et ego Israëlita sum ex semine Abraham, de tribu Beniamin:") },
+        { id: "p1.1", ...tl("Dico ergo: Numquid Deus repulit populum suum? Absit. Nam et ego Israelita sum ex semine Abraham, de tribu Beniamin:") },
       ]),
       paragraph("p2", "2", [
-        { id: "p2.1", ...tl("non repulit Deus plebem suam, quam praescivit. An nescitis in Elia quid dicit Scriptura? quemadmodum interpellat Deum adversum Israël:") },
+        { id: "p2.1", ...tl("non repulit Deus plebem suam, quam praescivit. An nescitis in Elia quid dicit Scriptura? quemadmodum interpellat Deum adversum Israel:") },
       ]),
       paragraph("p3", "3", [
         { id: "p3.1", ...tl("Domine, prophetas tuos occiderunt, altaria tua suffoderunt: et ego relictus sum solus, et quaerunt animam meam.") },
@@ -949,7 +949,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p6.1", ...tl("Si autem gratia, iam non ex operibus: alioquin gratia iam non est gratia.") },
       ]),
       paragraph("p7", "7", [
-        { id: "p7.1", ...tl("Quid ergo? Quod quaerebat Israël, hoc non est consecutus: electio autem consecuta est: ceteri vero excaecati sunt:") },
+        { id: "p7.1", ...tl("Quid ergo? Quod quaerebat Israel, hoc non est consecutus: electio autem consecuta est: ceteri vero excaecati sunt:") },
       ]),
       paragraph("p8", "8", [
         { id: "p8.1", ...tl("sicut scriptum est: Dedit illis Deus spiritum compunctionis: oculos ut non videant, et aures ut non audiant, usque in hodiernum diem.") },
@@ -1003,10 +1003,10 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p24.1", ...tl("Nam si tu ex naturali excisus es oleastro, et contra naturam insertus es in bonam olivam: quanto magis ii qui secundum naturam inserentur suae olivae?") },
       ]),
       paragraph("p25", "25", [
-        { id: "p25.1", ...tl("Nolo enim vos ignorare, fratres, mysterium hoc (ut non sitis vobis ipsis sapientes), quia caecitas ex parte contigit in Israël, donec plenitudo gentium intraret,") },
+        { id: "p25.1", ...tl("Nolo enim vos ignorare, fratres, mysterium hoc (ut non sitis vobis ipsis sapientes), quia caecitas ex parte contigit in Israel, donec plenitudo gentium intraret,") },
       ]),
       paragraph("p26", "26", [
-        { id: "p26.1", ...tl("et sic omnis Israël salvus fieret, sicut scriptum est: Veniet ex Sion, qui eripiat, et avertat impietatem a Iacob.") },
+        { id: "p26.1", ...tl("et sic omnis Israel salvus fieret, sicut scriptum est: Veniet ex Sion, qui eripiat, et avertat impietatem a Iacob.") },
       ]),
       paragraph("p27", "27", [
         { id: "p27.1", ...tl("Et hoc illis a me testamentum: cum abstulero peccata eorum.") },

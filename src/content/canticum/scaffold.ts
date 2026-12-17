@@ -147,7 +147,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p6.1", ...tl("Quae est ista quae ascendit per desertum sicut virgula fumi ex aromatibus myrrhae, et thuris, et universi pulveris pigmentarii?") },
       ]),
       paragraph("p7", "7", [
-        { id: "p7.1", ...tl("En lectulum Salomonis sexaginta fortes ambiunt ex fortissimis Israël,") },
+        { id: "p7.1", ...tl("En lectulum Salomonis sexaginta fortes ambiunt ex fortissimis Israel,") },
       ]),
       paragraph("p8", "8", [
         { id: "p8.1", ...tl("omnes tenentes gladios, et ad bella doctissimi: uniuscuiusque ensis super femur suum propter timores nocturnos.") },
@@ -209,7 +209,7 @@ export const scaffoldChapters: Chapter[] = [
         { id: "p13.1", ...tl("Emissiones tuae paradisus malorum punicorum, cum pomorum fructibus, cypri cum nardo.") },
       ]),
       paragraph("p14", "14", [
-        { id: "p14.1", ...tl("Nardus et crocus, fistula et cinnamomum, cum universis lignis Libani; myrrha et aloë, cum omnibus primis unguentis.") },
+        { id: "p14.1", ...tl("Nardus et crocus, fistula et cinnamomum, cum universis lignis Libani; myrrha et aloe, cum omnibus primis unguentis.") },
       ]),
       paragraph("p15", "15", [
         { id: "p15.1", ...tl("Fons hortorum, puteus aquarum viventium, quae fluunt impetu de Libano.") },

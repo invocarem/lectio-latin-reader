@@ -1,10 +1,10 @@
 {
   "entries": {
-    "no": {
+    "noe": {
       "lemma": "Noë",
       "pos": "N",
-      "gloss": "Noah — 'in diebus Noë, cum fabricaretur arca' (1 Pet 3:20), in the days of Noah, when the ark was a building.",
-      "note": "latin.md keeps the diaeresis, so the word list keeps only the ASCII run 'No' and the ë falls out as a separator; this card glosses that fragment."
+      "gloss": "Noah — 'in diebus Noe, cum fabricaretur arca' (1 Pet 3:20), in the days of Noah, when the ark was a building.",
+      "note": "Whitaker reads noe as a form of nere, 'to spin'; this card gives the name."
     }
   }
 }

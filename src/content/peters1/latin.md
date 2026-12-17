@@ -1,6 +1,6 @@
 # Petri Epistola I (Vulgata Clementina)
 
-*App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Prima, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
+*App working text: Vulgata Clementina, Epistola Beati Petri Apostoli Prima, per la.wikisource.org (Vulgata Clementina / The Clementine Vulgate Project, public domain); ae/oe ligatures written ae/oe, diaeresis written plain (Noë→Noe, Israël→Israel), and consonantal i written i not j (ejus→eius, Jerusalem→Ierusalem). For the study reader only; the app never edits this file.*
 
 ---
 
@@ -132,7 +132,7 @@
 
 9. non reddentes malum pro malo, nec maledictum pro maledicto, sed e contrario benedicentes: quia in hoc vocati estis, ut benedictionem haereditate possideatis.
 
-10. Qui enim vult vitam diligere, et dies videre bonos, coërceat linguam suam a malo, et labia eius ne loquantur dolum.
+10. Qui enim vult vitam diligere, et dies videre bonos, coerceat linguam suam a malo, et labia eius ne loquantur dolum.
 
 11. Declinet a malo, et faciat bonum: inquirat pacem, et sequatur eam:
 
@@ -152,7 +152,7 @@
 
 19. In quo et his, qui in carcere erant, spiritibus veniens praedicavit:
 
-20. qui increduli fuerant aliquando, quando exspectabant Dei patientiam in diebus Noë, cum fabricaretur arca: in qua pauci, id est octo animae, salvae factae sunt per aquam.
+20. qui increduli fuerant aliquando, quando exspectabant Dei patientiam in diebus Noe, cum fabricaretur arca: in qua pauci, id est octo animae, salvae factae sunt per aquam.
 
 21. Quod et vos nunc similis formae salvos fecit baptisma: non carnis depositio sordium, sed conscientiae bonae interrogatio in Deum per resurrectionem Iesu Christi.
 
@@ -228,6 +228,6 @@
 
 12. Per Silvanum fidelem fratrem vobis, ut arbitror, breviter scripsi: obsecrans et contestans, hanc esse veram gratiam Dei, in qua statis.
 
-13. Salutat vos ecclesia quae est in Babylone coëlecta, et Marcus filius meus.
+13. Salutat vos ecclesia quae est in Babylone coelecta, et Marcus filius meus.
 
 14. Salutate invicem in osculo sancto. Gratia vobis omnibus qui estis in Christo Iesu. Amen.
