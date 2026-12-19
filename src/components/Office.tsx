@@ -22,7 +22,7 @@ import { DictPopup } from "./DictPopup";
 import { EnglishToggle, useEnglish } from "./EnglishToggle";
 import { LatinText } from "./LatinText";
 import { AppTitle } from "./AppTitle";
-import { SessionIcon } from "./icons";
+import { PauseIcon, PlayIcon, SessionIcon } from "./icons";
 import { ThemeToggle } from "./ThemeToggle";
 
 type DictState = {
@@ -69,6 +69,9 @@ const TIME_LABEL: Record<OfficeTime, string> = {
   "after-pentecost": "after Pentecost",
   lent: "Lent",
 };
+
+/** How long one office line stays up while auto-flip is playing. */
+const AUTO_FLIP_MS = 20_000;
 
 function sliceForLine(slots: OfficeSlot[], line: { psalm: number; label: string }): PsalmSlice | undefined {
   for (const slot of slots) {
@@ -157,6 +160,7 @@ export function Office({ work, reading, onHome }: OfficeProps) {
   const [index, setIndex] = useState(initial.index);
   const [english, setEnglish] = useEnglish();
   const [dict, setDict] = useState<DictState | null>(null);
+  const [autoFlip, setAutoFlip] = useState(false);
   const closeDict = useCallback(() => setDict(null), []);
   const stageRef = useRef<HTMLDivElement>(null);
 
@@ -208,6 +212,21 @@ export function Office({ work, reading, onHome }: OfficeProps) {
       growNote(noteRef.current);
     }
   }, [editing]);
+
+  // Auto-flip: one line every 20 s while playing. It holds while a gloss is
+  // open or a note is being edited, and stops at the last line of the hour.
+  useEffect(() => {
+    if (reading !== "line" || !autoFlip) return;
+    if (safeIndex >= total - 1) {
+      setAutoFlip(false);
+      return;
+    }
+    if (dict != null || editing) return;
+    const id = setInterval(() => {
+      setIndex((at) => Math.min(at + 1, Math.max(total - 1, 0)));
+    }, AUTO_FLIP_MS);
+    return () => clearInterval(id);
+  }, [reading, autoFlip, safeIndex, total, dict, editing]);
 
   const goPrev = useCallback(() => {
     setIndex((at) => {
@@ -483,11 +502,32 @@ export function Office({ work, reading, onHome }: OfficeProps) {
             <polyline points="15 18 9 12 15 6" />
           </svg>
         </button>
-        <span className="lectio-progress">
-          {reading === "line"
-            ? `${safeIndex + 1} / ${total}`
-            : progressLabel(current, safeIndex, total)}
-        </span>
+        <div className="lectio-nav-mid">
+          <span className="lectio-progress">
+            {reading === "line"
+              ? `${safeIndex + 1} / ${total}`
+              : progressLabel(current, safeIndex, total)}
+          </span>
+          {reading === "line" ? (
+            <button
+              type="button"
+              className="lectio-auto"
+              aria-pressed={autoFlip}
+              aria-label={autoFlip ? "Pause auto-flip" : "Auto-flip pages"}
+              title={
+                safeIndex >= total - 1
+                  ? "Auto-flip stops at the last line"
+                  : autoFlip
+                    ? "Pause auto-flip"
+                    : "Auto-flip pages every 20 seconds"
+              }
+              disabled={safeIndex >= total - 1}
+              onClick={() => setAutoFlip((on) => !on)}
+            >
+              {autoFlip ? <PauseIcon /> : <PlayIcon />}
+            </button>
+          ) : null}
+        </div>
         <button
           type="button"
           disabled={safeIndex >= total - 1}

@@ -129,3 +129,21 @@ export function MoonIcon() {
     </Mark>
   );
 }
+
+/** A triangle: start auto-flip. */
+export function PlayIcon() {
+  return (
+    <Mark>
+      <path d="M8 5.5 19 12 8 18.5Z" />
+    </Mark>
+  );
+}
+
+/** Two rules: pause auto-flip. */
+export function PauseIcon() {
+  return (
+    <Mark>
+      <path d="M9 5v14M15 5v14" />
+    </Mark>
+  );
+}

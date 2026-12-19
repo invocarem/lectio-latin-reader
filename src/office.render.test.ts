@@ -56,3 +56,19 @@ describe("cursus reading switch", () => {
     });
   }
 });
+
+describe("cursus lectio auto-flip", () => {
+  test("line: the auto-flip control sits in the lectio nav, off by default", () => {
+    const html = markup("line");
+    expect(html).toContain('class="lectio-nav-mid"');
+    expect(html).toContain('class="lectio-auto"');
+    expect(html).toContain('aria-label="Auto-flip pages"');
+    expect(html).toContain('aria-pressed="false"');
+  });
+
+  test("hour: the psalm view has no auto-flip control", () => {
+    const html = markup("hour");
+    expect(html).not.toContain("lectio-auto");
+    expect(html).not.toContain("Auto-flip pages");
+  });
+});

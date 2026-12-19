@@ -629,17 +629,32 @@ select option {
   display: block;
 }
 
-.lectio-nav button:first-child {
+.lectio-nav > button:first-child {
   justify-self: start;
 }
 
-.lectio-nav button:last-child {
+.lectio-nav > button:last-child {
   justify-self: end;
 }
 
 .lectio-nav button:disabled {
   opacity: 0.4;
   cursor: default;
+}
+
+.lectio-nav-mid {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lectio-nav .lectio-auto {
+  padding: 0.4rem 0.6rem;
+}
+
+.lectio-nav .lectio-auto[aria-pressed="true"] {
+  background: var(--highlight);
+  border-color: var(--ink);
 }
 
 .lectio-progress {
